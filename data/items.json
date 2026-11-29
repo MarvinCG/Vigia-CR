@@ -1,8 +1,23 @@
 {
- "updated": "2026-11-28T19:58:54+00:00",
- "count": 424,
- "flagged": 14,
+ "updated": "2026-11-29T07:21:42+00:00",
+ "count": 432,
+ "flagged": 15,
  "items": [
+  {
+   "title": "Es ley el Comité Provincial de Prevención de la Tortura - El Ancasti",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQellUakVEei13UmtleVZlVkRRNWN4amhMdnd4eXRlRldJM2E3dkd6NkFtQXRmUE9QT1htcXc0NHlVWW1WSHhGdDVBZkJCNnFCcWNOOFlHQWlLUEhCYlhwNEJmRnRNeDNzcFFrU2czalpuWXVUbE9lUHhFek0xVkFKWDQ0SjNWMjZpcXY0ZS1xbXIzUVFsRlozaGZUMVhaMnplQUdFcFgwNkZtZ9IBrwFBVV95cUxPbXQ1dHJ6WDVFTjBEbkQtWUFNenB6OE5Ra0MyLTlzbGxlUThzZ2NEWVR4eUc0ZmZMWkx3Qk5zWGtNSmN3bklvaS1nRkZBaDBaQzVCdUlGOTYtaG9jM0RBWVZ6MVgxS2lOa1U2X3JnTU5aU1FocTNtVlNaZlNSdGdfMFc0OTVjSk51bUVsX002SUdLRHB0T0hYYmNoN2kzUHJlZ1hKVWtnZXFBZXMzRWlB?oc=5",
+   "source": "El Ancasti",
+   "summary": "Es ley el Comité Provincial de Prevención de la Tortura El Ancasti",
+   "date": "2026-11-29T03:18:24+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "20598a3313b86d27",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Adiós a “El Centenario” de SUTERM y Carbón II - Periódico Zócalo",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsZUo0ekRuYTI3MjR5X2NtRHVoUmdzZVFSTldhNnZYRmF5MXBMeTJ4MlRQYmppZUZIQXl3b2RIUHAtci1NcHRVeUZvT2hMOGlxaV9TcUR0eU9iNjJQQ1V5RVZOcXVmX2VsMFNWdE1XMHFxb0FRcTJOUjZn?oc=5",
@@ -392,6 +407,25 @@
    "signals": [],
    "score": 0,
    "flag": false
+  },
+  {
+   "title": "Corte de Santiago rechaza amparo y mantiene en prisión preventiva de dos ciudadanos. - veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbGpsdmlCc040dEZFOFYzbEstNVdaN0ZxbHhTV0pTR1R4NlpRRVN6QzBJcXVGVmlhN0lzS19UUnFoZk5kLXBZVlBuNzJIZ3FCdUF6d1pXWEczN2tqVm9PQVlNdWtyd3F1cDJIMzFqWkxOdmtxbk5xZ01oY1R4N1JyWXJjQjNiU05zYUV1ajVPSjN0SzMweEVURjkyaTFjMmFESGs2LTAyb0NZRFlBY1AwV2oweDZadEFk?oc=5",
+   "source": "veredictum.cl",
+   "summary": "Corte de Santiago rechaza amparo y mantiene en prisión preventiva de dos ciudadanos. veredictum.cl",
+   "date": "2026-11-25T10:15:09+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "e895dd9df0c6a6be",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [
+    "Prisión preventiva"
+   ],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 3,
+   "flag": true
   },
   {
    "title": "37 años de cárcel por asesinato de ingeniero de El Quimbo - La Nación.com.co",
@@ -1269,6 +1303,21 @@
     "rechaza"
    ],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Ordenan la captura de Miguel Cuevas para cumplir su condena - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZG1VYWpkZTUxWUhJWG9Mc1ZReTd6MDZqX1VaRW9wRmd0UXJ6b1E0TXJrWDJjU1QwYVo4YnpTV2hhbFc1aV95STJjcUxmYTdoNmJKWUpLOHpEYnhrY1NqUWZiWV9OQlVQOV84dWstcTFpOWxncElFWUF6S3ZfWjE3WFZGU2ZLVXNRU2tXTGtrWDJrdGdMWDhEeEp6TnJJY1FER3F0N0cteDBVMmJ6ck5N?oc=5",
+   "source": "La Nación",
+   "summary": "Ordenan la captura de Miguel Cuevas para cumplir su condena La Nación",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "ceaf8f948a0ada5f",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -3569,6 +3618,21 @@
    "flag": false
   },
   {
+   "title": "ADN y sus aliados aprueban la Ley Antimafias; el correísmo vota en contra - Ecuavisa",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSm9FaFVmUFppUVFtSURtdU8tR3NwV1pFQUk5VVM1NWg5dXJGNnVtVy15REkwYnRjRjctQjAxRDlpaXdEY01ISTh2SHdCeXE2QWtkVTZQTEhlQ3Z1ZFIzeUotNnI4VDA4RGpTbzVQQ0hTanhFU3dad0YtVy1Mc3JNRDdIM2VMWEt4UWpncGVR0gGTAUFVX3lxTE00ZGljSDNTSDBfVjRPendMYkJiVEt5SjU5Vm5OWlpOZU0zNXdoSjR4VjcwNkw3WEQ4ckdXcDdIQlNrT2QtZ190Z3plRnNNbDJzbHN2dkJDNzdsclNqM2dZcTBZcWpHdHdicnRpbUNXQVhoSWZHVmo4MTgwUGEyU3UwSHVFTFlnWjBrcXNDbjRlLTNhUQ?oc=5",
+   "source": "Ecuavisa",
+   "summary": "ADN y sus aliados aprueban la Ley Antimafias; el correísmo vota en contra Ecuavisa",
+   "date": "2026-11-09T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "c7fef1e50e10e7fa",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Homicidios apenas cederían en 2026 - Periódico La República (Costa Rica)",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TlZqbUhYNllsWjBYRG52QzhuTXNjNW84cGNtVXJtMUxyQjRNZ0xzdHVfek1IamVFeWNSYm1ZdUg5SGs4dmRiODJidzFkYWk0UGtYbDNNeEdXdGJNRWtHR3lhRWk3cmZmNEkwVlFUNHY?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -3933,6 +3997,21 @@
    "flag": false
   },
   {
+   "title": "Más allá de la controversia - La Tercera",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNWJmVHNjeTJrbnNYYkFTbmdGc0RkQ1RRMlJKcFU3WDl6eGhQMXVQaHFOTDhJYUhQWkppMUw0dE9LcHNiMjB3c3VjcldEVDVWRzdGVzRhT2stN01mLWdFNDltMkJPUC0xdkVuSE9JazZqTVc4MUpaUHJQbldIVk9kajF6M3hLUjcx0gGqAUFVX3lxTE9VYURBdjB4Z3dmR3BpYnFHaVA5SkNaZGZxdHh0YlJPM283TTlmbURZd180SU5KaEhhUUE5YzZuXzZyemZWZG1wVVNPUVBsX2pKMlc1dU0tdXZYY3NEU0Jwc2QxZVZ6eWpUZGY2VXBDTFNqNWRkbTZUaGo4cnl4RW1wZkhKdlUtazlXUjdnZTNHVFN3TzFDVTB5OGVkTW95Q19XSUoxcUE4VDVR?oc=5",
+   "source": "La Tercera",
+   "summary": "Más allá de la controversia La Tercera",
+   "date": "2026-11-06T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "9b30ed9bd5cd5b38",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "¿Recaudación y corrupción como política de Estado? - Última Hora",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTGNZSlJmT1VGRzBsVFd3dFFMZmZIM3VESFdMMlphNW9McGZ1R3huOWdGbUdmb1dfS09Ca0MwTTBQaFBscEVDckR1Vm55blZOS2tUTmo4UXlic0ZwQ2RCY2M4R0tRc0RtMWg4Wmh6Q1FxZ040U1NETWdndlExMEkyNNIBjgFBVV95cUxQZ2VEd1AwaGtONm1ibm9tNzIyaHNRMkV1NmtZQkJxTk9hTjZ2cHhSZ0dOZ3FmZklLSzU2ODNWSFphSW8wN1BvTVk0dGl4Z0xHRVV3ckpZdnh0cnhMN05jRGlWaDBwRHA5VUhhYjJTTEtwbnk2Y3dCaUloVUIxbkVGLTlwWF9RQ1RsckEwVXNR?oc=5",
    "source": "Última Hora",
@@ -4137,6 +4216,38 @@
    "flag": false
   },
   {
+   "title": "Gobernador de California prevé conmutar penas de muerte por cadena perpetua sin libertad condicional - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmlkMHZOUWtDTU5oN05NbnJiSWRkbm9BamZxOTlhUmwyZGxVN1hYU29YRGpGeHRGUmFtNWEwSS1OTkdRZTFkOERNWlZhbjFuRVQzSTIzNUNIRmc5SFZYbDJxc0p0NktqelBTZV83V2xnTEo2ei1JS2pkaTRQcmUwREFJd1VUVzdhUVc2TW1KeEFocFh6WXc?oc=5",
+   "source": "AP News",
+   "summary": "Gobernador de California prevé conmutar penas de muerte por cadena perpetua sin libertad condicional AP News",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "fd9234216e4c3a6f",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [
+    "Beneficios penitenciarios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Antecedentes de ofensores sexuales de niños quedarán manchados 50 años, acuerdan diputados - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTl81RTlFeUNEZWhNdVZRRXhfV1VEOXNvajJ0WldaeWRxOE83YWxRU0NZNGI4dTFOakJSeW9IdDFKbjBfNmZQVkk5ZF9JbElxVkMteDQ5dHZPZUt2U0NlSWVCTUIzLUhWQTh5R01YZHpQNTBrLUV1NFhkeXc2UjZqek5tVDFQdklhbDdZdVJNbTY5VVdJR2NyRml3M0E0ZjJkVWFuXzRPR0tTVFlYd2cwemVqUWZuQTlsZktic0Z6UzBkbTNSSGFGd2ZB?oc=5",
+   "source": "Teletica",
+   "summary": "Antecedentes de ofensores sexuales de niños quedarán manchados 50 años, acuerdan diputados Teletica",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "531141c6ad047a32",
+   "first_seen": "2026-11-29T07:21:42+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "La falta de financiación complica el plan de De la Espriella para construir nuevas cárceles - EL PAÍS",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1ZQWERYdzJIeTQyV0RKa0JlbDZsMjJMeVpSR3h0QzlMSkdzNEtxYTg3c0pnNkdicDBzYnZDV1ZiQVRxLVREUlNGNnJ6WWxXWmlsNFp5dW1UWFp0NWJXT0lxVEVfcmYxMkNSTDYtOWFKNWFpN2E0Nnc4RDlKMmoxSlUwRlpKc0V0bldMSWpJVlh4ZHlnMWMzN0c4Qlk1cDhNRVhLdDdJbFhla0RVSXZhc1pteTJsa3Y1NEdUX0h3X1hxckFPLUNCVFdJZlRuSEx0SHY4b1RsMWpRWFXSAe8BQVVfeXFMUEJmOVRsaTQ4c2c1NG1MdE42QmdzVy1YaTB4VnpGb2J4STJuNUpIdVNVYURWU3g0LXFNM2RVZVhDQ0J0YzVpc0VxRnJBS3NhWE9WYTl1X3ItLTctWXl1QVJXMzFLQ0RmZXIwQTgzekxqQmhwMVBtU2tFUzhkSlRfOGhZRjNwMW9fZzlfMkhjbHVWNFFWa3JHcG5FMFJYa3Y3c0duVGVSSkNIdWs4c3VISG5EVF9DRVl4eTR4RGJuak45dU4wZXFtbW1WYXNUa0Z1RFN0dzR1RUk2Q2dydE5GdjVZdDFDTHBKQUZ3WUdkc2s?oc=5",
    "source": "EL PAÍS",
@@ -4223,6 +4334,21 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "194f325deb271397",
    "first_seen": "2026-11-25T21:40:04+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "La paz se construye con derechos: deroguen la “ley contra el odio” - Espacio Público",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONzlqNDluVEd4RXdDQzJQUWUxeDk4S09oTG5TeXlVX3lNVzJ4X05xZHB5cmJid2pkbi04djYtZU45TlNVNWhGNkdmVzNScG05Y085bVlTYzhiLWN5ZFJLMGZnX25TdE5sNHU1Yi1lU1QzWEltbER3RGFNczNKRk9ZWnFmTGRpV3drdG9ma0VNaklJVkZwM1E?oc=5",
+   "source": "Espacio Público",
+   "summary": "La paz se construye con derechos: deroguen la “ley contra el odio” Espacio Público",
+   "date": "2026-11-04T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "a0794d9ea76b18a9",
+   "first_seen": "2026-11-29T07:21:42+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
