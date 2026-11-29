@@ -1,8 +1,23 @@
 {
- "updated": "2026-11-29T07:21:42+00:00",
- "count": 432,
- "flagged": 15,
+ "updated": "2026-11-29T20:28:50+00:00",
+ "count": 447,
+ "flagged": 16,
  "items": [
+  {
+   "title": "Al menos 48 postulados como magistrados al TSJ han estado vinculados a causas políticas - TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSS13UW1KV0cwOHJIZTZ3Ykx3b3BFZHZQTHhLajdMdndnU2hveTlRZ2FDQTBfdS1MQy1YQjRGTkFKVkNFVUJlNHFyN0xPQUJwQmxxdFU0NkRxZlpDRjhaWUMwTl9hOHVuSmZkeFk3Z2ljdHR1cXU0M2tTdTBzdk5DLVgtb1RCb0RxcXoxT3BnLUZRamhKbHFacTBuS3ZiS3diVVVEUVduM1FTd2MyME9pS0hLZFpQLTZrRDF5NEg3Vlc?oc=5",
+   "source": "TalCual Digital",
+   "summary": "Al menos 48 postulados como magistrados al TSJ han estado vinculados a causas políticas TalCual Digital",
+   "date": "2026-11-29T10:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "edc00726d4e06365",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Es ley el Comité Provincial de Prevención de la Tortura - El Ancasti",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQellUakVEei13UmtleVZlVkRRNWN4amhMdnd4eXRlRldJM2E3dkd6NkFtQXRmUE9QT1htcXc0NHlVWW1WSHhGdDVBZkJCNnFCcWNOOFlHQWlLUEhCYlhwNEJmRnRNeDNzcFFrU2czalpuWXVUbE9lUHhFek0xVkFKWDQ0SjNWMjZpcXY0ZS1xbXIzUVFsRlozaGZUMVhaMnplQUdFcFgwNkZtZ9IBrwFBVV95cUxPbXQ1dHJ6WDVFTjBEbkQtWUFNenB6OE5Ra0MyLTlzbGxlUThzZ2NEWVR4eUc0ZmZMWkx3Qk5zWGtNSmN3bklvaS1nRkZBaDBaQzVCdUlGOTYtaG9jM0RBWVZ6MVgxS2lOa1U2X3JnTU5aU1FocTNtVlNaZlNSdGdfMFc0OTVjSk51bUVsX002SUdLRHB0T0hYYmNoN2kzUHJlZ1hKVWtnZXFBZXMzRWlB?oc=5",
@@ -1321,6 +1336,21 @@
    "flag": false
   },
   {
+   "title": "Así reacciona ministro de Justicia tras la aparición de reo… - AM Prensa",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcENBcjh2Y0dEQ1hjSHZiblE2N0tYSHNsaEpoS1pxRUZRa2Y4cWZGSFJBZ0s3S0VVVVZnWVZSaXFodl9ENVhQZXVLTGFyc194c0JiR1F5NjUwMzFvVFVUbzZUMk52cTIzWjJabmtmaVhaRm5JaFc1ZWdEam1WLVZNWVpDdVRna3piTzlhQUhsU1V6anc?oc=5",
+   "source": "AM Prensa",
+   "summary": "Así reacciona ministro de Justicia tras la aparición de reo… AM Prensa",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "781a80239c15c3dd",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Angie Cruickshank aclara que no renunciará por hacer su trabajo y visitar el CACCO - Periódico La República (Costa Rica)",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUlZWmt1TDM3aUt2VXV1dUhsVnowQTFVWUVmdFo5OWJsS1NLWVlrMk0wMUpZX3UtMG0zN1NVYkFueG5zVFBFdmlfZEJlUnRkNU5YZFh0M2RpdjY5NzBpWTZiSkJId25tUXF3SjNnRU5SQ1hWN0VfUjRta3VpWUY4M0lvR3VxSklpLTJoTEw1aHAyVlZCSzliV3cydGp3MTUydmFpZVhRTEFhbUpxNzVjVA?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -1678,6 +1708,21 @@
    ],
    "signals": [],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Reforma del Proceso Penal: oposición y oficialismo se cruzaron por ausencia de senadores titulares del FA que habían pedido priorizar el proyecto - El Observador",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQa0FpLVFqMXlnQlJ0cnoxT0ZNajVCY0hiT3ZkWnhSRElGbGU5RVBkWEYtNjlsZWpsMHRZVklTZTdHcU1CX25uMjgwZm9XV25IaXJ0MGQ0TWRBdkJNMXRsbVlOMy1sb3RaRG9fREJrVFZDUUhfdE1GY05UYWU3OVJaaEFyWkVTdVN1UnRlLThWSnZTVVRxZ3hTdk81MnV5bVNnWVZzVHF4R2lNYzh1d0pPdGJYUWdqakhFVVhXb3hCNmJ2WlBtd3U5XzBWc2NiU1cwWEtXbklyQ3pVdFQ1Z1RiUHhGWXI4ZGpMRjBpRFQ4LXBfNVd2Sl9TZjZVNV81YkxIU080blEyOE9PZUZ2emxfa3hqU1pDWkQ1NFJHLUdZQkVHdUJP0gGqAkFVX3lxTE5YMVhxeFBjSEF4RFl4SGhsaHVJNFEzbXFNaU1qMmd3U1FKZkJ6ZXlkZm9hS2JicVZtazhwdTJ2cTV3cnJsYkk1UVYtOU1IZE1ZNktJcnJOdWl6M0cxZVdXV05NQkpnUzU0OHU5bDloSmpLRjdWalBtd0NoT3RYaTFueDJQWGFYVHNnUjU4MnFqN2NKck5OeEFmMzRuR0NjSEZ4TmVQZWNEWkpQRWFCN3llRmNEVXlFUlNoSFdhNW1OSTR2ajY4cnFDQlFrWmR4TEVCUW1HcWVxWUdtOVBxQ0dYZnhxUTVhT0VyZHJZejRyeTdsV3VQMmw1RDJJMWZ5bjd0cW1qSEpWcUpKeVFnMEJYelEyMXBwZUdGUVl1NjVPODgwQ0xISl9Gbmc?oc=5",
+   "source": "El Observador",
+   "summary": "Reforma del Proceso Penal: oposición y oficialismo se cruzaron por ausencia de senadores titulares del FA que habían pedido priorizar el proyecto El Observador",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "reforma Código Procesal Penal prisión preventiva Costa Rica",
+   "id": "bc2b21fbceca09cc",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -2295,6 +2340,21 @@
    "flag": false
   },
   {
+   "title": "Una vez adelantadas las actuaciones judiciales correspondientes, el capturado fue presentado ante la autoridad competente, que le impuso medida de aseguramiento intramural en centro carcelario. 🔗 Encuentre el link de la noticia en el primer comentario 🗞 - Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeUp1WElGNjdlcGhvOHNnVE1LcVdPZFJkd1l2ZlZzU2FndElUM3RYYnBaMmdzT3F0Y1ZoT2UtblUxaEdwV0luYUV3cVFSaEtNbVdNSUY0WnNmWTQxTHo2VW9VSDhJbFhjWDRpNVl5U2UxSXdMdmtjQkxiRnZIY2dXZWdkZW1WTHB0cjBicXZWMFZ2OEwweDJuUFFrQ0Rfamx2WHlDQW5nVzFUZTlfQWViQ0FqYmo1T2VrWUNvMzUxQmY3cllqTzZlY0RGYURRN3JIR2k3UGx5OUZ2THk1N25fUHBR?oc=5",
+   "source": "Facebook",
+   "summary": "Una vez adelantadas las actuaciones judiciales correspondientes, el capturado fue presentado ante la autoridad competente, que le impuso medida de aseguramiento intramural en centro carcelario. 🔗 Encuentre el link de la noticia en el primer comentario 🗞 Facebook",
+   "date": "2026-11-16T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "0531c7f009a56a5b",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Argenis Fernández confesó qué es lo que más extraña de su vida en libertad - La Teja",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb1NZOHRNV0RVTnhWdEROUXZuclpxZ0FBMmpJYmp5eXNXZkYwSXhsN3BCdXhoaXVoUTVVNjZKY19sNmpzRzhGTW9nNi1uNzZNRDhta0ljSUp3MDA2bEVULVBJTlFQQWR0b09aNkVYNzcxX1c2OUtUVjBxUDFQd0JVMWMwUGRSbWxGTFRtTS1jLUR0c0VROUtIb01nVFdCVU5XYzdnWlhoY3Q4WU9B?oc=5",
    "source": "La Teja",
@@ -2479,6 +2539,23 @@
    "flag": false
   },
   {
+   "title": "Chat revela grabaciones dentro del bar Dude’s, supuestos cómplices, contactos en el OIJ y temor tras el doble homicidio de primos - La Nación Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlRYMWVXY2xDQU93eFVfWi1lbG5wRjdqWXRQYndGZWNROHNLdXpwaTJXbzBzakxneE5sOHRXcXZ0Yjh1MlZrVTBIZWY1dHRjOW9CWTFiNUpvcllNYVpRMVNnbUpSYzBhTjRraVdaXzBhT3BPeEs0TF9ndGJiVEJ3VnBTX2p4c2pjdExQeC02dW1DY29tZnhyUHVTb1BaWGJPUXVGRGhrQ0VBWVN1MlE?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Chat revela grabaciones dentro del bar Dude’s, supuestos cómplices, contactos en el OIJ y temor tras el doble homicidio de primos La Nación Costa Rica",
+   "date": "2026-11-14T08:00:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "986f8fb6cd91967d",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Carlo Díaz: “Buscaban ayuda por la tortura que están viviendo” - Diario Extra",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb1lENDU1ZS0wSUMzanV5YXZnS2tHQWZuam1rb1BYbnZ1QmtoVUd6SUlKLVpqdDRMamV1c2xUZHF2N29qbHZudmctQ28yVE1TbEluU1pLX0Q1Zm5Ob2J6dTF3bEo3a21xNnFYdlp2VWh1bUZ0UEo2aXBOUl9qTVpKbkxSX19wb0FwQmd3WHpWS2dhaHFzNUNEX2htRmI?oc=5",
    "source": "Diario Extra",
@@ -2641,6 +2718,21 @@
    "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
    "id": "68670b2dbbbe819a",
    "first_seen": "2026-11-20T01:48:19+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Nueva contratación de urgencia en Justicia: ministerio selecciona empresa para comprar camiones por ¢130 millones destinados a distribuir alimentos en cárceles - AmeliaRueda.com - Noticias de Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUXhaanpwSEtqMFBnMC1zSExIVkt0NTVCNmFBa0JkTlRQbWF5UENnZzVrRm9GMk1lWWNFUy0td3lTYXZDMjZ0c21TVkpxc200bzUxQ1paWHQwUzM0Tll4NHFCdDkwODktaU93c2tsQ2RZQ2pYMS1vbHQ2OHg3NGxpcDFxaU9uTTM2QVFhbjdIU1RIblZPdjZkRTZCWUwtd3QzaktnTzY3ZkU5c19pUGphekZNbXA0cDloTFcxZW9kTFBwcHpvbFJSc2s1cU1sTmg2OE5WOUVSZHo?oc=5",
+   "source": "AmeliaRueda.com - Noticias de Costa Rica",
+   "summary": "Nueva contratación de urgencia en Justicia: ministerio selecciona empresa para comprar camiones por ¢130 millones destinados a distribuir alimentos en cárceles AmeliaRueda.com - Noticias de Costa Rica",
+   "date": "2026-11-13T22:55:13+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "76d52c779331e834",
+   "first_seen": "2026-11-29T20:28:50+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -3034,6 +3126,21 @@
    "flag": false
   },
   {
+   "title": "Ministerio de Justicia entrega microondas retirados de cárceles a centros educativos - Telediario Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzRFN1NmTFlVcURuOEoyUnlubEhad0lPYkREZldyMGZPRVZqTDM0RnBjNFNNRjR6LUxseTc2TzkyMFBNRDgwNVFXRElLcE1wb1dEbU05MnAwUGNON3JlSGNVbElDVjhXVkdYdWVSUXFENUxycVo3dFYzSXozMTJHRWI5QW1UUUdWRWxoZ1pjZ211UWdGZUduWlY1Yk5BLWIxRWfSAaIBQVVfeXFMTWhmY1RHR2lfOXM3SnJMLXREeWFvSGxIbFRsTHhGU2lKeUpwREhkNzEtbWVRZ05KWWl0VjBRM3JqOXBXNF82aGZZT3hpLWpxOWlqZld2TkVmNDZpMGwwM1FrV1l6eFBaZlA2Yk9LNGF3RXkwdnVmbmhOclFPZHgtTC0yTGdqUV8yU2U1c0pxdzRheTRESEdDN2gyWGVBTm90akJR?oc=5",
+   "source": "Telediario Costa Rica",
+   "summary": "Ministerio de Justicia entrega microondas retirados de cárceles a centros educativos Telediario Costa Rica",
+   "date": "2026-11-12T18:11:26+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "800e7bde53c41318",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Dictaminan proyecto que busca destruir pistas clandestinas y permitir el comiso de bienes a grupos criminales - El Observador CR",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHVySkRYUHVyTEZlMkRWUlZSVHJCNXFKS2MtWVlXTnh4ZGJMcklLYlB2NjhnLUlYVkx4b3NLSzlPOXVZZGY2UHNWVUNUUFpwaFBCQnQ1aE5UcEdCN0VueDA0VG9YX2hZaEFGeF8zZDUxQTQyOVRFaTIyekk3SXIzd0FkMXFMbFp6akJodlZKQi12WW5EM0k3OU03cVZ2S1BnYm1WOTlPcDFGMkhOR2E5OEI1b201T0M5ZlFkU3lXX0d3N2duTFdrVXptcTA?oc=5",
    "source": "El Observador CR",
@@ -3118,6 +3225,21 @@
    "query": "Mecanismo Nacional de Prevención de la Tortura informe",
    "id": "719b30d4593d252a",
    "first_seen": "2026-11-28T19:58:54+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Crisis carcelaria: Corte Constitucional ordena plan para trasladar a 2.615 detenidos - La FM",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNU0hFLXJtVU4xSEdLcS1CT3hTei1TODZSRWhBM3dPOTVOdTRVeGIyLXpfRXI3b1g3NTBvdGdtUDVleXNLUkdjRURibjdKaTI2X2ZDSjhXUTl3Qkt6UzQteENoajJWRTcxeGR1bl84eTRlSG1EVG41SGM3S0pOcmNLblpGSHBGTWlzbWhYZW1rcjFMamQ2eWpWbHhJNWQ3VG54ZGdzX21kdjMwcUZVQ3BaM0lUMkJoX05ieXpIUk9iM1Z3cnBMTzBqdNIByAFBVV95cUxOaWpsUzlaa2pPTkQwZHBacDViZnZ1bjMyWlZWa3NEVjNja2ZKbFBaSkdLdXlnUTlleHJLa3F4c0JCNmlSMzNLYWJtdXI5UFFOZk5Bb2Q4VW1ncU15LXBmTFM3QXFCcWJXM1YtQkF2SXBLVlJFZE5mVnNCRkdfWktEWlRFYllvT2d0dkRld3lXREpXdkJ3clJsbDN6WGNUdFhCc1RGMmtub1U3ZklkcWlEajZqWVV1enY2WWE4Q1BIQUxtQmU1aWtncg?oc=5",
+   "source": "La FM",
+   "summary": "Crisis carcelaria: Corte Constitucional ordena plan para trasladar a 2.615 detenidos La FM",
+   "date": "2026-11-12T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "bfc7942873b1e21b",
+   "first_seen": "2026-11-29T20:28:50+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -3714,6 +3836,21 @@
    "flag": false
   },
   {
+   "title": "Carcel nueva, comisarías hacinadas - Nueva Ciudad",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXRjYVRYWWh5Y3lmdmZOX3JlaUpBNkM5ZkhfVmlzbkYwMDBNNGxZcnB0NkQ2SlBMb0VUeXlyZG4zT1FITHV0MmROWndJTXFmWWN3QXZMczM5Z29MQnVjQ2lONFdleHZYN1pMNXhJZDR3TTJlSDRzRXI5ZkVVS0lXTFQyd3RSbDJCdU1YYTl4SXNRaFk?oc=5",
+   "source": "Nueva Ciudad",
+   "summary": "Carcel nueva, comisarías hacinadas Nueva Ciudad",
+   "date": "2026-11-08T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "8bea60efcad4dafe",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Reclamos en Sala IV por condiciones en cárceles se duplicaron entre 2020 y 2025 - CR Hoy",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTDBZNlVPQUNGLXpHdi1qdG5GZEExOHRjcnA5X0FTNEs0d1JZWGFmU1lQRlFYTkx5QVJoMWZyU0tzRW9uNWZ2dlhacEFQV1dvaV9DN0UybXYwVVY5eElSNHZqbHFIWkpSeWNmRGw0bWk5REdNRW5ETUd3U2xTVmExYXpGN25ZVUNPTTdLS3FLNnJZLUlNck9ROUZOUEhTblJrRVItYThQVDdMODBtbVE?oc=5",
    "source": "CR Hoy",
@@ -3789,6 +3926,21 @@
    "query": "Juzgado de Ejecución de la Pena ordena",
    "id": "ee8fef5804230680",
    "first_seen": "2026-11-27T21:14:11+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Alcalde de Medellín ordenó no perder del radar a alias Tom tras quedar en libertad: “Si se le ocurre seguir delinquiendo, le va a ir muy mal” | El Colombiano - El Colombiano",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZFBlQzBPOFpVelRMTU1qbmM2aW1ENXVjdTdfUTN4S3dfdFpMWDM4TkE3aDRPblZpZXYxcWI1bG5sWFRKOFJZSHhlNFlVc0FpbG5Hem13M3Nqc2dITFZLTi1VNkVtVHQ0WDZmRjdONWNNTEdfTERVREhock1VVEFGWmxLT1I3ckdFVm5mWWw5a2lZVEFUdnZ0LUgwNG9hMjQ5ZS1tUnpYWm1sUW5pcTFFMWpocHZCRHds0gG-AUFVX3lxTE82OUJYR2VSZEwwM2I2a29Yam9uM1BPUm16UFBwc2tHZ29LT1p1MDdFOU1Vb2NQT3pnMzItSU9vSjExUEV3WVRiemlya2hVZHJ5T1VfVFJlQVAwc0pJdzYzV2dxNWZubEhYcVBOaU9Hd0dwU1p0R3k4MHlKdWM3OEE2N0NYMlY2OUhYbmduY2ZxV2hndUY5ZklKNEpXTFJtLS1qQjRmeWdQU3Qtc2JlekFYVDUtODlUckk2OWtuNEE?oc=5",
+   "source": "El Colombiano",
+   "summary": "Alcalde de Medellín ordenó no perder del radar a alias Tom tras quedar en libertad: “Si se le ocurre seguir delinquiendo, le va a ir muy mal” | El Colombiano El Colombiano",
+   "date": "2026-11-07T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "509d3abf7ef74b6e",
+   "first_seen": "2026-11-29T20:28:50+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -4010,6 +4162,41 @@
    "signals": [],
    "score": 0,
    "flag": false
+  },
+  {
+   "title": "Ley antimafias plantea acumulación de penas, nuevos delitos y mecanismos para golpear la economía criminal - El Universo",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMnlMa09fa2xJWVJlbDR0YXVrRWxBRjZFcmVIWWxFNnFPOFJnQ25LVHlNc1lNRlRPLTNFbTU5QzZCN2NRU1FXaVc5dXFoRkRVTjJ5dmdkeEpWS2xqVWg5SmpVMWlvdkdVcTh3LVp5SGlLOTNjUHY1aHpCQ093ODdTdThySUpVMURUQkFEM1Yxa0RmdnZGSDFjR3JtVXFDU3JKaWgybGljMGpnbHJyZzNJWFl1VFJwR3pSRDBpNEQxXy0wVWtaYnpkUDBldEtsZW1hNWF6aU45TjdKbExxTkFGRGNLZHhZTmIwUEHSAf4BQVVfeXFMUE5EZFBMRTJfejl5Mm9YdTVxYzFPZkt2T0hfenlkdl9sVkloOWs0TXFpUXFyZVVlRWJRRzVPaVRoanFoeUJ4ZkZvaS1KbldwaU5fbjQ3Tk1YZENHQjhPNGlDVDVEdTZvems3N3JOdmhQYjVNT1A1UlR5OHhaU2lVYzFTQmZCRHdjS1JQRHp6aXVuTXBKUnNRWVZhSFR5UjVOQVJFSUtVNjY3cjJDMjlhV3RaeXJoeWw1Nk1rNUZ1M08xVTlWcnl1RUZfUjFZZjY5Wm9JWmxLZHFoejkxQ2Z4Y2tTMXdxdDNQcTRZUVlENTVvUVFTS0EtUWZvYzJPRUE?oc=5",
+   "source": "El Universo",
+   "summary": "Ley antimafias plantea acumulación de penas, nuevos delitos y mecanismos para golpear la economía criminal El Universo",
+   "date": "2026-11-06T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "dca3774dc8cb29e7",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Rechazan de plano amparo del fiscal general contra iniciativa de llevar estudiantes de visita al Cacco - AmeliaRueda.com - Noticias de Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSnRsWmlEbkw2T3dQb0k1OFc4LUsxeE9XWW94QXZ4S2c4MC1PbkdLdXN6ejk1dk1xdjhmdm9wZUlLNUVlMXA2VklMaUtRNTZfc0lBQXdmMF8zQ3FwV3ZSOUFUMm1ScHAwUU5JVjQwd0dVcjFQS2daOWhMaWllTG1STHB5MGRfN2cyaS1EYlRjWTd6c01FQ2E3RUpaOHRjMHlqczNQQXBqWnNTT0VvTFE5TWJzalMzM01Rc2h0WXpSa1lvUVZqcl9VOEpuNmFwb1VqZFo3SnpMWEpKUkFiMUtVQUFZNks5TmVaZDc0MWZWcFhuTDZNUjJwNHRNM3dlZk9tMVQ0?oc=5",
+   "source": "AmeliaRueda.com - Noticias de Costa Rica",
+   "summary": "Rechazan de plano amparo del fiscal general contra iniciativa de llevar estudiantes de visita al Cacco AmeliaRueda.com - Noticias de Costa Rica",
+   "date": "2026-11-06T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala IV alta contención recurso de amparo",
+   "id": "8a9b754f12f46130",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [
+    "Alta contención",
+    "Visitas"
+   ],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 4,
+   "flag": true
   },
   {
    "title": "¿Recaudación y corrupción como política de Estado? - Última Hora",
@@ -4245,6 +4432,55 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Media sanción a la ley de Fortalecimiento de la Seguridad Pública - Cámara de Diputados de Santa Fe",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBZc0x6UDItOElZanNvREVSSDlYWHhfZERvRzJIY3BmdUZxY2thTUhrMlFGaTVMb0pmZkl2dl9MMmRfb211VktQenhfT1A2a3RBRUIzd29wbTJKRENFcU5SZTlJSQ?oc=5",
+   "source": "Cámara de Diputados de Santa Fe",
+   "summary": "Media sanción a la ley de Fortalecimiento de la Seguridad Pública Cámara de Diputados de Santa Fe",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "c2a5693942bd5c95",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Gobernador Newsom conmutará todas las condenas a muerte en California por cadena perpetua sin posibilidad de libertad condicional - ABC7 Chicago",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOLTBRMWJ6M3BlQmJmZWJ6UXZMWWxJVE92MW9lbm5Mbm1NZVhMSThUbHZtaFY5bnZnYzZhVFpVWndRZHoyb3k3RWFRckhzY1J3TWdHMUxldDJac09rdGZOcFBtMVBrN3dreWNVd2xiaFBCVnduZUtYNDZqbzBJTF9ndEtwLXRZdFdHRkRaMnF0dUUtazZXYkVsVXBEQlZBcWt0M2czcW9acGxPSWc0dGY5Zmwyckd6LUt4cGlBa0FjNTBVc01wRlRrZlBraG14R2hYendSVU84YUIxMXUyTnJxOC1RYm9KN3hlRTN6SDhEdkJFWENTVVpnY0hrSVUtYW100gGGAkFVX3lxTE95anF5amdfZTExVmdzQk5rYTVSY2xRQm5aeVVsX0thUG5TbG1GdFF0T2pFTDdjcS0ySDEtZFpod3pfMmZPUW9WalRuX0ZSZ3MyV3FZZU9oWldfVjRWMHAzUnJpeF9LZGlWLWNiTjA0MWJSZnBFZ3lMcVQ0OEdKSm85MTU4VmE5NXJrc3R1WVNVcEczYTJIVEsxTWNlRkJmZGpVNE54RzFXd2hOQlNQZjdZTjVkUWxfTkNyTWswSjVCVmI4U2R5U0Q5MWdLa2t3cGlsRUNtN2hVZjdwXzM0cDlvbmhER1dsV0xUT0JKOG1mNzJqZmRTOGdmOGVnYzBITXVDOEJ0X1E?oc=5",
+   "source": "ABC7 Chicago",
+   "summary": "Gobernador Newsom conmutará todas las condenas a muerte en California por cadena perpetua sin posibilidad de libertad condicional ABC7 Chicago",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "d14f0573d80d116d",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [
+    "Beneficios penitenciarios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Gobernador de California prevé conmutar penas de muerte por cadena perpetua sin libertad condicional - Hartford Courant",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZERTaW9KQTdRUkk5TkluOWlhMDVrUnZGMlhSVVg4YVhVYTJkbE5qSWNVMkJURmRLOEQzMi0yc2Rvel9lMVp2bkxCZFBmdW03dFFsSmpTVUppRUkzZmZCY0NGX3RrUFpQc2JxZFNQeGNVRmhJQ1Ztc1IzMnVOM2k5QVpiMTZhME4xcVkzRGY0aHFyYnk0aFZNbW05aVYwbFNJWmJoOGRPdWZkTG53U01QRVlfT1YxSFdXYUd3SE9RMEd1MmgxR2RTcGFLZFRLYlJy?oc=5",
+   "source": "Hartford Courant",
+   "summary": "Gobernador de California prevé conmutar penas de muerte por cadena perpetua sin libertad condicional Hartford Courant",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "81f6dc6cc2bc5d4c",
+   "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [
+    "Beneficios penitenciarios"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
