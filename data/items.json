@@ -1,8 +1,134 @@
 {
- "updated": "2026-12-01T01:57:00+00:00",
- "count": 471,
- "flagged": 16,
+ "updated": "2026-12-02T02:17:49+00:00",
+ "count": 494,
+ "flagged": 17,
  "items": [
+  {
+   "title": "¿Cuáles serán las nuevas reglas para aplicar prisión preventiva en Guatemala? - Emisoras Unidas",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMlpZcHROVHVtM2xKY0o5VTN5cEpMMHgzTVhFd1FZdjB5NWt0T0E0Y1J3OVZ1bzVOM1hETnFVWEhha3hfUGZYRDdZbTF1U19UdjBrVTlJZWh5N3JmS3NLdlpzQ0VIM3o3QlNLOUkycU1rUVVpS2M3emR0bGEtWjNyN1VmQkZReE5aODFtdGVWQUI2VEZFVHlnUGNyb3pmT1MtWE9UOEUtZGpNaFU?oc=5",
+   "source": "Emisoras Unidas",
+   "summary": "¿Cuáles serán las nuevas reglas para aplicar prisión preventiva en Guatemala? Emisoras Unidas",
+   "date": "2026-12-01T22:39:00+00:00",
+   "category": "asamblea",
+   "query": "reforma Código Procesal Penal prisión preventiva Costa Rica",
+   "id": "ecf8cbfb913a0bfa",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Prisión preventiva"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Corte de Antofagasta ordena fijar audiencia para debatir solicitud de unificación de penas rechazada de plano - Diario Constitucional",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWXBUUndGSmZTdUhpZThmQVRHRGxsRjg1dE9KQW9pRkVNRG56SWlYWl82LXZBLUVnNlNIZFRrVHdtNUMzU1RKYzVRZUZ5NHdDakZfTXpPbmVZa09IZ2hyb0VHZHpvdWs0aTZvckkyT1poaEtEUzVHSzlzME5GRkdzdUpSblNFTWNORDcwN3VJOGlGNUJRYzdzcktzMUFYdHBqR0tOZnJxUGpzaGd6TWtFSVlSQlZFWG5QX2Foczk0aUdfdm45UmRJZmdZTzYtbFM2bW9zbFRXSGZLNGplbFpKb2pabGpYTmJPdkZEMkRR?oc=5",
+   "source": "Diario Constitucional",
+   "summary": "Corte de Antofagasta ordena fijar audiencia para debatir solicitud de unificación de penas rechazada de plano Diario Constitucional",
+   "date": "2026-12-01T21:46:06+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "d2ad5e900776ab71",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Corte Constitucional ordenó atención urgente a 12 presos en silla de ruedas en la cárcel La Picota - El Tiempo",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNenpfdHdkSm0wdVZ4MHFlSmJKeXV6SUs4blQ5c3RGelkxQ1d0THM0aHBzSFhPWi1GRmlFcWZac01FV0d3VXdVVUhzUVA5TVRKd3hjUGJRNnlVbHhzRjFpejRfM0NYVmhsdldzSW5DVUY5X3dQV1JDTnZRSVF3MkxWckVJQ2dUUGJMUEZ3XzJpRTduVUJadm9ERFg2TDFUZEgySElRUHJLTHVUdUljLUpMX1RmU1hQcWo2a0xKa0RGdG5kUlozN0JWMXJDOFR1Q05GM0JtWmhwaW1uWUxVTExGYtIB5gFBVV95cUxOTUpQX3hWQzV2Mk9reTdEMkRJdnhEUFhuYjdSaXVaMUtiLUFILTdUMU5FZTZJWkg2RnNvMzVsTmhZemllb01aNXI3TTNERU5fbnRQOG9EZ2NpbkJhOWFEYjMzaGRTbi1LRmdNcERyTXlVOVpCMzZuMFBjdWpYT1RmNERTNXFuR0dGWUlwQTUwaEQ5bVIzZHliOFRpVThVdHZZTzdTcV9TR2pncnRfcUlSZlp3eUZ1cDdGSVlFYmFzUUFwTW02emtGOWlGWlVabTltcWE3bnRnSFNaX3pIWkpEMjJwMW0wdw?oc=5",
+   "source": "El Tiempo",
+   "summary": "Corte Constitucional ordenó atención urgente a 12 presos en silla de ruedas en la cárcel La Picota El Tiempo",
+   "date": "2026-12-01T21:18:09+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "ab67fa1e21e055b3",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Apresan a condenado por desfalcar RD$3.8 millones en Agricultura - El Nacional — La voz de todos",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUttN3F5UlE2U1N6cVFOR2lKYjFxYkNuSVJiSzFHUHVOLS1LbzFIVHlSY2ZIcWc0U1ZKOFEtWEVxNnhQcWl3bnZmUHNiZjU4MjJTSEw0VFZHcVJxWGdMd0VQX3MyZkRRelhESHhZVjVkT2o5MFN2Qk9kNG4xMnFybHROdFdvVnV2ZV91Vlp0d1RvQk1OLWc0cUtYNDFVR1F2SGdqczE1cTJBOXI2Y0NoSEhEVdIBuAFBVV95cUxPazRkYk4wMF9RWUNrQl9kbXAwWlNPWE1aMXV1aktGRG9JM2RwYkNkY0RLT0gzdHRvVVNlOGh3bl9WVlJvTTFkU3hXQ2RyV3BUbDZOV2VoeEdpS2FEQ3c5UkhJQ01SRW9WLWw4dVY1V0hHMi1XYW5qeG94bGlzMjFSWUdXcEs1b1FGZVBseFRFdTBFeTVOMHhLUGNJS2hXZ0djT05aSFh2LXJ0eTlxdWtuSGl2a2dfdklm?oc=5",
+   "source": "El Nacional — La voz de todos",
+   "summary": "Apresan a condenado por desfalcar RD$3.8 millones en Agricultura El Nacional — La voz de todos",
+   "date": "2026-12-01T20:02:56+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "d80d9d7338945060",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Defensoría reporta 45 arrestos en primer día de paro del transporte y descarta heridos o fallecidos - Correo del Sur",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLVZ3Sk9HNW1sQU9HTjN3cWFUU0F6NzBQWEVSdUpqc1NRbVVpYXluZ1NIOVh3MHdLZTZaX3hJZ0ZfZkR4WGQwNjE3ZVUxOXNVLWtqek82Si03QW5TZHh5bXlaOTRuTnFBV1o2LWViQk5qeVdrNVlSTldFQzI4SW82U21BQTVTUGZOY0ZRVThEY1pCcmMtNE8tRlQ1d0xHS0RYSnJZWHhCeU5ZWFpJdm54eWUyd2VvN1llSm1aSFhLdDgzUFN2VkhmbFRpeEVMRXVIMDRpekJaOWtvN0t6Mm1sX0RR?oc=5",
+   "source": "Correo del Sur",
+   "summary": "Defensoría reporta 45 arrestos en primer día de paro del transporte y descarta heridos o fallecidos Correo del Sur",
+   "date": "2026-12-01T19:55:05+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "ba3ff5f26a23b4ae",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Defensa de Gabito Ballesteros reitera que no hubo armas ilegales ni drogas durante detención - El Universal",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdjBpRkcxenBKcmJITDZQOFU0eWJmS1ZkeXdTMmN3YVg1dl83V2hERmVpT2F1TWVkWDZIOXZHRHJhZFdSWXNoc0pfSXpxb0hxMHBnMW5XNERKV0JOR1VzWHVBdTY3aDZVVkpVX19aRlJrRE12MVZlRWVfMmtuYU4zeEVlMllzcDZXaXNzSUZFQ28xZFFoV2tWZV9DbkUyckFtNnR5V2lMQklMZHI5R3lNWU1xWkNFMUJLb1U3czBhaU5OVmxRNzY3M3lpNXNMejdYYVc4RnNQQW9jSjd6Zm9zRENXbW9tRXdqOE91SWwtWURNSFNJTUHSAYoCQVVfeXFMUEg1MHNfSUVTTjZ6YjVQMmVTTDNpOUktTkJPOEdSWlc5TjF3R0QyWFlURnRmSUpIenNILVZDM3dBMzQ4ZEFPUXN2VUZ5VUJhdUhWVUp4a0RkaFUwcVQ3Y2h4SmpZSlJQLUpMTnBTdlQ2LVlEN19TZDdNWGNYb0hsaVkyb0toMi13bFZPSjk0Tl9jMGwxdzZPTkQ3UkprQ185SkRETEprN0dGbVE5NkZyYUhlNEhPR0hSWVhCWndheGhscGUzSGNjcElBZV9kZVo2b2pMcUhJakFwemhpbHJlVExwYlFfYTVkbmtYdEpIbnlnbHpwaHJTYWxDbXhVaXZ3Zy1remdxUE9ReGc?oc=5",
+   "source": "El Universal",
+   "summary": "Defensa de Gabito Ballesteros reitera que no hubo armas ilegales ni drogas durante detención El Universal",
+   "date": "2026-12-01T19:01:36+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "b48643bdb6cb2e52",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [
+    "ilegal"
+   ],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Cómo Néstor Pavón pasó de encubridor a coautor del femicidio de Micaela García - www.examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMFdaOUVuVHAzNllJbnFKZHBsb3djR1lfa09SRjhrcE43SGd4aDNRYmtXenZjNUJ1TmVVUlhRWGxoZEgzR0JSMDBTa1pwMF9vYlIxeFR4SktRTmpENFdaRzQ5YVh3Z1lBenF0MElOcGF1VC1JSHR5R1hZc0VnMnR2blg2VTJEc011RGg2UFl3N1d6cWJwM1FYTXAtRQ?oc=5",
+   "source": "www.examedia.com.ar",
+   "summary": "Cómo Néstor Pavón pasó de encubridor a coautor del femicidio de Micaela García www.examedia.com.ar",
+   "date": "2026-12-01T10:32:52+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "a3ff348ca57a75d1",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Epa Colombia no saldrá de prisión: por esta razón la Corte Suprema negó una nueva tutela - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaGw5bTI2TktVd0lqN2lsM3ZXendSaFo0VFI4WDhLMUZEd3FVMEQwa2c0dFNDU0RETUd4c3NhblRIRkRRVWM5SWgyUHJvbm9RLUFmQjBjTXFaZk5OVWlhY3dOQmJuMXFZOVFab09feHRua2U2T0d2RkloZ25GbjBoZmJWOU0yZ1dkT2dtRHJjdjdtQlpydjFKaVhnY1Y3R0xRdl9XY2FMOW54ZTh3TlBBdTNGUS0wMUdYY1hJdE5IZHdFa3d2RXk4NUdGV0zSAecBQVVfeXFMUDVNR3F6NFVXVDZfMWFLVnZvdU85TzRxalJYLUljQl9pYWhpT24xSE9WeFdGV2xldE16OVQ1b3h4UzIyRW1rS3Jvd1lHU2ZZQkRhcnlKY0lkZFB1Y21QVWNPeWc4WWhCaDJBcEZKRndmRFdSb28yUTI5UlBzd2N4bm1kT0R2X2thM3gyRWJzNDc3bWtQaDZrYXdFbzh3RXRiMUhsUmNpM2F6NG9EQmwwQVpkb3M0RnU3QTJrMlVvVnJnMFNVRGpvYTZXMWwtalpsYXNzX09UOHJ1UGpONHV5S0FVRXBRNkZr?oc=5",
+   "source": "Infobae",
+   "summary": "Epa Colombia no saldrá de prisión: por esta razón la Corte Suprema negó una nueva tutela Infobae",
+   "date": "2026-12-01T01:35:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "9125dc99be98058d",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Más de 9.000 armas blancas y 66 kilos de droga han sido decomisados en cárceles del país - Diario Extra",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUJndHlod1JiVnAwTVpuUEFOOThmd0IweXZCUTBwTjZuVEJQMFFFcTI2MHJrMGI4NndMSFROdFc1NFdybzBpOVZyM0kwYldwX2Zfd2tLX1lXTWV1NEZRejd0bjhtdTl2UWk2OHhxeWp0bTNIaXVncG9TdmtPeVFNVlE2YlJFa0xNdS1oeEh2T3VqSlpMYUcwUTVMdS1DalZPOUtrQlZ4NFFENjdCSGVtclllQkJpMmtDQkhNNVVqN08wLTQ?oc=5",
@@ -13,6 +139,21 @@
    "query": "celulares decomisados cárcel Costa Rica",
    "id": "10e3c046442bbc77",
    "first_seen": "2026-12-01T01:57:00+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Un juez pausa la ejecución por fusilamiento de Nidal Hasan, el asesino de Fort Hood, que estaba prevista para el jueves - Telemundo",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTkl1ZndpRDQ5a01EUXRBaVVJNWpwMDdrRUVLRmZxLVlzcGtlcHp3bXFiZ3ZRekkzQjVySEFNOXQ3STBGZXN0d2FDWExZUms4Snp4anhkY1BvVUUtTzZzRG12UnAyOFdhMFlEczhadUhXM3dOUW9kVmhuRlhfc2lnWmF1Zy1PSUZSc1Yxa2UwUS1VWFRBOVQzVDBkMGVfUkRsUTRtZ1FyNkRPWXBELUNSNzFMYWRCOU9QWWpaUU5aaVFEMUN5T0Rjcm03R2VkanJxbDRqRFg5bDBlQnFwYmZ6WnYwX2lrRnRhSkE?oc=5",
+   "source": "Telemundo",
+   "summary": "Un juez pausa la ejecución por fusilamiento de Nidal Hasan, el asesino de Fort Hood, que estaba prevista para el jueves Telemundo",
+   "date": "2026-11-30T23:02:30+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "8c3116270eab5e5a",
+   "first_seen": "2026-12-02T02:17:49+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -115,6 +256,21 @@
    "flag": false
   },
   {
+   "title": "Condenado León Ramiro Rodríguez Rojas a 18 años por delitos sexuales agravados. - El Original",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMzNOZEc1eDRmVFdyZnlCbWY1WU41TGxxeDIwbFc1MkZIaE84V0paNG16cDdaYXpQQVhKcWtVanFwM2l5YnpVTWFTNTh4d3FkdTF6bkVRZ0U4NzZDVGlhaUN4V19oWHdGNllsNFBES2JESDFQdDdHOEVhcmppZ3RZWFU5VUp3ak5fc08tTXNjZEgtVHdOTy15cEZIenJXZ2c3Y1Fr?oc=5",
+   "source": "El Original",
+   "summary": "Condenado León Ramiro Rodríguez Rojas a 18 años por delitos sexuales agravados. El Original",
+   "date": "2026-11-30T15:11:54+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "af36e79dc616f0dc",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Se cobra hasta por agua en las cantinas de la cárcel de mujeres - Última Hora",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQR0FaM0xGeDFuSER3Mkh0SGtxZFpNZWFGMzV6Q2lMcFZoUDRveXZwMEhhckJWVVZPLXk0b055alVBUlZ3c2dDWE5MNXNPZnJYakdBREVKaXBQNFUyZEJIMjhfT0Q2ZnBSVlB3OXQ4b0tDZkJSRFh2NDgzWnB6RnVlVFptNno2N3hZUTRrMUpoZGxXMVpPZ29oMGNRRkhvWlMzT0HSAaIBQVVfeXFMUEdBWjNMRngxbkhEdzJIdEhrcWRaTWVhRjM1ekNpTHBWaFA0b3l2cDBIYXJCVlVWTy15NG9OeWpVQVJWd3NnQ1hOTDVzT2ZyWGpHQURFSmlwUDRVMmRCSDI4X09ENmZwUlZQdzl0OG9LQ2ZCUkRYdjQ4M1pwekZ1ZVRabTZ6Njd4WVE0azFKaGRsVzFaT2dvaDBjUUZIb1pTM09B?oc=5",
    "source": "Última Hora",
@@ -124,6 +280,21 @@
    "query": "Mecanismo Nacional de Prevención de la Tortura informe",
    "id": "a7e9069a34e547ca",
    "first_seen": "2026-12-01T01:57:00+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Se cobra hasta por agua en las cantinas de la cárcel de mujeres - Última Hora",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbG1qMW1kcDJoMHJ4LVhwMWVEQ0pxdnc4SDNxd1hWVzZrT05wVVY4N0VHUE9vM3p6MUxsekhneGtPWDRxNElraEs4cGtTYnJTT0x2ZW02RFV4NUhKT2JUamU0eTNZcG9naXZuRTN1UUpHV0JLbkhUNk54UWhxa3RRdnlXRVkxY2ZOM1BRNnFJaUV0N2tO0gGiAUFVX3lxTFBHQVozTEZ4MW5IRHcySHRIa3FkWk1lYUYzNXpDaUxwVmhQNG95dnAwSGFyQlZVVk8teTRvTnlqVUFSVndzZ0NYTkw1c09mclhqR0FERUppcFA0VTJkQkgyOF9PRDZmcFJWUHc5dDhvS0NmQlJEWHY0ODNacHpGdWVUWm02ejY3eFlRNGsxSmhkbFcxWk9nb2gwY1FGSG9aUzNPQQ?oc=5",
+   "source": "Última Hora",
+   "summary": "Se cobra hasta por agua en las cantinas de la cárcel de mujeres Última Hora",
+   "date": "2026-11-30T14:41:00+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "2c50d742f532f2a1",
+   "first_seen": "2026-12-02T02:17:49+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -310,6 +481,21 @@
    "flag": false
   },
   {
+   "title": "Primicia: 50 años de cárcel para el asesino de Jack Ramírez - ELHERALDO.CO",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXJqSHFHb2lWaUEwSUtKRmh3RXpudXY3bGpvem0zcEQ5SGp5b2NDanV6OTY5RWNqNTV2Q2s1OGhXTUFWY2lzdFVMRlVSQ0lwM0tnOER5Z2Q1eUNTbkxRNXljVVNXUVBib1YyMkNjbXdiRE9tZ3g0Rk1ubHlPQWNFU3hsQnRyTTliRlVwU19ERHpDdEZSZkI0WVpqdjR4bml0bzZUTHN0azZUQ0xLbXZ2Uw?oc=5",
+   "source": "ELHERALDO.CO",
+   "summary": "Primicia: 50 años de cárcel para el asesino de Jack Ramírez ELHERALDO.CO",
+   "date": "2026-11-27T21:50:40+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "78a54382276ec700",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "🔴 David Tapullima y Pedro Mosquera continuarán detenidos por 15 días. Brenda Mejía y Polidoro Tapullima recuperan libertad. - Facebook",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNazlqMlB4Q3dJZ0ZpTzlJTlpjaE5pVFkxM3pTdzVPWjNjZXZnbXh1aEVlUmt4VVZJd1hmVlVlT1NzZUpGbDQ3NVJoMDhoamhBSUhma29GT21YazRmckJndUNfaGxoSnNobjg1SnBIUXZnU1dqSVJzNEVhd21HN1NrNU5LeFpiaEJHUS1kTE5TY1dIWWZZcWNmUDdNYU1iS3NlbXB6cnlvdVkyaWplNVJIUktDSlZkeHVTZUlGRDQzcUx6blFvNEt1QVEyOUtuZG5HTDlMZ3RnRUZFNkpfQVRXbENMMWVzSUtBX1hwTGdpQQ?oc=5",
    "source": "Facebook",
@@ -319,6 +505,21 @@
    "query": "Juzgado de Ejecución de la Pena ordena",
    "id": "162e4b638ce4358b",
    "first_seen": "2026-11-28T07:43:40+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Exdiputado Miguel Cuevas saldrá de prisión en 2031, según el cómputo judicial - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0pCRDZ1dk9NWlVLenItQXgzNmZSYTlaTk5ReGxUdTdZVktGeTRvaEVJUlhzTkNORk53aWZ4Rk5NcWk5OERrV3k2djhkUVE1dlkxUTM4Zl9fV1NQYzVBdnFBb1F0ekh4OExKSzFJYndxai1pekNKcDlOTUxTQVZHWnk2c2JyUUtFTExVbWZBWmc1XzlQMXp0T3cxakJWX2NqV1JFcVlYcXQtSlEzdnFqVkNYUF9ucjhCRDZIU1hoX0lra2c?oc=5",
+   "source": "La Nación",
+   "summary": "Exdiputado Miguel Cuevas saldrá de prisión en 2031, según el cómputo judicial La Nación",
+   "date": "2026-11-27T13:29:13+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "d10edb18531a666d",
+   "first_seen": "2026-12-02T02:17:49+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -432,6 +633,21 @@
    "flag": false
   },
   {
+   "title": "Jueza autoriza salir de la cárcel por unas horas a hijos de alias \"Pecho de rata\" por funeral de hermano - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTTEzY1F4WXEzVHVRTVJPQk9BY3FYV0RXUVpwOHdmR2J4TFJTVTlTY1lJblo1dDhMVjY5dnhlRkZ1Z0NoUEtDQ01wSV9OanpkRXVWZFdMWXN3SGZUZGs1MHBHOFNoZlN3eUo5R2M4SnNZOUxWS181M3hpelN2MVVZSDNCaFcxLTlsbG5YdGFaRjhLMklQRFNKTDdPWXRYZy11cVowRndFU25JNWVfS1NmeldsbXZVeVNVUVZkQjgtaFNVQWVWYm80a0NHOUltN0ZWaTJGa1lsSnUzcS1taHdhYnZzaXZFV2NX?oc=5",
+   "source": "El Observador CR",
+   "summary": "Jueza autoriza salir de la cárcel por unas horas a hijos de alias \"Pecho de rata\" por funeral de hermano El Observador CR",
+   "date": "2026-11-26T20:26:42+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "f48280391fcb0ebf",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Intensa búsqueda en Concepción del Uruguay para recapturar a un condenado que se fugó durante un traslado - La Pirámide",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPWmpnQVNhQ2tMNEI1QzlJb20tSllDMDdMUTA5R3dtdkwwaVgweERpa2VVazJaVUJkUXhRc2tSSG9XLTNyYWRQYmxBelNSNEFkTFoxVXRqTHJIcmhHUzhJRmxPYS1pREFod3htZDZHUEVCZmJEQXV2RUFrT3dTbTloTGxXVHZtbkhHUEg1NUZuSzZLU3dhdE1USllRVWMxbFhMV1dvWE8tM2xjNkNnZVdmMzBtSzZ1V013WXQwN1N4dEdRNFZNMUVvSUl1Y21oSjBvNnRyMzhWc0FiVlhfd2ZsMU85R1ZmejhsRXcyQW96dlfSAfYBQVVfeXFMTmp2TC02cXFxZG1wT3NlWHBjOFpDUTZCRHVQcVkyT0lBdTMtdnE4d1RjLWZfYUNhMFZWWU50TGI5R2IyR3RlYW5HdXRYRjdiS2tJRExCQkN1V3N0S0FkdzFVWkxZbTJvbmM1MlJLeC1tb1d1NnpkY0hiM0Z1WEhUYjFaZW53dlVqbnFRUnh3aFlKcWszSEJJMTFRYVhJUm8yQVdrVmx0Yk1wVTRQc1hRU2FjT1NfNVB4RlN6YlZob2ItMU1vZjBJMkhnWlpZSTk4V3h1MjRod2tWQ2ppWXhZejlnOF9wX0NyRkItcEwxV3A5Q2xURExB?oc=5",
    "source": "La Pirámide",
@@ -462,6 +678,21 @@
    ],
    "signals": [],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Se entregó Miguel Cuevas, condenado a 5 años por enriquecimiento ilícito - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTHZONTluMjhkQW5DcDZtbWNvZ3RYMXZhSFhMX01RQUtSVERoVXRHN0hXVHlXZnNJbzJybFZsOXQxcTBPNXJ4cDNCOEc0Q0EtcXJRX1N6elJkM2NpUTJpQXZtZkZ4V3RVMW9rUXlxNzBCdFVMbmJtdWYtclRNWm44X080d2R0OU5sYU9HVk5TSlh5b19tc0k2N3N2cFpyN254dXlwQmZwWmNsWkVmRjNPYkxOaE1samJ3ZzNQWTdTaVU1OHVvSjNpWkhuRFNmRUNOV1E?oc=5",
+   "source": "La Nación",
+   "summary": "Se entregó Miguel Cuevas, condenado a 5 años por enriquecimiento ilícito La Nación",
+   "date": "2026-11-26T03:05:34+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "f05f733a3d432aa6",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -1987,6 +2218,39 @@
    "flag": false
   },
   {
+   "title": "CACCO cobra su primera víctima mortal - Semanario Universidad",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcU50T1FOc0gwMU1xV3ctMm00b3B0LS1CZm9xOEhwazBUblZXRV95QnI3OW5LM1IzTmtGUEd6Mk5nRlZreHVEcGFRSlJDc1U5MnVLbHQwMjdYdFNlRWlNWU5Zd0ZfTnlMblBnWGZZdVpablc2eU5vTGgtRXZJa1l1YTdR?oc=5",
+   "source": "Semanario Universidad",
+   "summary": "CACCO cobra su primera víctima mortal Semanario Universidad",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "137ff76b275e02c0",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Alta contención",
+    "Derechos de víctimas"
+   ],
+   "signals": [],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Muere el primer preso recluido en la megacárcel de Costa Rica tras una agresión - 20 Minutos",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM1dsTDJKR1dhU0w0bUlQMlQ4ZmR0SmdmT3NkRnYwVkJ4RGtPbG9IcHd5Y2RCblVINE5hbmF6ZHg2cFpzR3ZEYXpDS1BOYXZEdVJTZjNteU1WT3hYYnUwSjlZSTJhZzNKSml5Nm9WdGlhX25HVWNkSVpQUzVpSTQ5MjNGeXRDUXFfWDM3Wkc2Z0JJektTaVhnNVp5dHFWRUk0QnhNamRHZVpIZHBrcXFGcU9RMmlRcmlSNURkUDF30gHDAUFVX3lxTE9ad3J1NHlxeUc0RXA4bDRtRnVXVGtzV0NBOVlKV2pBSmNmQ2czZEUtcTFlN3dqS0M1V1BsZVNOVUw3NVhzNldxYV9KREdMcEdGcnJfbXdBZDVtYVlqVFNaektHWGZhUTlFZ1k5TDhqX1dtaUMzMDFiSWdNZFRZcXBJMGpBdFF5cTBmS1pYUUhRbElKZlFRWWViRl9sZkpPeGhtemp5NVFuSzZqTkVSdW5sN1l1Qjk3MlFYOUFnNVpYZkZlOA?oc=5",
+   "source": "20 Minutos",
+   "summary": "Muere el primer preso recluido en la megacárcel de Costa Rica tras una agresión 20 Minutos",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "b7df21c46b47bbbd",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Sin verdugos contra la tortura - Plaza Pública",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnRVUDV2Y1lDeEUxSW1FRWVScWNrblV2MkdSQkZ3UHNjakpzS2ZTYnF5TEtXa3N6RkE0dTZaLTRoWkpIREVGRnUyR2RkN0Y4b2N4NHZyQTJzRzZGUklnZHdMMGJuYm9icWVxa3BUTnhOU09FVVkya3VBVU1ldE9RSA?oc=5",
    "source": "Plaza Pública",
@@ -2131,6 +2395,44 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Reglamento del Cacco: así serán las visitas íntimas y familiares de los privados de libertad - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeUtHT1U5SzlwMFZvRTE4ZnhldldHa3Nac09NTDdrVmFKUk1OUVZIVzBraEVMeDVJZ3dzNU5lMVNzMTBhWWFuNzRuUXFadXo2X1NrYVV2bVlkenYtN1hHMVNlbnBreHBNSnNxTVVzWmMwVFFDaWUzMUJ2ZmM4cUczOWNxY2Etai0yUl9lcXo0RktKbEdOSUlhTkpRU1VCSkZLX3cyaXhOV0ZGZzZFZ1BJVGtBeDdVZ25xRXBXc1FR?oc=5",
+   "source": "CR Hoy",
+   "summary": "Reglamento del Cacco: así serán las visitas íntimas y familiares de los privados de libertad CR Hoy",
+   "date": "2026-11-18T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "924b62039cb6e650",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Alta contención",
+    "Visitas"
+   ],
+   "signals": [
+    "reglamento"
+   ],
+   "score": 4,
+   "flag": true
+  },
+  {
+   "title": "Reos en el Cacco no podrán recibir visitas de sus hijos menores de edad - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS0h1NEJHdFo1azRERDZ1ak9YdnJiTGNkczc4MzE1UUtnSzIzOU1zVWdjSnAzSmU5Sm5odjAzWDJNcHQtcGdyZW12VG5lUEd0S2lKRkl0bnI2WXpUY255Tk9vU3lBZmlVMzhCbl9HQ3hJTW1BbHg2VHVlY3hPVWpQOENaY2daazVpMWVhUjZFa0dTTFdSeTEtRzVMX3VPRkNmY1NJaFJ1UnVIb1VjUzlXX3pOVzQzUnFq?oc=5",
+   "source": "CR Hoy",
+   "summary": "Reos en el Cacco no podrán recibir visitas de sus hijos menores de edad CR Hoy",
+   "date": "2026-11-18T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "51f2630442b545e3",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Alta contención",
+    "Visitas"
+   ],
+   "signals": [],
+   "score": 2,
    "flag": false
   },
   {
@@ -2628,6 +2930,24 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "PPSO impulsa investigación para destituir a defensora tras visita al Cacco - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWtnR3lLRmtjOGUtbXdwemR0VlRZbmdvZHVFcWw5T1hWNGF0ZUxYWEZSdmN3VVNGNm1VSWs2VVhTVlZVZzh0emVpbmxfeWJRZ01nQWlZLWtuempSZUNVMjZnWkg0MnBKU1ktSDRhd1A0WlhhcXptaHM0cGJlOC04LUo1WnRtdjUxVDZwLU85Mk0xWGU2dW1LNFBoQzNTMF9Va3dpR1hEcw?oc=5",
+   "source": "CR Hoy",
+   "summary": "PPSO impulsa investigación para destituir a defensora tras visita al Cacco CR Hoy",
+   "date": "2026-11-16T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "Defensoría de los Habitantes privados de libertad",
+   "id": "085d622eb34416a2",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Alta contención",
+    "Visitas"
+   ],
+   "signals": [],
+   "score": 2,
    "flag": false
   },
   {
@@ -4777,6 +5097,23 @@
    "flag": false
   },
   {
+   "title": "OIJ investiga como presunto homicidio muerte de niño de cuatro años y detiene a su mamá - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXpCaUl2Zkg5czVFVVBjZVFYMjA3a25rcXpDd09iRUs5Y29Bc3REMUI5UHF0Z3JuVmFwQUJpMjlEQURxSy1iRUhhaEZyOGJJT1hoMzRmOWVWUXpJX2VDU1JUd09pRXVrWjgtNktMZXhGZ0Z0MXVxYkNHS291MlZBbVBqMVkyY2VtWEJPU0I4czBBcUJHSEJtZnROTUZsOWtJZmk5SHlpLTdsN1Y2SktfQjhOT29fdW00RjZnUFc3WkNiYnBKalE?oc=5",
+   "source": "Teletica",
+   "summary": "OIJ investiga como presunto homicidio muerte de niño de cuatro años y detiene a su mamá Teletica",
+   "date": "2026-11-05T08:00:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "591e4f08f31fcf9e",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "La falta de financiación complica el plan de De la Espriella para construir nuevas cárceles - EL PAÍS",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR1ZQWERYdzJIeTQyV0RKa0JlbDZsMjJMeVpSR3h0QzlMSkdzNEtxYTg3c0pnNkdicDBzYnZDV1ZiQVRxLVREUlNGNnJ6WWxXWmlsNFp5dW1UWFp0NWJXT0lxVEVfcmYxMkNSTDYtOWFKNWFpN2E0Nnc4RDlKMmoxSlUwRlpKc0V0bldMSWpJVlh4ZHlnMWMzN0c4Qlk1cDhNRVhLdDdJbFhla0RVSXZhc1pteTJsa3Y1NEdUX0h3X1hxckFPLUNCVFdJZlRuSEx0SHY4b1RsMWpRWFXSAe8BQVVfeXFMUEJmOVRsaTQ4c2c1NG1MdE42QmdzVy1YaTB4VnpGb2J4STJuNUpIdVNVYURWU3g0LXFNM2RVZVhDQ0J0YzVpc0VxRnJBS3NhWE9WYTl1X3ItLTctWXl1QVJXMzFLQ0RmZXIwQTgzekxqQmhwMVBtU2tFUzhkSlRfOGhZRjNwMW9fZzlfMkhjbHVWNFFWa3JHcG5FMFJYa3Y3c0duVGVSSkNIdWs4c3VISG5EVF9DRVl4eTR4RGJuak45dU4wZXFtbW1WYXNUa0Z1RFN0dzR1RUk2Q2dydE5GdjVZdDFDTHBKQUZ3WUdkc2s?oc=5",
    "source": "EL PAÍS",
@@ -5260,6 +5597,38 @@
    "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
    "id": "9afd921612b7302c",
    "first_seen": "2026-12-01T01:57:00+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Gobierno anuncia ofensiva “sin cuartel” contra estructuras criminales tras publicación de reformas penales - Radio America",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQVkwWUYxTVd2cjRjSDlOX1Q4T1hHT0JEOEVob0xsakhpVEdDczY2U0NJcmhSZ2FvNmpiTVpCMVJaRlZmTTJlNE9RT3FkY0wtMUViemdnSEc3dGQzajdneDJ3STJZLV8yTGdQQzlUMk9iaEJKbEVVU3Y1SlJRckRkV0hIeHF1ajJ1Zmh0LUxlSi0zRjcxWXhFZnhWNy1jQkVRTmphNlZoR0VRVElsQWRMT3RpZmowWHJjNUdiR3hpUThybkxEa3JSem9OUmIwQQ?oc=5",
+   "source": "Radio America",
+   "summary": "Gobierno anuncia ofensiva “sin cuartel” contra estructuras criminales tras publicación de reformas penales Radio America",
+   "date": "2026-11-03T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "reforma Código Procesal Penal prisión preventiva Costa Rica",
+   "id": "a18460d998ed30cd",
+   "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Cucharas plásticas afiladas, arma cortante de vidrio y aguja de alambre: los primeros decomisos en el Cacco de Costa Rica - Prensa Libre",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZXQ5Ujh0aFdEWkdOeWtLZzBORTY0bUdUV09YcHltT1VDTE1QSEFFT0g0Z1E1NVJwbDdfdnZBenk5RzdoSlZmQzc0Mjc1UDY5OU54SWdUY1NidWp5UWJOcWt4ZTdYdm13cVZDSy1lTzBySXg2NTFSOFhNVC0zLVNiUWVvaGd1dnN6S3JTbi1XSFZ0OERqTTZaVmp6elNKTkJ2em5jemF5eGFSM18wb2FDb0dNaDBDc3hOci0xNUM0MzQ3Uk95Z1ppdENKakY2M0p0SkM2ZUJNZjZFWkN5TFFzWXlxME5VanN4N2hlMzN2NlpVRk5y?oc=5",
+   "source": "Prensa Libre",
+   "summary": "Cucharas plásticas afiladas, arma cortante de vidrio y aguja de alambre: los primeros decomisos en el Cacco de Costa Rica Prensa Libre",
+   "date": "2026-11-03T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "b40882872aaca4d5",
+   "first_seen": "2026-12-02T02:17:49+00:00",
    "topics": [
     "Alta contención"
    ],
