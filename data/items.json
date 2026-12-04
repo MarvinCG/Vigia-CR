@@ -1,8 +1,68 @@
 {
- "updated": "2026-12-04T07:53:12+00:00",
- "count": 540,
- "flagged": 18,
+ "updated": "2026-12-04T20:47:02+00:00",
+ "count": 552,
+ "flagged": 19,
  "items": [
+  {
+   "title": "La SIP alerta sobre una orden judicial que amenaza el acceso a información periodística en República Dominicana - Sociedad Interamericana de Prensa",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM2RZcmQ3SGN2R1FVWGpWdnZ5OGZnRnF0dTh1NExaaXhWTkV1TVl5cHlmcHNYcGdmT3I2TWR5cEhHQ0I5LTN0b0hXZUd1eFREVmgwNUJEOE5TS1Y0N2ZWeTRDWE00X1RqSjlvdHJqVWZybG02NzNwbDlqYmRrOVo3ZUc1LWcwS0RCdU5QZXJEZ1J4OGpWbFR2LWpWSG9xdzlSSHJFMmdTOVBsLUF6OVFfV01Gdy1nN2hMSmVxbzVnNFFCSVJRUzhrSW5HWVZUUQ?oc=5",
+   "source": "Sociedad Interamericana de Prensa",
+   "summary": "La SIP alerta sobre una orden judicial que amenaza el acceso a información periodística en República Dominicana Sociedad Interamericana de Prensa",
+   "date": "2026-12-04T20:37:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "e47a9eb8e7dc5063",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Diario Libre y otros medios ganan caso sobre noticias del Cártel del Malecón - Diario Libre",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR3lLRkx2dWRBN294cDdLYk5fRU1LMFd2eVBBbWg2MEpyN2FNTHF6N1ZpMl85eHRRWlpOOUZSdjl6U0pKUFNCTHk3Z3BCbWlOOXE2Wno5djV5bWVmZUN6WWlXRXpaWWtYbmhHMFZJUmYxN1MzNHVsMDlXYXVDXzhzNUp5TThBb1pIM090M0tlRDhGQTR1enpmWHJvVDJPeldTYTVYRGJSMnJ4MEpqTmxOVzhia01fWjhFTWY3SmI2N0g3NVJNUGp4VjY1NWh4MUtLQm5j0gHYAUFVX3lxTFAwZTlxX2NTT2h3VE1mSmVZTWx1S2RDdW9DeUpwenIxMTRDRjZsUy1FVndLNXhHTXFjZk9WdlowbkRIUTdGcEZLUjQxMG5jSlJIcGNEZ3lxQ0QxVkc4TFR0dWFZcDA2d3pld0VqcEs3Rm9uVWNhRi04SzdWTERmWS0xTkR2UTVhSWRTd0N2N1g1ZmZMVEVhT0VkOFhTc2FDVGpNaThXdWMzeDFCa2t5T0R3aTdCNmhVdms3MTk1RXhiSkIwMUhnak9UM0R6ODVjbGhZeDNtdUJhSg?oc=5",
+   "source": "Diario Libre",
+   "summary": "Diario Libre y otros medios ganan caso sobre noticias del Cártel del Malecón Diario Libre",
+   "date": "2026-12-04T20:11:51+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "45b71eb6a61f1716",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Hay noticias importantes sobre uno de los principales proyectos de seguridad de Laura Fernández - La Teja",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTWJkSG10bmJHbGpucHVQSUpVT0Rld3p6TUZKc3UwYkhLa1YzZzZVTlIyOHF3VDlNVFVZQ3RlT29EVnpYYmhOWW95S01mXzdzZDM2ZEN2Q0pjYXl3VVJGVXZ3eUV2ajNrSV8ydVJpbUIwZF9weHlIRHZEdUR4YnJVejh4ZEZyYkRYVkJmY3lkc2w1LXkzcUtqa3VPM0hJR21aUDU2VlNqZGd1WEhtMUFzb2pRMG9MZw?oc=5",
+   "source": "La Teja",
+   "summary": "Hay noticias importantes sobre uno de los principales proyectos de seguridad de Laura Fernández La Teja",
+   "date": "2026-12-04T15:29:27+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "e8df862bbeed1cc9",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Mujeres embarazadas esposadas, aislamiento y tratos indignos en penal femenil de Colima - Meganoticias.mx",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ1hoYWtuUmdUYnQ1Qi1EcklTck51NlJ4OUNtcDBOTWhEVkQ4bXRMaFUzcmI0OUh0UVdQc3pRY3ZFWXgxSFJEWXBBR0gxSzROYVFWcVBEUGxGS2pFd0doV0JQaVVERjFydmdsZ0kwNGJORlExdmdPdUFkNFFfLUdrQTN6T2RwcmFZcGJELUJSUXRVZ1A4NVFNZUNZUF94YXJjdU9HeWdMVWtTckpoWWVPSnhQMzNsNUkyTkVsTTk3Z29aT05KM3Q2ME1oR1BtOGdfc1E?oc=5",
+   "source": "Meganoticias.mx",
+   "summary": "Mujeres embarazadas esposadas, aislamiento y tratos indignos en penal femenil de Colima Meganoticias.mx",
+   "date": "2026-12-04T15:00:00+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "302fa73ef9286fe0",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Plan de \"cero ocio\" impulsado por Laura Fernández avanza en el Congreso - Teletica",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTlCX1lESDJDWHg5V2tiV204LVNYZDNXMndiandTdkJuVGp1U2IycXZ4T3g4OWRfSkFzdmxmRVFBYkU0dUxfRDUtYUVQMGg3N2Fzd1lpblFzbEw2d0xxZU5wWFV1a1ItTUp2QXA4MVRFMm83SUhIaDhHVWQzcTBDZVk4YjdHeWdYUk5YVU1WQkZpQnJ4cUp0SWxsUW5jQ1R2RlQ5Nk5xMEQ0VVIzZGFCTDFrQjA?oc=5",
@@ -68,6 +128,25 @@
    "flag": false
   },
   {
+   "title": "Oficialismo vuelve a rechazar propuesta para sancionar sicariato con 35 años de cárcel - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWS0wSUxTd1NieGQzUHIwYzBJT20wT3pYc0tsOWx3Ukpzck1fenlxdW9xNTc0M0V5TXdNV09IU1dzR3pkVGV0WFBKaXBmZllJUnlzTTFfYVcyR0JQRG9QWERYbDFLeGNuanZmY1ZyNlkta0VGdTlqcVlWQlNUUGdXYnl5UDdjbXJfeGdVblFwN2U3ZkF1dE4zMVZ6dTRMWEllbVVUODRhLXROaE0ybFE?oc=5",
+   "source": "El Observador CR",
+   "summary": "Oficialismo vuelve a rechazar propuesta para sancionar sicariato con 35 años de cárcel El Observador CR",
+   "date": "2026-12-03T21:41:59+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "e72939915cca81c1",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [
+    "Sicariato"
+   ],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 3,
+   "flag": true
+  },
+  {
    "title": "Estar privado de la libertad no justifica el abandono médico ni los tratos indignos: Corte Constitucional - Ámbito Jurídico",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVDdGb1VENGRxSzVDc2g4ZDBxb25lc0E3MkZkVDYzX0FzWVRHNzZqTk1DaFVsVGpJR3NLZmFYQ0lFNlhNQ0l2M1A4UnJoZ2cxQnoyYlR3TExNQUtGZm9TWV9GV0MyT1JqNWsyZ05VcmtpVXkxQnBTRW54eVMzc09uYnFfa0FGSzFYR3EtbEgybHVYRThha0lsZklIbDBoaE5GY0FLdU1TeXFxYzdEU0V5TTZtSnB2N29TaVY3cmUyalJXbGtoclRwVQ?oc=5",
    "source": "Ámbito Jurídico",
@@ -98,6 +177,21 @@
    ],
    "signals": [],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Avanza plan del Gobierno para pagar subsidios a reos por trabajo en cárceles - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSUdYdVNvSF9pMjUtRmprQ3hmR0lkU2d1ZExqQzAxRk5UQ1ZJTWFYcE5LQWxUNDktXzJoRm96azRHZEtqWHk1NDRrWGxKZFlGT1VUMm5YWGd5VFpjY2ZveE9DVnRhMndDV2l1cGc1X2dIVy1uUTYzaHN0SEJrdmlGNEdvLUJvbmxPNTdVcFNXeWkwYVNWY0RfX2NFM043UEdHempLdEVDQ0FwZw?oc=5",
+   "source": "CR Hoy",
+   "summary": "Avanza plan del Gobierno para pagar subsidios a reos por trabajo en cárceles CR Hoy",
+   "date": "2026-12-03T19:19:43+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "718cd5638bc26964",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -232,6 +326,21 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "f5066433e3b52583",
    "first_seen": "2026-12-03T07:10:14+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Deudas, amenazas y extorsiones: El peligro de las apuestas en prisión - Diario Extra",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQlBSMXdBRVhCaVpTeGMyelY4WmdQUkswMTBPd01jZ1lhbUFmU0xTMWlzVHdFYzZNdmkwWUtNWlFLLTE5bUc5NE9FRmtYU3V1Smg0RHBPOUt2NEh1UlJlYm1NaWpsR1c1VEdCVDJmZ2hxQkxVM0RWTnV4dGREZ0pPX0hzQkt0RkRpbGxIckVNc1ZVWjlROGZlNHVka0gzbnlBOHdwX2lIQQ?oc=5",
+   "source": "Diario Extra",
+   "summary": "Deudas, amenazas y extorsiones: El peligro de las apuestas en prisión Diario Extra",
+   "date": "2026-12-02T18:22:43+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "fa1dc1d56e7f7c9b",
+   "first_seen": "2026-12-04T20:47:02+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -530,6 +639,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Sospechosos de homicidio en San Juan de Dios de Desamparados - CRprensa.com",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSkw3bFhwMTJNcloxRGdpSkdGSHhHRHh3bVppT2tSME1JTERlbWYzblBxUkFudEd1eGJrdkhWTEpXLXRBbmlqZTBqRkpUSnY0QnN6dXpITjNXYnhjMFFjUk9nUnNkZHZra0p2ejFSZ2FpWG9VMFI3NE1Oei1jWEYwbEVyT3M?oc=5",
+   "source": "CRprensa.com",
+   "summary": "Sospechosos de homicidio en San Juan de Dios de Desamparados CRprensa.com",
+   "date": "2026-11-30T20:35:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "3526ad62d3227b38",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
@@ -2186,6 +2312,23 @@
    "flag": false
   },
   {
+   "title": "Rechazan amparo de reo que no fue postulado a libertad - veredictum.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcC1LQnItX3RabEZ5dHF3VDNlTlZwNTkyTDcxZDYyenJTM1h2dENMbGsyM1FjLVhNNHZSMlV5MkdRMDgyUTkyamZZNVlDaU5aVmlHQ2Itd0g0NXhFYUxwa1k4ak8xMVVFcEVRaURDNUE3NnBEektYaHNaN1kxamNway1STXdTaDBtTTlMcUZvV2ZPckhOQ2dDaDYxVUpoTUVjTnVRY3N2R2lSVGs?oc=5",
+   "source": "veredictum.cl",
+   "summary": "Rechazan amparo de reo que no fue postulado a libertad veredictum.cl",
+   "date": "2026-11-20T10:37:08+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "a8f882a8661bdcd9",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 2,
+   "flag": false
+  },
+  {
    "title": "PJ rechaza pedido de Jefferson Farfán para que Magaly Medina vaya a prisión, pero advierte a conductora - Infobae",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdHRVLXJRVG9sd3prTDYwVkZIcGtaTDh2T2V4cGdrdkpFYjJyNTVUTkxkbTNscWpzNnZ2aHBlQVEwS0dmcjFPc3RSWDRNeE5Ram96VzNQV3U3aURtSnctbU8xMDVDaUtsTEQzZnlaY2ZPLUFBSXFqTWVhVXdPeHFKTVV0Y2lZbW5pMFRRWVc2aGZWZ3JtaEpENTRWN2pKVG9zZzVackhZWG43azlqbEJucEdKMkpFZ2o3azVVSVJPVklFVHJzLVFZbmZqaGhRbUNOUkVfLTVfWENIRUHSAfYBQVVfeXFMTnVOa2ZOazNoT3dBMTk4ZHdaWm1Na0R5TXg2LUFuUHdRSTZDZDVlUU5NVXVZdmR1QmtkMjRKWUZ6OUhpR0Rwc1JKZmlYdmNlSURwQ21KQVRaYk96SV9jVXk1eFYyZ0tFaEkzTjNlRFRTSGVibmZKZndkX0pDVEpKdVY2X0ZSUS1vR2REZ2pmSDNtTXRmY0UzX3Z0Unh0NmM1ck1PZG9BMlYyM0dKZTZDR0g4Sm8tTFp0SEF6dG1WeTRhRm5qQWtBc3Z6UWJsRzFRQjRaQXZyVUVtUXh0WnR1Yzl1YUIxVDUzbUlaR29IZ1FNZFROTEV3?oc=5",
    "source": "Infobae",
@@ -2245,6 +2388,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Tras video de Araya Vlogs, trasladan reo del CACCO a Máxima Seguridad - Diario Extra",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQTlxNHM1c2kzVzJHeG9vai1ja2tGS1BWdFp2bmR2a0dwcWxzNGlFYVpsbkRKMlEwdkxJYXY5amNCQ3NlQzlBNmVoLXZWaUFPRWZLM2FRcTVDZjdNeDd6R3BDOGIwUjRlUWh4anlFUTRSRU1vNnVuRUc4ZEpmMjJORjZmWk1qZWFreUFybTFsQ1BYa1M3d2kyS0swZkpQdVJDZ2stWGltTEY?oc=5",
+   "source": "Diario Extra",
+   "summary": "Tras video de Araya Vlogs, trasladan reo del CACCO a Máxima Seguridad Diario Extra",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "5c57e79893de03e6",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
@@ -4755,6 +4915,21 @@
    "flag": false
   },
   {
+   "title": "Costa Rica obtiene fondo de $300.000 de la OMC para fortalecer la gestión pesquera sostenible - El Mundo CR",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMFdNZE1hc3M0WC1SUUsxZXdtdmNYYm9xMmVETXozaU1ESHhjcjU5bnhTTVBBUnZJZ04zeUJYZFBRejEtNW9tNTkzbzlPWk8yYVBXcmF3XzJpcGdMcDNEOHJwTy1TX3hrZFRVdmotVkc1VXhMN1BtWlBCNEdXejdHVmVOSXl1dlkya2hvcTF2MDFvV3hqQ3NZOFFScWFSQVJESGxSSG5VMXdxeTZjaE1sZW1LM1JFZU5UaXc4bGN2RTc?oc=5",
+   "source": "El Mundo CR",
+   "summary": "Costa Rica obtiene fondo de $300.000 de la OMC para fortalecer la gestión pesquera sostenible El Mundo CR",
+   "date": "2026-11-10T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "fcf043d69a4f309c",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Se presentó en la Facultad de Psicología la sección de salud mental del Informe CPM - Indymedia Argentina",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdEhlRnN1cTV0aUtoYkJwMUJXdV9JaU44QXBSN2tPeWpRWDJtMnRsV2JVQV94ZzhpUFV5dzFuQmJyWFh5WFlaYWhXOUtETUhhNmswWVJVb0wtLUt0cWZ6TVlUSENaQ3IzS3E1Z3V6THBXOGRjdUlVelpIOEU3MzZZQ2E3eHNlVlZsemxoczBXYldDZFBZemF1X3JOVnVMcTU3eTU0elRveVhHQzFiaG1ndl9IRUNVMDNiWGpKSGc1MnZqUWs3MFE?oc=5",
    "source": "Indymedia Argentina",
@@ -5485,6 +5660,21 @@
    ],
    "signals": [],
    "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Juez del Tribunal Constitucional reconoce a Miriam Germán Brito por su defensa del hábeas corpus en República Dominicana - Diario Libre",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmZMYUR0RVlVOWZYX3BqY0NnZHY3ZkxsdUQ2OUJTMlp2ckF1UlZVZ3k1WGlrN1JNMUd4SGVKYWlPTkk5UVJ1am5VSm5nMGd6cnJyaktGZlJEc3Y5ZlZsdkhodDAxbEZRekNQNGVNN0xhbWsyYktHNmpENlBpTkw0OUgyMTJabVAtNXdMcWk4MEpBaW9mbGJZRFVEbnRySUlWRE1OQ2pYc3FoUU02eERBNzNLLUdMV3ZtQlB6RVh1OXQtVFJHM3Bj0gHMAUFVX3lxTE1hRVdxdGp2VkhjcGNuYkhzdzJ6M3dOWjVDb1U5M2c3NUJLUDJ6MDBjQ0t0ZWQ3cldnS0pFcTJvcTZld2pXeHhWb1V0d0VYcGRNaDROVXRmWXNTY3E2bDQybGR1eHk5bUVlYndIRGt5MEVXYlg3MVFNdmxtS2phdVRaR1k5RS1GZWpuTnV3eENnZmtPTWswaUgyZEs4bS05Yk9POFFaUS1rN0prbFBLdHVqaVFwbzRFTVFmN1RKbndQcEp4blJ1cUt0a3RKYg?oc=5",
+   "source": "Diario Libre",
+   "summary": "Juez del Tribunal Constitucional reconoce a Miriam Germán Brito por su defensa del hábeas corpus en República Dominicana Diario Libre",
+   "date": "2026-11-06T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "5fe5ca4252ac637e",
+   "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
