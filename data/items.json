@@ -1,8 +1,212 @@
 {
- "updated": "2026-12-03T07:10:14+00:00",
- "count": 515,
+ "updated": "2026-12-04T07:53:12+00:00",
+ "count": 540,
  "flagged": 18,
  "items": [
+  {
+   "title": "Plan de \"cero ocio\" impulsado por Laura Fernández avanza en el Congreso - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTlCX1lESDJDWHg5V2tiV204LVNYZDNXMndiandTdkJuVGp1U2IycXZ4T3g4OWRfSkFzdmxmRVFBYkU0dUxfRDUtYUVQMGg3N2Fzd1lpblFzbEw2d0xxZU5wWFV1a1ItTUp2QXA4MVRFMm83SUhIaDhHVWQzcTBDZVk4YjdHeWdYUk5YVU1WQkZpQnJ4cUp0SWxsUW5jQ1R2RlQ5Nk5xMEQ0VVIzZGFCTDFrQjA?oc=5",
+   "source": "Teletica",
+   "summary": "Plan de \"cero ocio\" impulsado por Laura Fernández avanza en el Congreso Teletica",
+   "date": "2026-12-04T00:58:02+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "f23e358b4bcc7626",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "El fiscal general de California considera inconstitucional la pena de muerte y no la defenderá ante un tribunal - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNmlUNm9WUWdOR2U5X19yeHc4dXV1TW4tQnI3aEI3dm4xeVE0RmszRl9yQ0VNVk91Z0lNVVVCYUczWUhGTnRQZmN5N0tfNlhzbENUVktXWEZKS2F1R2pHR3JGa2d1LXUxeHNsQmJaUnU0WFN5cFpiaVMxZGNyNE5oTzNaMmdtSGVrVDFQX28xUFNzVzI1SUw1QU9MTk1Yak05a2pDU3d1MWlDYXE4X2luMlI5aDdyTWNCbnozNlBmamc0QzlLd1BJVEZXbC1rTTNYdzlEYlNpYVRXMHltTHZFYmRlRldHLWZIRDFwYTFVVzFYa0No0gGPAkFVX3lxTE10LXdaVzM4dlNKRmh6eHQwdDdXR2RXTmUtb3d2THZFUFloanJsY1NrYmZIQ3E1MHpiYXhoYnhGNXB3dmVSXzMwVmVjSFlSaWFzNWs2VGc2dVlaS1ZmZ29ITk5GdTdROUtJMjV5V19NWHpnY3c3blVEaGV4VGwxSU01c0hWdFdldUdmaDl1WEFCTnQ1QnJIemd6d1Q3MDZBOHJZYlZHVXdKb3pvMGprN0NLYmppcUx4Y2JOV2pJbENHSnZmRFlDb2QwR2lzVWZYTGpPM2JudFhSekRZSjZNejJSNE94Z2lmUVRRYlVzTGY3aHFYYzc5Y3JDbXZzaExlMVFlRW55YWdnZmNRcndJeFE?oc=5",
+   "source": "Infobae",
+   "summary": "El fiscal general de California considera inconstitucional la pena de muerte y no la defenderá ante un tribunal Infobae",
+   "date": "2026-12-04T00:42:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "6d978d86fed9981b",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [
+    "inconstitucional"
+   ],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Ley de cero ocio en las cárceles sale de comisión con votación unánime afirmativa - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObm9HZF8tTk4ycE9UZTRzSnh3VE9PeXhFU2pQb0JjLXpMekhIdlJpcTJucFEyZlE4NE9SYVhfQmgxRVAzQXRGdU5TaXJIWXM4REUtOHV0ZE9GWTVybUxDWXJxREhOQWpETFZodUc2UjNKd0FnS2drOVBQMW5YSENqM2FmZFpGRWxIeGxjQUtjbnAzcjRaWnBVbmRCRlZDdEE5RkpDS2RZNTE3TzFQ?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Ley de cero ocio en las cárceles sale de comisión con votación unánime afirmativa Delfino.cr",
+   "date": "2026-12-04T00:36:30+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "f502ed410865741d",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Ejecutivo insiste en necesidad de sancionar reincidencia tras informe de Corte Plena - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVNPd1dScTJ1Z0VYQjcwVzdkNzhwTVR2ZkpTQUNtVllIUDRlaTNOUHoyTjNveDZ2Nm9KRktWYUJ5aUY1N2dqSk0xaGFwQ3pnbngtVjc3dDU0MUdXckxkblgxRnJHUDdtR2lDZ1BSM09KUzFXUUNPYUxWZjFEdmhQX2tGQWdoRUVVdFZEenNoQndWb1BFbnQ2TElrVTN6Z3NwQnJZcm9DcTFTMW9rUnZzeWxIWHdjaHVETmFFSlA4dk52dmM?oc=5",
+   "source": "Teletica",
+   "summary": "Ejecutivo insiste en necesidad de sancionar reincidencia tras informe de Corte Plena Teletica",
+   "date": "2026-12-03T23:59:57+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "fd1448d9ea02a632",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Reincidencia"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Estar privado de la libertad no justifica el abandono médico ni los tratos indignos: Corte Constitucional - Ámbito Jurídico",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVDdGb1VENGRxSzVDc2g4ZDBxb25lc0E3MkZkVDYzX0FzWVRHNzZqTk1DaFVsVGpJR3NLZmFYQ0lFNlhNQ0l2M1A4UnJoZ2cxQnoyYlR3TExNQUtGZm9TWV9GV0MyT1JqNWsyZ05VcmtpVXkxQnBTRW54eVMzc09uYnFfa0FGSzFYR3EtbEgybHVYRThha0lsZklIbDBoaE5GY0FLdU1TeXFxYzdEU0V5TTZtSnB2N29TaVY3cmUyalJXbGtoclRwVQ?oc=5",
+   "source": "Ámbito Jurídico",
+   "summary": "Estar privado de la libertad no justifica el abandono médico ni los tratos indignos: Corte Constitucional Ámbito Jurídico",
+   "date": "2026-12-03T21:06:17+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "331eea94a5eca18e",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Nicaragüenses encabezan las víctimas extranjeras de homicidio en Costa Rica, con 92 asesinados en 2025 según el Organismo de Investigación Judicial - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNN1lzUVppWGpmdEF2VGVsaWpRd3d6X2k3U2Y5ZVJCRkRiV2hxdlBGZzEwUl90RHUtTGNSUUdEWno0UVh5R3dJRlpuakJxbVdKaEVrTnZoMk5iU01sNExpeDBOcG5OOGo1TDRwN0JJUjdsSXotRm5EU3hORWhJOGxuVnducU5GQmc2SWpzODZyaklMdHRiUWp4TzFtUzd2MmdnZ3NLVFJlNC1zaWJTOWpUbnlhd1pFZlBIcDRtVzFsLTlzM19KZTZIeVN5UjFuNnMtSVc3Uk1XUkdBZDVvLWExZ2o5ZHBpc21OQmgtOHdVUGJFc2dlbEktblpPMU1RSTQzUF82Y3VvNjhMMEtWa0poZ1ZONjRhOGVZdk1ja9IBtwJBVV95cUxNMU85RmRybWRnbW1wS29aNHZOVzlIY3JFdnVUckJCY1NPQWhSZS1wT0l4c1gydGZkLXNPeFRiUlR6M05oekJFWGxSS3RqSDRVVHhVNjByMDJiY3BQU1VPWnczODFFelhhUWFQNVhMc25FaTVJYUR5OEFqVmF1S0dlZEpPT2plcGxKbjRxUDVQUEVMMXBKMnUxM1I1aUFUSjhuOFdBcHVzYkFlOUoxSVlHM0paMERKOGcwZ0oyLTdQTmdxdE16Q0MwTUZpcG1XU2cxNUtzeVpNZTM3NXl3VGV6Q0ZubDRLRVNkcTNOdktUeGlZLUNNaktIVXJHUXhwNzNETUIxMGRIbEFPZTRlXzdCbjBSanU0UDJZRUQzRk91Y3RmV0lULUhpUmdRdHVCdkZ5SXROVFJrMA?oc=5",
+   "source": "Infobae",
+   "summary": "Nicaragüenses encabezan las víctimas extranjeras de homicidio en Costa Rica, con 92 asesinados en 2025 según el Organismo de Investigación Judicial Infobae",
+   "date": "2026-12-03T19:38:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "7c6685e52ab822b3",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Derechos de víctimas",
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Comisión de Seguridad avaló de manera unánime el quinto proyecto de seguridad presentado por Laura Fernández - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN3ljaTZ1WHFETkZJRlJfelNXWTdCbDNYdXNUQlFMNFVDVWpDWXc0ckdCRXVtS1prUmdERF9Jd3FyaGZWa2JZOGJISzlldWduVHJhOWp2R1pkUDhXX1ZIYVBYZTNxNC1wd2ZMSThaSkZEOS1iOG1OdGtIeklCY2Nwb0RiWURVOVFTTmlHenFidjRxemNEcWFNZG5qUHVyelBMc25iTmxOaFZVMmMwSHhTelM2LTBRUE1oaXI3M3lScktUQmlFSXVweVRZZw?oc=5",
+   "source": "El Observador CR",
+   "summary": "Comisión de Seguridad avaló de manera unánime el quinto proyecto de seguridad presentado por Laura Fernández El Observador CR",
+   "date": "2026-12-03T18:31:49+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "ebd5e9c96e925942",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Condenado a cuatro años por persecución en Jinotega queda en libertad - Vos TV",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzdVc2xpZEF2Ry1BSnlpSHBySkhyZ08wSjZmZGtEMEFxMW8zWk4xMXMzUzh2UzVWZXZWNWRwZ1hMaUxBZ1VMalMzZ2FveC1PQk1zcFNscVlOamtqRUlPNktpd0VrRncweUE5VG1CY0ZReWFLWllmeU13OFYzdUk0TDNyc0xZd3FxSE5qMENDMHpqM1Jwb0Q4ag?oc=5",
+   "source": "Vos TV",
+   "summary": "Condenado a cuatro años por persecución en Jinotega queda en libertad Vos TV",
+   "date": "2026-12-03T17:31:18+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "0af93b0c035b410d",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Comisión de Justicia aprueba informe de segundo debate de reforma al COIP - Lexis Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaEkzNGRnSVctbmozeDVudW95am90bG1HWWV4clNOS0VuekYzQTR4NXJpQ0ROQ3ZqcnhhdzV2eHY3LW5hUHFubDNDemJ0TS1aZTRPaFZ5S3VadUp6bVRIM2pxelhHbEV4SDNlcllVTklMUm0tdzhTQ01mem1BMlA2S1FubF92VldpcDlfaVVVU1A2akpWU2NnM2tCalNhOTRQNTBUQnhQckNvVzQ?oc=5",
+   "source": "Lexis Ecuador",
+   "summary": "Comisión de Justicia aprueba informe de segundo debate de reforma al COIP Lexis Ecuador",
+   "date": "2026-12-03T14:16:38+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "cdcea921e36c994d",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "¿Qué políticas penitenciarias respaldan los diputados? - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTVY5a0lheVctMGozb0RMOUY4NWxXR2NacG9JQXRWMTM5dE56Mzgzd2FMc2dHU0dnMkJDclFzajFyMHFvNlVDTk92NndzRnZVVWRnZUR2V2J0UHFaZW1pRGJDeXZrUzA2Q2IxZzlzUVBiSGJ2ams2NmVJUUROYmtwVXdzbWpEZw?oc=5",
+   "source": "Delfino.cr",
+   "summary": "¿Qué políticas penitenciarias respaldan los diputados? Delfino.cr",
+   "date": "2026-12-03T13:49:49+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "3d496cee46c672fd",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "La prisión dentro de la prisión: el Cacco y las restricciones de alta contención - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVRCdU9ZeS04TXNhZlplSlp5WGZaMExydnd1YlVMNUFCekVoODNfZ2NSeUJIYmw3eGhablBoWHdFQnQycTJxSHVyV2JrVzE4azdnbkVmeGpoSzhXcEZ5TDhBQndiZVFVeDUzb2ZEQkNtVm0yRHYxeU5maXZpeE1YMW53U0dWaGVVWmI5RmduZG03SGZsV24zU1g0QWEyRXNnLURIZVhKMXZpZw?oc=5",
+   "source": "Delfino.cr",
+   "summary": "La prisión dentro de la prisión: el Cacco y las restricciones de alta contención Delfino.cr",
+   "date": "2026-12-03T13:40:53+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "4c1e167a22bd5c45",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Cárceles al límite: Un vistazo al sistema penitenciario costarricense - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHcxV0FJV3c3Z0tDU3BNVGNRYTAtdEd1VkhteUpJUzlJb21oT1hiNzdBQ0RYSmE5U3NfckMtc2EwQUFCLUdYQUVfVzY0UEUyUmxyZHZDZWQwUlh1QUJFOTJiZDJtVnViNlIwX1NSX2Q0Y0JWWFNhWU1LVGgtbVE2MDlEcnpscUZhZUFvLTRKUGdYQnZ6Vk9rS2NyZw?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Cárceles al límite: Un vistazo al sistema penitenciario costarricense Delfino.cr",
+   "date": "2026-12-03T13:36:47+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "0eb8d8d9328702c1",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Presupuesto 2027: el oficialismo ignora a Servicios Técnicos y desafía de frente a la Sala IV - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdVVWQV9wV2g0T01pUWxTODBkV2l1Z1NZeDZ0UVdNYzRXV2RpVzVWUV8xSmtyWFZvU1FrVHNpWmphbDdwUzBFOXRESTI5bDJNNG1zN3FGa291Vk9MWDBYcEd4RjlLc0xnZWMwVC1oTXdSMHBRYi1QcDRKREpRQ2lweXQ1Y1FCSU4wanVJWW9jOUNZOG1kdzFoSlhRdUxLcUtKQTgwR2VXNW5pVHd3azhWN2podEt4VG5QOFVz?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Presupuesto 2027: el oficialismo ignora a Servicios Técnicos y desafía de frente a la Sala IV Delfino.cr",
+   "date": "2026-12-03T08:40:43+00:00",
+   "category": "tribunales",
+   "query": "Sala IV acción de inconstitucionalidad reglamento penitenciario",
+   "id": "e32cc2be9e036f93",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Nicaragüense recibió 17 disparos, perdió el control de la camioneta y murió en Costa Rica - Infobae",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXRhT0Y2OEFtX0RPdzA0SmZxNjlqOHlwR2dxNXIybHp3YXNMb21hSXg3SWpYNV9JdnpzbmxhaXIxTzlUNHpndVprdGhfV2ZZa1VNalA1dXpfVVFYZDBfWGQwb2FLRVZRdFZ4V1ZhMjNSZ0lDcHBBeUhFNThkYk5DLW1GVVpZZUM0T0VkZnQ2amMwTzAzUzFSMGZBdXB0N1NrZkp4WXFzODV4a19HdW1wY0d1MGlza0Y2VGsxNGdiSkt4el85SlJnTlhXcTRHdFHSAeoBQVVfeXFMT3FobDlSbWxUSExIUTBHVXlGTXJWUWpIWDM4T1pNZXdDWmFXRFNUd2hHUURqOFZ2RVdQVXdwaW9Vb0RCUFg4QlhfN1N6UFFHQ3hWaDd6djQ2VU53bmlKN1pWZE1TdVlpdEtaa3hMbkNwZmNCb3FkSTdvOTZaNjFnT2NjUy0tQnVGMTNpWFZ0SGNySDFtaUVmVWk3WVBEOVY2bFQ3blZUa29DN3VUcDI4cEhyaTNYS1BPeWdRYURqeUdDbU9NdWZ4cDlIWTZxb2k4U3hrclV2OGctN3ozSzZ6bUZDaUlWZ2QxWkdR?oc=5",
@@ -43,6 +247,21 @@
    "query": "Juzgado de Ejecución de la Pena ordena",
    "id": "85d94ac06a12c348",
    "first_seen": "2026-12-03T07:10:14+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Las cuatro trabajadoras de Sierrallana condenadas por acoso deberán ingresar en prisión en un plazo máximo de cinco días - Cadena SER",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPTjl0OV9pbVNudzV1UGQzWG9wWERrbi12N2RZcGdSZnJybDdiYTNQLW0zZmloZHVoYTBqUF96VExoRHQ0MVFRMzlnY1puTHB5YnVUQWtNbU9ZUlRuRm5yc3Z5US1OOFpNVURrZ0lxT29ENkh3ZVVXNXZta2NnMzlDbUw0VVJWN0EycW42RVZmeUZZclhHU2hHSHBIdmpzeWtpcWRxXzFra0dsY19pOHZuSE9tc19FbWpYcGNpc25MQ3F1LUNaY2Nta25VakdLR3NHdHBwNmZXb3pzUjBOQmNlZjRHV1NrX3IxY0NvNEQ5WDVBS0dFRDRBMHNBZktFT3J3T01wNjNzWjk3a2NEb3lKTDZGWjdRZFBJTUpJRmVNdUrSAaACQVVfeXFMT045dDlfaW1Tbnc1dVBkM1hvcFhEa24tdjdkWXBnUmZycmw3YmEzUC1tM2ZpaGR1aGEwalBfelRMaER0NDFRUTM5Z2NabkxweWJ1VEFrTW1PWVJUbkZucnN2eVEtTjhaTVVEa2dJcU9vRDZId2VVVzV2bWtjZzM5Q21MNFVSVjdBMnFuNkVWZnlGWXJYR1NoR0hwSHZqc3lraXFkcV8xa2tHbGNfaTh2bkhPbXNfRW1qWHBjaXNuTENxdS1DWmNjbWtuVWpHS0dzR3RwcDZmV296c1IwTkJjZWY0R1dTa19yMWNDbzREOVg1QUtHRUQ0QTBzQWZLRU9yd09NcDYzc1o5N2tjRG95Skw2Rlo3UWRQSU1KSUZlTXVK?oc=5",
+   "source": "Cadena SER",
+   "summary": "Las cuatro trabajadoras de Sierrallana condenadas por acoso deberán ingresar en prisión en un plazo máximo de cinco días Cadena SER",
+   "date": "2026-12-02T14:10:16+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "8b59f8c165457607",
+   "first_seen": "2026-12-04T07:53:12+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -679,6 +898,21 @@
    ],
    "signals": [],
    "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Chavismo aprueba presupuesto extraordinario con 29 votos pese a que Sala IV advirtió que requería 38 - Delfino.cr",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0JSdE5SX2NsdXA2OUNsZ2tvZi1FQWRqbXNvMF9NNnc3dllpMGNLTmNCRkdWRTN5NnFrWkY4ZFlva3dvNXhHOXo3UHVVLU14REhkcVc1VWhodlBoZEFvZVlZMzBSSTRKamhYczlibzI2RWJCQ1Z3UXhBU3Bwbl9HemtjdUdXckRqQnNLYTdaanktMTZZRFFaeUIxRWotRVVMdUlOYVpEVzFRTW1VOE9ZT0tyOTl1bTZsa0tMeHNnZmdqOFkwbkE?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Chavismo aprueba presupuesto extraordinario con 29 votos pese a que Sala IV advirtió que requería 38 Delfino.cr",
+   "date": "2026-11-27T05:58:46+00:00",
+   "category": "tribunales",
+   "query": "Sala IV acción de inconstitucionalidad reglamento penitenciario",
+   "id": "cc821ec8ed1f9229",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -1703,6 +1937,23 @@
    "flag": false
   },
   {
+   "title": "OIJ captura en Quepos y Parrita a dos hombres que permanecían en fuga por casos de homicidio - CRprensa.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRHVPb21kWDJrSnJualE0dm1qRGxmY1RpcTQwSjJJUUFmSlNMWGZJV1k2SmR3V1RzRUp0UmdBMnhvM3hFNTlKMWNkMFJVOFp2QW1ma0s3MTViNU4xcDIzZFZqTnIyOFlpd3pjZmxGSDVCNC1DR2hCa09QbElXYU4zZV9KYTVPMGNSbDl5TDQ0SnlxQ1kxZVJTbDdGLUJCMUpYejNLS0w1YTNwOUd4NlVZekZla1RTMEhQekZKV3M1WXRsOEE?oc=5",
+   "source": "CRprensa.com",
+   "summary": "OIJ captura en Quepos y Parrita a dos hombres que permanecían en fuga por casos de homicidio CRprensa.com",
+   "date": "2026-11-20T20:05:49+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "0c2b8f1688247911",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Presentación publicación Estándares de derechos humanos para el cuidado de la salud mental de niñas/os y adolescentes - GUB.UY",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSlJTRzhPd3ZhTE45TTFmckQ4OUlYQW1KTjJxWHJyRkVtOXpPeDdmUDY1bTZwRW85QWJPeVZQSzVIcC03azJnc3drZkRMNV9TY19iOEpaLWxxZzVYQ0JmTnpoYU9jRmtzYTMxcEc1bHFRNFZNQ2ozQjNNdjdkOFppZzJuNHJkVDkwd0wyYTZZdTVIbm84LUlHUDZjLXJqZXZEN08tMUZ4Wk45MnJrMjlMZnFyUUNsV24zbWgzWWdNMEpROGstMWRpRGVKQXM3OTFzV2xidzJKMTlGNlA3R01jSWx3cHluQnJRdm9qd3BYbw?oc=5",
    "source": "GUB.UY",
@@ -2405,6 +2656,40 @@
    "flag": false
   },
   {
+   "title": "Video | Así ocurrió el ataque en el Cacco que provocó la muerte de privado de libertad - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTU9nRjV0U1J4VjRnV2F4Y2dTUkNKOEYzYU9NM0NqR1JQY0J1Tk9RaE12ZTdEcFlXMXpDbnFhS192a1NFVmdWcU5KUmx0Z2E2bHVDLWt2cjJVYnMtSHA4NU9yRmJxLW42WmdhNHBLQ0FiMzhpNUdFc2dCMTR2UERfM1JoeFJaWWttU2hXczlWRkc5Y1FVY2dHN2lPcDRyTEdROEpMRG1oWXpMYmM?oc=5",
+   "source": "El Observador CR",
+   "summary": "Video | Así ocurrió el ataque en el Cacco que provocó la muerte de privado de libertad El Observador CR",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "7772e54ed87368c6",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Recluso agredido en el CACCO: Fallece en Hospital México - Diario Extra",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU2xGUHl6ZlR5WmthMzdGLVBsMENZWmlYUFBsbnVSMUM5OXFqaHhzdEtLZk4zYkhWLTlhV1lDdmpGN1ZscmNscnVYNEVld0xVTzBwVlNOUXR0bUttVmswOFB2WGUtdHNESE9wa3NxQVpSQVBSM1ZUNkM0NHZoc1o4bEJXS0Y1LTFDUU13?oc=5",
+   "source": "Diario Extra",
+   "summary": "Recluso agredido en el CACCO: Fallece en Hospital México Diario Extra",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "bbe6fb2d5f2b7d4d",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Sin verdugos contra la tortura - Plaza Pública",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdnRVUDV2Y1lDeEUxSW1FRWVScWNrblV2MkdSQkZ3UHNjakpzS2ZTYnF5TEtXa3N6RkE0dTZaLTRoWkpIREVGRnUyR2RkN0Y4b2N4NHZyQTJzRzZGUklnZHdMMGJuYm9icWVxa3BUTnhOU09FVVkya3VBVU1ldE9RSA?oc=5",
    "source": "Plaza Pública",
@@ -2587,6 +2872,36 @@
    ],
    "signals": [],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Ombudsperson de Iberoamérica defiende la independencia de la Defensoría de los Habitantes y respalda a Angie - Culturacr.net",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtSUFqMTQ3Tm90VGJRZy10NTFJbHRlQXl5Z0hOT2s3Vm0xaHdyaGtyMDRGMDVJN29Ra01udXJCMHY0M1FrZC1nTXBJNUxiZW13QUlhTVNxVWMzaVVTREhvQUlQbW9aOUZrNk5tM3JuanJnZmQ1R3Q3TdIBfkFVX3lxTFA5TnhYQS1PUlRCT3ZmVmRHYVkwckdvZ0ZHaTVLQzhuR2RmZ0VQN1RyMXQ2eDBlendNaENfU0pDZTE0N3ZLOW9xSUdPU3RZYzZOUS1oMjZ4V0RwVmlFWjhxVkYyQlVwbXZZZHJVc1ZuVHROME5TZzlyN3pEWHZ6QQ?oc=5",
+   "source": "Culturacr.net",
+   "summary": "Ombudsperson de Iberoamérica defiende la independencia de la Defensoría de los Habitantes y respalda a Angie Culturacr.net",
+   "date": "2026-11-18T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "Defensoría de los Habitantes privados de libertad",
+   "id": "08c4eb3aaebd5b28",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Fiscalía investiga 13 denuncias contra ministro de Justicia por presunto abuso de autoridad en centros penales - AmeliaRueda.com - Noticias de Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVTdmU3FLVWlPaTctWExVbFdoZXpmdjhOVjM0R3hlMTd4Z1hoR04tMmdUR2UyRXNhMnd5SFRNeEl5aGc4YjhJa2l0NkdIXzBfdVhJaGtoUWhneTlEYnkwMHZqcktkNFJmdUFnTks5WFhFNXRaN0l6N1pVOXlYb3ltb05qZlhoY29HTllaMlVIRmttT0EwQThHbExtYXNldWUzenRCckRDUFZaMnNnb3VndDNSN2xud3p4X3U5MGx2cllTeFM4T2E0WmZJdWJkUFlpWDg0LS0tWmEtR2JUOEJWUkNn?oc=5",
+   "source": "AmeliaRueda.com - Noticias de Costa Rica",
+   "summary": "Fiscalía investiga 13 denuncias contra ministro de Justicia por presunto abuso de autoridad en centros penales AmeliaRueda.com - Noticias de Costa Rica",
+   "date": "2026-11-18T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "08c36faff54dd224",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -2833,6 +3148,38 @@
    ],
    "score": 3,
    "flag": true
+  },
+  {
+   "title": "Fiscales y familiares de víctimas demandaron a Gavin Newsom para frenar la conmutación de penas de muerte en California - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaDBSdTM4ZllwcGFIX2tjYTF0emF2dXEtNzdlRGtBN0JDZVRPNTNqd3gtdjNFbFNjV2NUdE1COTRCNzF6cEp6WTBpUmpuTWt2WWZaMGlvR3lzYUpyTk53OTNsb0FZV2phVTFMcjNmRmdkRnlDNzZ5Y0JoX0JUeWszRHA3TmtLM2hZUGZsa25xdVVUTDFKQlVJMDlVdzRDUjFObXdIN2lzVlRQY0M5WWw3c2xGUVdYZWFRZGdMT2lwX3psQTZFaEdmZ1NUbWF4RzY5ZDA3NzVEakdFbWNwcEJQSFZoZEktOER1UE9oOU9lM1FzODlpSjE2V2lpR25JTm_SAZoCQVVfeXFMTWE3bDNSSWZpNl9janZfUE9qSGctQkU4LVZXNWdEcjlCSUZPV0xmY3h5UkJjUWowa3NjWWMtb01IWTVVSFVIcThwZnp1R0gxb3hmcDRNcWkzcEpLOWpqdWxCTnZ0aElxb3M2TjZzMEE3V21mek1UX3ROcEw0Y1RnellFT1Y0cEdaZnZVUTFIbzdoc19QTDBlTUsycWYzVjZaXzdvdGVLQVBaVVA2S1p6ZWdVRk96SUY0NFFNUHJBcnlKOTUyajVMelJYR1ZSUmFEX0FwYnJlV3VmbElqOWZpRngyMGx6LWRBeVNLdjNfYXBvYkgyeVJaLUpEQ0NPODZKbGZOMG5EVjV3Zk91VFZ0aVhnRzFFQy0xU01R?oc=5",
+   "source": "Infobae",
+   "summary": "Fiscales y familiares de víctimas demandaron a Gavin Newsom para frenar la conmutación de penas de muerte en California Infobae",
+   "date": "2026-11-17T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "c2a15e931b38f75c",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Derechos de víctimas"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Denuncian que Corte Constitucional de Ecuador vulnera objeción de conciencia ante aborto - EWTN News",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNN3ZHOEhYZzZESzRULVl2ZlVSTlZaeFlRNUdfQWpUMVlZLWY0a3duZUhjTm9mTkdGeG9yZHUxZTdKd0lrc29RMkJxdUV2bmw4cFhxN1VOM1RvYjlUSUNKQnpoNTRyVk1KT2RBeTZzTDEyczh4djRSeXZtRXFOc1pXZ3pHOTk3VWZHN2szclZCMXdZYkptZzRGNG1pMVBzRjJQTElXOHpHQXJqdE1SQUtJbnd6eDBRRTlWV0hESDNSa0pwOUYya1doU3dR?oc=5",
+   "source": "EWTN News",
+   "summary": "Denuncian que Corte Constitucional de Ecuador vulnera objeción de conciencia ante aborto EWTN News",
+   "date": "2026-11-17T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "3100c48f27954aaf",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
   },
   {
    "title": "OIJ ingresa a casa del periodista Camilo Rodríguez - Teletica",
@@ -3784,6 +4131,23 @@
    "flag": false
   },
   {
+   "title": "Fiscal General asegura que supervisión en el Cacco respondió a denuncias de abusos, torturas y violencia - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWFOcXB0N2N2VVVYTDlveXZVaXJkbWZDRUhtV1FFbkc0NHZzU3Bwdi1GTkdkbEN4SGFNQ2tDLW1FUVF4SUhObWlpUGpfZjk5QlpuQkZDR0JYNGp0MmI1R3JGR0hycXdyUFF5Y2JkSFJRMVpqX2ExUDhYYmZmbHV6M3FHdVg0c1dwbDQtaGNiR1QzXzhiSDRLb2t5MnVHeXl6ZzRiYVpEZHBNWmpwSVhjVXFGb18xVEQ2TVdpR0dUVGRKZVJv?oc=5",
+   "source": "El Observador CR",
+   "summary": "Fiscal General asegura que supervisión en el Cacco respondió a denuncias de abusos, torturas y violencia El Observador CR",
+   "date": "2026-11-13T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "Defensoría de los Habitantes privados de libertad",
+   "id": "faa168bce42c3fca",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Limón, San Felipe y Hatillo figuran entre los 10 distritos con más homicidios de 2026, según el OIJ - El Observador CR",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQm1fWXZSVHIxQmxQQ2RYUGdwdzFNVDkzYVFlSEcyQUhpZnI2RWxFckNSeWJXb0p5MU9qZVFyaXVNOVZ1SlZ3Nk5sa05WOXlrTHNQMUZfWVZ5WWt6cGlVVUNNbF9wZ1pKVEJDaEZSS2cwMVVEY1dfa2xEMUdfdTNqNlU3U21SLUZLd1lXcFQwalF3eWVjWUMzRnBES19qYmM0RkVxaGVsYkRGNTVDUkNyVGx5dWZyZmhWZnZXXw?oc=5",
    "source": "El Observador CR",
@@ -4376,6 +4740,21 @@
    "flag": false
   },
   {
+   "title": "Ecuador y Estados Unidos firman memorando de entendimiento para fortalecer cooperación en seguridad y justicia - El Universo",
+   "url": "https://news.google.com/rss/articles/CBMixxRBVV95cUxPQ2hjR0NpV0RPUTFIZ0pYbmxmUVNkQ29rWWxudi1ILUN4TkRSYmlVNi1LcFFySTJaWDV5RGpWcUFvNmh6VkI5cXZmWTRlZzlVdWctVDVoeGd2YmNkbnU1REVjcFB5S0FrRmVOWm5YSDNxQjlPbVNKMWlnQjF5WnJ2QXBxTHJKUmk1R2YzRHBTcXo4RXg4b0JzaE45dGpsdllza0tpN2xSZEpPbklLdmVCZFNfak9xS3FfcEkyOUJMa0pkSUxTbllodTNoc0dxbjRYaGJYaGducmxlbkFDRklCMF9CN1JpRUQxTDNlMnh6SjFqNFE2ZkVERWl2aUtTY3o3MFpVQVlrQ0JlbWhhVzNsd0xJODdxdzlCeTFqRWphS3R2QXpkbDBkRzdDUGpBZjdLZVQ1RkNGeFZWN2kxN1E5amIyNmllSzNRZUZkVHJwaWdPTU1LRmczeXZtM2ZzYkpPWGRvYWI3a3RsbWt3cE10OEl6cVRELXU0WjRIVkNKRmt0TGM2aWlGMkRGNk1CbUE0dzFBOUowZmdTZGtzOS1XT3ktejJRd1F3OHhwek5pajQ3WVVsSWQ2TzE4TGtLUEZtZGFxR282VHBza0UxSGpuNXFUM3d1UHk0ZmhTNkFVRElSU0c3dHFhLUFnZE9fMFhWRUlMMFgtVjVwWTRFYXFLb1o2RlN0VUZva1J6TXF4dXFGNzhLYmFLVmxZeWc5UV9CS1J1OXRUNUxZUnJjUndVRmQwVG5tQ2F1SnBKRGRMNGpOenN3c2ZZTjRQamxsbWQ0SFVNNk1Nd2EwVVdoZGxCSFljakFXUTZRSDF5YXZnTXlRRDU2aVBZQy1OZjFmZGFqMzA1UmpPYU9EMlMtM05nNU14WGJYRFpMZUs3bDM3MzZuTndGbkhjTDlKWURrQUpaTW1TcUxaOF90aEZaUk1QamNnNi0xSENzOVlhUDhHWUQ5am9jVUNVcTlLOGZKWFNrSkRiUE5RbWN2WUVseDVqOVY4SjBuUWpXYzI3Zm1VVldRaEh6dFdUUlBPRzhkTmhGZE9KbHZWTGYtWHlmSlV0VmI3S2pqOHRBWFhWMTZtT1FJTHVLWGlwWW1NbUlKc1p2TE5Jb2lUQkRqdDYwN2FLdmczcWxscnBVRVprbUd3d1R3RkdKRVpHbTNZVmg3ODNtVE02c2Z6TDMybEZxZDEtbzBDdHIxdEZkUHdWc3pkZTRqV29VUUNlRHdOMDNiU1ZWUkowNHhrdV9CUlVuaW1CbjZUZGtlczNPRTRrc1RzckZQNHdjdUI2OGNIVkFlZjQ3TktvaGdjOEw5ZW1DdU56Y1ZsdmE2dzZOc1RjRFdVQ2dzQlF1ZU1UcTFNLUc5SC1zbTYtMGU0OTNfaW01b0ZpenAxMTY4M3N5dXMzcWxrOEF6bjc5NnBNWURoMmFfWjRXUU9aNm5odlg4Z1poQ09lMkQ2RklxQ0prNjFOQ0dnbmJtaU41b2tjT2tLQ3hWenpVVmp6ZTdpNDhOYS1lQXFEeXpkbGdTVUN3SnczYjFVV3dva3otcE1kYlljNzFXdjBsd2RzVlVtLWJDSWtSbU9ZVngwN2JDc19Ob1RFT04zLWJkOXI3b1VWdHpGZldIeXYtWEswRXpQeGVUYTEwc0FhU3Budk5hejc0aXRSaDhxUFFNT1JGUVNncHF4ZDZ3eDJqam1FX3pKWUg5dFA2TTNXbFBEd0RZMTZfdGo5eTM2bkQ1V0hRR1hHOXZ2Rnp0di1xV2JWS1pfTXZ6bnF1SEhKWEZQNDN5dF8wRktIcXBaYkU3Q3JuRWpxMkF1eGlaVVNKNG9qdUY0WEt2ZkxKamgweTRPbFpZNXBaMFlwS1g4VDVubEh1aEpfX0NObHJDQlFKU2lFNzJUWkNabXR3QUpEck0tQWppR04xQ3NBMzZ3OE9MQnpYd3dlWG9RSXR0UnU5cFhxTkpCWG5LM1hDdTJfaVBlbTNDVm9DUGxYSWpOTE16bVpkb3RZX0tZUzF6Skl1ZHprdGJWMmhTNzJielVFSUJFY05PdXNCYkZhSXpIUHNkbGI5ajdVeXEwenoxd1dpQ3QyTDV5TUdZVlJwdVFvbzZFWXB4a1hwam5MVG1tUEtDM3NTOWpNYUFCcTQ0UHJULTRPNXVUd01lWDZSajdGb05iMGNTOFpBTTZvTDhjSHpzenJQZHJXU3gwS2RURGUweFFtZnYwV0pRQTM5bFdwdnBFdDlJcU9JbEZsM09vSE91TnlwNmhMeHhpMV9HOHFUUE1oSGlUUzBoM0lvMkU3MWY5bk16Vk5PUFBoQ0lqb1k4MFJtenFrT3ZzajFEMHY0QmlaZUZXQ3p0RTRmTzBvMVRWdFhZUGFmZmhNSkRydzZISTdhWEVmamEyTXN3SmktRG9BcWgySG5nSEFiTGtJZnBJTHdnM0pfSVF6dm9nRHdwLUJ0UC1VYnAxMzhYbVo1UDg2enFTNTZ4NnZGdktGaGdGb3lySWVBcnZtTGpqQjVoaUJhN2t2dFNWT0pVUTBiY0NPRzNiLU8yOXM0aV9HbGhqUjhSVUsweVRsOVM0QlQ1dHdrQ05renVqTWJLSjgyRXRNV25OVEloRDU1QkhWM3pBM2FRdjlQUTB0QU5xMUtvbFp4VDNMV0MybEliQzZTZXdBODJPSVNvX2xnNDhualFhVFpuQmdJQ1hYZmFxaXJKNV9WUllnZGp3V2VpazBhc1c5X3QyMVBvUWNOV2tsakdveXptaklacXJKa3BmMWhIWXdwTFRYNWJYNE5KekxXcEhQaXdnSC1KdFpOLWExc0VVTzRZZVlkTkItV2c5VTJJRnloYVNVSGRRX1pYRXVZQmFSbFVlZnNmZlZINXVDTFhaNFNpYVBpZkQ5WnBJcnZmcUViMFNlRUpUWElJQlNDODJxMjNjS2hOSVJ0V3FsOEc1ZGJXaGhZTGtsZ3k5S1pNZS1qNTFISlpRWGd5X2F6TjA1V1VZN0hsQ0RodkI5dmhzSlUzS1ZTMkZkTmRlWVV6NlZVSnBWVjduYjd1SjBVeVV2MWJSdE9VcHpsSVlfZlFzVEZ0aGRrNXlvbzR5ZG9XeldvNVdqYkNnNGt2RmVraFpPWVFQTEtXa1dZUXVINTBQQTEzYjVtTVZVQnFoOUhKa1REd1R4SGtoeUtoenkzNzM1ekNmVDdfajFTVFdrV1p1ZnhuME1BNDhHMktCQWlvaGtHTVdxckt5NnRWNUJWUVZ3Q3V0c0NzLWRIeWhwQjJING8xcXdmU2t0cUlqdVdLcy1TbkRaVWVJTTk0UkFSSDZpdzlWN0xRdTQ2T3QtN3pGNHlzNWpIUzI2eFQ1d1J4MnRTQi1Kc1J6LWNxMVBiR3JfczJiNHhtT3YzSXZieXVWTng2UnlHdzBUeDlueFVBM2FxaTduRTdBajRJNThadHM3RVNJQzlQYUxtZFFOUExya29kN0NsWlNYd2dnTzE3cVlqQWhOZllkb3JHaEd1MjBaSVoySUh0Njc0dkpzdXhvdlJZeTTSAdsUQVVfeXFMTUZSZDZuQVp6WFVDcndOaXBoREZtV3A0RENSOU0xeEd5UENxemMxU3l4ai1IYjJyZFBBOE4teWtCVzlKcmplVTM0bUtOYWNGMEYzUEpoaHpwcTIxNmx4MEp2XzNDdFhMdV9od1VsVXhWNDJEaVRlaWVTU3NhU2h4OC1BS1hVOHptWUdNVzJmNzlDQklFS25Oc1NPS1piSjVGZGNITE9pTFo5bjZRT3FEYlI3WmUyb1RuUGl1OERkck1WUGdESDYxaFBQc1U4WkFxMzhFWnE2dk5ZSXNzNFpJVVlSSmktallfdHoxeFNDcVJUVkdaRm9aMUNIdElZeXRpbFk4eWExb1AxZmJucjJNYTMzTG1KWUt2NTdZQjBDamV3Q2lPalA1T0hER1oxT21ZQXhURWFYdFZtNW1kUjJ0dU9ZQTctT0k1THprTG9GeWliNkdNaHNfN1FCd3paZGZpa2Npa0VkMzlLVDlFck0wdi1nNEtlWldjS0w5QzlvQmxfaXRrS01BS3B2QTRiSmFfVVhZVTNNU2pNMWg5ZGdlQ04teHVCcjRua0JHYXE0M0xJVXpCNGhaTkNLSW9RRkdpQW1pb0tCVmpEY25KYkhtaXltSXJYRUU0TW9vOHd6dXZpYWZISEdlTlpOVG5rVDl1UDZDWk10ZUlld3VWTE1xdm1iVW9ya1BWT2swNjBpM0ZlOTF1ZTh2NXFzY2VaTDcwSEt2NlU2R0lHcjVXbWN5akQ4ODBfc1RLQkY5X3l2S1ZyQlY3eXdTZFNyUmEtbk9ES1ZHT2FqNFFPVzk4YUdram5DekpaT3d6aG5TRFhRaHRSNEp0NWZxS3kzUmNXaWYxRG5meUREMHVUZGxEd05uZ1QzS1ZmQnBnTlhRSTl5QnhoZ2ZpODZzQ1FoNDU0Qm40Vk9LMlpuWWxMV0QyRTZKTVhadVh6UllLaVdiWnZuTk9WQUZvQ0h3cEpQWVRCaUI4bUZTOVBfSElZdmJXSDM5S0dISDR0ZXpaMDg4V2h1YWE2T0ZQSzdlMmNkTldtS1E4Q09IckN4NHJKZ3RQWUtnVFRzQzJteVh3N3A0VmQ5dXZsRTljZVFUa1daWS15S05Rbi1XYkRhVG9NeTA0a0xsRUUxRE9rQ3NmZ2Y2dHI0cFhNd0xtVHZoWGQ4dzhYVVNGOEtSSTZUT1Q1R2tjbDFWeFlxZkJRZHg2cE1zdVNONFl2UEo1X2wyOTNXak16dHlvb0J0LUk5TTVPUUU4U3kzSWJ2QjBXZHZaampjdm9sejB1RDVlZm9aUnluLUVBUmI2X29wZklRVXlTNUo0bnlpUk5Db0VnaXpiVUU2MWwtdExIUU1Sd2FYRHJ5LWRhR2l0cjgxVHlQeTBrbnV0UFlxWldOamh3WWRqTm01WlFQalpfUGx0OElGQmZCWmNZUGkxcmlLaEV3YTRiQzNvUEZBYWZkelEzLVZuNnE2WlJBQTNwalZsM2tieV8wZFZnamJ2Qm1EWHpiTG05LXV6anN0VTYycHNWbVVRSHJyMlFBN2hvUlFiVzFxWExJb3lBbnc5RDdDUUtJcENDcE9xYnBxNVFvOVN1R2ZmcVVUNklpcjhoOTdZN09RbmN6b3UyUFRNT3RmNzZXTXA3ZVZOMW5BSWJPb29EcTl2WVd2X2Q0MWQ5MGo1VWZVcFBlMUNzSF9wcTl0OW5RSDZob2lVRExzNDBMdXNUajRVUVItcHltb0MwWXBCRGI1aWdjYk5jVWx2SE1fYVNBdGFkLXExNGx5X2F6RHJiX2VTRGZqM293eHVYcU1hTkg5Z19UeGg0eTVKMTJBaGZyWHZmcEVaVXNiMW1ISmFxcmRZeVJPVkJsMGxlc2FmdWVKeGtScTFLNEZXMlRNNnFwdzh2S3pHZXlYWHJmSjcyM2RHS2xPYW1jQi1Oa01MTGtFVVd2TVRJNlNNOEZ4N1pOZThHVTQ2Yl94N3lKeE9MT1pLREN0eEdzMFVvSlE3VDk3dFVvVzBHREtac1NQTlpOY3lLUlk4NmF3WDBxMWtHX1RVTlJIdjd0WnZoOWpjbDFmX2JWQThlaTEzLVZYRWw3ZlJMQnN2VDQ0bjJYWmJMVzR6dHozQnFDc3N0RlhSbm1Bc05pbEZlQnhkMElqaVhvY1JRYU5mS1EtaUJZeDJwN0RweW1pMng5UDJzRzRqendvUTRzRWlJOWVsRU9pdkJmSHV1cENQUWVQWm1JbVU4ZTk2LUpUakViaDVESnFLeTJPOUVBV1I2TW90eUFEaEYyVXBEZ05NTm4ydTRFY2k1a09HakhNdTNvYWhLWHcxYmVMNmNyT0hvWWluTEdlVGtCTEFsR3kzRm52Yy1BMXVVemNBYkRvT0RFMXZsdExwemR0eDhrWGRad00xSUY2YVRSbmNEYUgwWkg0cUYzcDgzVTA5QXFPb29sMW4yN1dKblIteEsxQmZ3MUotR3ZhWDFaZWlBVzBzYkg4VkFxdEg3WmQ1ZFplbEd4NHdJTUxWZmUyeVZ4OUVpNUdDbENXZ0pOVVJ2SVlsN0UtU010TUVfc1ItNk1aamp1OGpORW53bE96RDZoTGk3NFJaYzVZTmlCc0gxTEVNalZkS3JCT0NCdnpRVTRxWDQ5MEtfX3NZWnlFZ29YeUp4Z1MybkFieDItaXhiMml0ZmowUEE4d1M1UWxwdnY4UVRPb084dUFoVGI4aWlheUdBSXd6d0dMMkhHODM2UmJJZWIyREVrZ2wtWmVXbEZsWnA5S09NajFodzU2S1ZYYjRLaDdhYl9fMkI5UnBsUWl5NkNRc1N3X2g2MlE3QUliU3ZobzJMWFpDbG1ZemhraW5ZQmNoSXhfeThndVEtQmRtQzdTamMyc1cyb2M2clJIeUF0TmIzSVpsM0o1eTBKWWJQdEVtSW1udDBiUnZicWxRS1psSVlnWnVMOUJJaTZ5QUU5WjFtOHRETVFBeXIxY2JQR2J4SG9XN2FteU5kb1FXTTgxYTh3TDZLbzFQZk1UUHBHdGxMX0FIb25UU0NnWmxBZnQzeG5IRk1fQmZVUFppWHlIdzlsWnJSb3J3d2lWQVFyV0RRWndkekJyM2ZySFduQXB1Ry1JUGJjNDFWblNqQzFWa0VfRUtNTjhOY1BaeFMtX1pyUXh0cVYtNk80Wm1VeV82Uy1ZaktFdVBDT0pzQTZVMldvQTdLdmNtaXdMNC1LMlhUUmtiT0xzbE9PeUg3dzBrQjI4dFByRTlneC05NjhFX0RFWWJfZHk3UWlyakNjcWxTMmNVeldBNi13V18yNGQ4enB4VndmT0RNQXYwTnN5b1cwaDBjUTlaR05PeTczbW5MWUVkb2RqcS1UY3BXR0s2ckctSy1hYWNmelRLZjhVR0R6OS1NUWtBb29Va3VoS3d4RUE4QUxaRjlVNnNWTzNld3pZZ2x3MXpMVWlublBZaHRSSFp3Q1dZVFExd2VrRDcxdkxvNFZNd3RTTUlDYzBqNXFNQXJRVVdYdThZY0J1dUpiTkVvbFU1SVhrTGVnVS02RDAwZ3p3TUdsbEE?oc=5",
+   "source": "El Universo",
+   "summary": "Ecuador y Estados Unidos firman memorando de entendimiento para fortalecer cooperación en seguridad y justicia El Universo",
+   "date": "2026-11-10T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "19f5f9be9bf7f364",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Se presentó en la Facultad de Psicología la sección de salud mental del Informe CPM - Indymedia Argentina",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdEhlRnN1cTV0aUtoYkJwMUJXdV9JaU44QXBSN2tPeWpRWDJtMnRsV2JVQV94ZzhpUFV5dzFuQmJyWFh5WFlaYWhXOUtETUhhNmswWVJVb0wtLUt0cWZ6TVlUSENaQ3IzS3E1Z3V6THBXOGRjdUlVelpIOEU3MzZZQ2E3eHNlVlZsemxoczBXYldDZFBZemF1X3JOVnVMcTU3eTU0elRveVhHQzFiaG1ndl9IRUNVMDNiWGpKSGc1MnZqUWs3MFE?oc=5",
    "source": "Indymedia Argentina",
@@ -4724,6 +5103,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Corte de cabello, posiciones corporales y difusión de fotos y videos sin consentimiento: principales reclamos ante Sala IV tras apertura del Cacco - AmeliaRueda.com - Noticias de Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWGJZZ1YwaTlNajYwT01FOFFmQkNWUWhEajh1Rnp0QXcwVnlWVUoySEFHTXhzNDZadEc3bHJpVVZERmlJZ1F2V2F2NkladkRScDRDTDJsVlhNUm5EaUh4VnFoRkpwQnBfME50MXphME9JQllxYlg0WmFkS2FuS25RX0swZ0hiT2VCQmI5Q1o1dkFjQk5pd3R6YW8zTE5YNjQ2Z083VnNnUUtCcWVydWtFZVJZTzAydWJxcnNDSzB1RUZlY09OMnFidXVkRnd3dGhzNDhrUnJnd2JqcVV0dWxleG1ac1dKSk1SQktheWw1cUpKakpOMm00VWU0N18?oc=5",
+   "source": "AmeliaRueda.com - Noticias de Costa Rica",
+   "summary": "Corte de cabello, posiciones corporales y difusión de fotos y videos sin consentimiento: principales reclamos ante Sala IV tras apertura del Cacco AmeliaRueda.com - Noticias de Costa Rica",
+   "date": "2026-11-08T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala IV alta contención recurso de amparo",
+   "id": "1c71ee05be04af18",
+   "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
