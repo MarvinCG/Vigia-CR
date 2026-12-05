@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-05T07:40:20+00:00",
- "count": 562,
+ "updated": "2026-12-05T20:27:13+00:00",
+ "count": 572,
  "flagged": 19,
  "items": [
+  {
+   "title": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento del autor de la masacre de Fort Hood - Euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUZLeEtCcWFJaFRBNTZwWUZnMmdPNTZ1OXVFMVY0MmxsenpfLVlKNVZOWElVNlZCSENEc3BRQktGV1NqRjZxWUVBLUdHVHR1VlpyenlUNEhWdU1RNTZKaFJmZ0NrbXhsdG5wS2czTEtTUmdVdXRXamlNOHdVbUxzMVpUdG9PMVd0RFBsWFpJY0Vvbk9KSVBHQy1KTS1wcnYtd3NzSkFSazJpdVU0MzJLY25CWm1vTXU1MzRCYzIxLXhLUjg?oc=5",
+   "source": "Euronews.com",
+   "summary": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento del autor de la masacre de Fort Hood Euronews.com",
+   "date": "2026-12-05T11:59:26+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "6bb6c68d89f02873",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 2,
+   "flag": false
+  },
   {
    "title": "Régimen excarcelará a otros 2,000 presos comunes en Nicaragua - Mosaico CSI",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLU9LWWZnck9tLV85LTlEMk55dkNGV2JGS0NYSEJtM1ZsLUF6T3FETlZIM3Q1bmJ1UFRneUNVcVBJMGFLZlRTczF6N0ZpNWpYNFNMVkx1aWRQeXowMWtJTXR5VEpBRGdadEZ5SXJ0ekducmhIWnlVaWtWU2taZTJaeF9EZzl6Zzh1eHRYTXh4UDhNbk1LUXh4X3JMcw?oc=5",
@@ -148,6 +165,21 @@
    "query": "Mecanismo Nacional de Prevención de la Tortura informe",
    "id": "302fa73ef9286fe0",
    "first_seen": "2026-12-04T20:47:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Ordenan tratamiento psicológico para conductor que protagonizó persecución en Jinotega - Radio ABC Stereo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOTlhaWgzUF9raE5JVzdId0lCVlkxUXZyMURocGpzQlpMSGFaQlpkMGdwUTV0dElwMVhvdk9fOHdPdXhKa1FBbVA4QnJvV0ZJTVp2SzNQR242cFlRTXBxUTMtZDJZQ2NiaVd5S2Y4NmpFNlJucFFubVFDZjBOOGRsUzEtR1Y2dzljcC1uYUdNa1UtSk5HalJoa2x6WWljQm1GclZkSHVSdTdIZw?oc=5",
+   "source": "Radio ABC Stereo",
+   "summary": "Ordenan tratamiento psicológico para conductor que protagonizó persecución en Jinotega Radio ABC Stereo",
+   "date": "2026-12-04T14:25:28+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "a62f40b93d014592",
+   "first_seen": "2026-12-05T20:27:13+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -407,6 +439,21 @@
    "flag": false
   },
   {
+   "title": "Así salió de prisión Daniel Valenzuela, conductor que sembró caos en Jinotega - La Prensa - Noticias de Nicaragua y el mundo",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ25SS3FFNEFiMThoZVdVb19oN2IwajduRExUeTl6SG04Z3Fybks5VFpDcTB4dnF2WU5nOEQxV04yVjdZX1Z4UlREdi16Yl9mQnBIRFNBTUJXeTh5aWxJZWtsdmZLNDdPQWVWSThDWWxzZ1dfelVBTTMwSnVlQzFUbTR5dF83V1QzWk5EYUJfYWNCMThyaF84Z0ZFOFBCUQ?oc=5",
+   "source": "La Prensa - Noticias de Nicaragua y el mundo",
+   "summary": "Así salió de prisión Daniel Valenzuela, conductor que sembró caos en Jinotega La Prensa - Noticias de Nicaragua y el mundo",
+   "date": "2026-12-03T08:07:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "37e8e0ab505ff309",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Nicaragüense recibió 17 disparos, perdió el control de la camioneta y murió en Costa Rica - Infobae",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXRhT0Y2OEFtX0RPdzA0SmZxNjlqOHlwR2dxNXIybHp3YXNMb21hSXg3SWpYNV9JdnpzbmxhaXIxTzlUNHpndVprdGhfV2ZZa1VNalA1dXpfVVFYZDBfWGQwb2FLRVZRdFZ4V1ZhMjNSZ0lDcHBBeUhFNThkYk5DLW1GVVpZZUM0T0VkZnQ2amMwTzAzUzFSMGZBdXB0N1NrZkp4WXFzODV4a19HdW1wY0d1MGlza0Y2VGsxNGdiSkt4el85SlJnTlhXcTRHdFHSAeoBQVVfeXFMT3FobDlSbWxUSExIUTBHVXlGTXJWUWpIWDM4T1pNZXdDWmFXRFNUd2hHUURqOFZ2RVdQVXdwaW9Vb0RCUFg4QlhfN1N6UFFHQ3hWaDd6djQ2VU53bmlKN1pWZE1TdVlpdEtaa3hMbkNwZmNCb3FkSTdvOTZaNjFnT2NjUy0tQnVGMTNpWFZ0SGNySDFtaUVmVWk3WVBEOVY2bFQ3blZUa29DN3VUcDI4cEhyaTNYS1BPeWdRYURqeUdDbU9NdWZ4cDlIWTZxb2k4U3hrclV2OGctN3ozSzZ6bUZDaUlWZ2QxWkdR?oc=5",
    "source": "Infobae",
@@ -591,6 +638,21 @@
    "flag": false
   },
   {
+   "title": "Fiscalía de Puebla investiga si reto viral de TikTok incitó dos feminicidios de adolescentes - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVm5YTlVGLThnaWZGd3BpaE9hb2J0cDd3cnFZTmVRd0lDdTJ4UENZYmwtLUFlTXNLTThsbUpKNU9waHg2WU9BVTA0YkotaWEwdkFldFJCMk1CQWtrRjZHVjJVU19VWm13VHBwWDF1dl9CWEYtUzBpbUdqaWl5cXR4SGd1RnpsUDhITi1udm91Q2tOaUJNVXZUZXdFbFNqSmlia3hZVVBoTFRpUU1RcDdVRkh4dE1ialVRR09rMHBwTXJRMGNDVzN6a2VXd1RaSlpV0gHrAUFVX3lxTE9Zdi1zaURvQ3REN2s1b3AzNzlBTnVJSnlkWTRqR2hLM2loWjlTV1l1V2F5NjYtbDJxLWVybW5meFJaal9QVkVrRDFyVTRDaUdUZlYtZUJzY3RZdFhOZ0FsY21ZbDdXZ1dTOFpDN2MxWjN0djQ1SmJRUG1KSXU0S0ppSGp2NEhka0ViQ05QTlVRRWtEVTl1SkRScmkwNjRBZGRabFcxWDlLakRHR3Y2cF8tOF9DQm9XVUR4bmtqa280UzR5RWxfVEJCRjN1N3lnTGtvNXdJSm9aeU96UnRJamtkNHh2QzRQZWVoelE?oc=5",
+   "source": "Infobae",
+   "summary": "Fiscalía de Puebla investiga si reto viral de TikTok incitó dos feminicidios de adolescentes Infobae",
+   "date": "2026-12-01T20:05:00+00:00",
+   "category": "asamblea",
+   "query": "Comisión de Seguridad y Narcotráfico expediente",
+   "id": "909a0d35b6bdf911",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Apresan a condenado por desfalcar RD$3.8 millones en Agricultura - El Nacional — La voz de todos",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUttN3F5UlE2U1N6cVFOR2lKYjFxYkNuSVJiSzFHUHVOLS1LbzFIVHlSY2ZIcWc0U1ZKOFEtWEVxNnhQcWl3bnZmUHNiZjU4MjJTSEw0VFZHcVJxWGdMd0VQX3MyZkRRelhESHhZVjVkT2o5MFN2Qk9kNG4xMnFybHROdFdvVnV2ZV91Vlp0d1RvQk1OLWc0cUtYNDFVR1F2SGdqczE1cTJBOXI2Y0NoSEhEVdIBuAFBVV95cUxPazRkYk4wMF9RWUNrQl9kbXAwWlNPWE1aMXV1aktGRG9JM2RwYkNkY0RLT0gzdHRvVVNlOGh3bl9WVlJvTTFkU3hXQ2RyV3BUbDZOV2VoeEdpS2FEQ3c5UkhJQ01SRW9WLWw4dVY1V0hHMi1XYW5qeG94bGlzMjFSWUdXcEs1b1FGZVBseFRFdTBFeTVOMHhLUGNJS2hXZ0djT05aSFh2LXJ0eTlxdWtuSGl2a2dfdklm?oc=5",
    "source": "El Nacional — La voz de todos",
@@ -635,6 +697,21 @@
     "ilegal"
    ],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Estudiantes de la UNCA realizaron un histórico monitoreo en el Servicio Penitenciario - Diario Inforama - Catamarca",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVEM3ZXQtbnFULU93dGpJaXRuZGtzdEFZWDhCNEgtek5keEo0c0dkUHFzb044X0RhVUFFYXpxTjRpRFRIY0JmbFJaaDVQQ1p2SFRfSG9pV3QtNFNlSl9CTmRUQ3Z5ZDNSb3hEZ0Z6eDFpY3RBZDFpNjlEdU5ZY2d0bEUxcS05dzFZRW9TeG1GNU9QeS1TSTdJb3JQcXR0WW9Ia3doSUJ6SDR1YVJYM3U5VHFWcnA3VDd0dXVvWnF1TGU2Vk0ycXNjZEdfeWU?oc=5",
+   "source": "Diario Inforama - Catamarca",
+   "summary": "Estudiantes de la UNCA realizaron un histórico monitoreo en el Servicio Penitenciario Diario Inforama - Catamarca",
+   "date": "2026-12-01T18:30:25+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "75489cf436e7b247",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -696,6 +773,21 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "9125dc99be98058d",
    "first_seen": "2026-12-02T02:17:49+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Cuestionaron la ley que crea el Comité Provincial contra la Tortura - El Ancasti",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOczVBWmg3d1NiTG8tUmNRYWg0cnp1MHExU2FzbTE3aERDak9Kd0s0N3JONnhpQjE2YXFlMU1VN2h3WjdFOEJtMXhNTDhzRUszNjhyY1AzVEhQaFk0bUcyWHU5Yi0tVEs4N21vc3Y0QUVkQklWZVBscjhMeEJWcW0tM3A1c1J0NFh1N3JMY0hxNldIRm43R0p1ZEJZaV9zcFRTR3NDNlpfWS10LU1ZMGlJQ1BQckJPQdIBuwFBVV95cUxPV3VtVW11Q0lDYUpTRktYMlFDSDlaVzBWbVUwVm8zSTY5LWlGUnFSYnl2aU9mZTZqbkxfWWxaQlJyY2N6RXF6WndBa1V2ckNzUzYyNHU2NmNjU2tJcl96ZWQwQUlxZ3E2UXdOQVRsRzZvZEZtM3JnN3ZDSG9veW1BU2ljYVRMTUpYbi1EZzVVdGp0dkdibndOSHVKcnFIREU1aG85T2FRWHAtZ3VHMU93R0hBbFkybjI3RFNj?oc=5",
+   "source": "El Ancasti",
+   "summary": "Cuestionaron la ley que crea el Comité Provincial contra la Tortura El Ancasti",
+   "date": "2026-12-01T00:59:18+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "a2a5e692e4572777",
+   "first_seen": "2026-12-05T20:27:13+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -1064,6 +1156,21 @@
    "query": "ley ejecución de la pena Costa Rica",
    "id": "1e727d425dc1c777",
    "first_seen": "2026-11-28T07:43:40+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Purga de Xi Jinping en China: el ex presidente de Guangxi fue condenado a la pena de muerte por recibir sobornos millonarios - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQakRHVmRxZXBTM3Q5Q0VRRWZJd2lfQ1VaaEdlM2lnTU1paDJLQTZkMlhWTUlKYkgyZjhZMzlfRWdsM2c3eXI3Sk5fdlMyRG53a0E5aFZUaTEwcUFDOWVUcDJJX3IzT2Y5bmJBNE02czlsakRiWmd1elp2WDhmYWstLWRKYl9QV1lVTFBOLWc3U3lCMF9RSko4ekF3Z0hlcm9qanZaN2dCeTV2Ullac1R3MWppcWxuX3pzWmRmQzllVGdtNDZ4TktzX2tMZXEwMnNjTFJ0QjFneWNYZ0J4ckFHVDJUZ1FaUERqdEoyRnRvejBhOU1INlBlZUY2dDhKN2p6emtZ0gGeAkFVX3lxTE04c2QyTnkzanEwYmtkZldlc1ptTHRzNVhHTFBzeGk2WGhEVG45X21Eemduc1VRRVpYUVQxa1RfMG1EZzBETXpkbVVKeUliNU9ONE81ZTZMcUQ0STRaS0Y5cDgwYUEydWJ4V2syVlVmWlZ2bTZvZ0hmNGFYM1k1X210MHFVZWlFUE1vd1BYTFc2S19RVENheTZkVDdqeWJoMlQtLWJTVk1nZnFWY290c2Znb3ZNeUJ5WmVVYldKX1hkZVQ5emhwOTl0TG8wb2M1QkRTN3ZDY1d4cjZwNEdGaDRtNzBqYVlBdVJYV2UxdXBSdWJlSHNLZ2NyYThoLWhSUGZLa19sdjhhVnN5eG9yRm5WSnVNa1VmODF4cFRQTnc?oc=5",
+   "source": "Infobae",
+   "summary": "Purga de Xi Jinping en China: el ex presidente de Guangxi fue condenado a la pena de muerte por recibir sobornos millonarios Infobae",
+   "date": "2026-11-28T00:21:00+00:00",
+   "category": "asamblea",
+   "query": "ley ejecución de la pena Costa Rica",
+   "id": "99b96e7b59c51e83",
+   "first_seen": "2026-12-05T20:27:13+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -2528,6 +2635,21 @@
    "flag": false
   },
   {
+   "title": "🔴🔵 Tras una sesiòn del Consejo de Ministros, el titular de Justicia, Erenesto Àlvarez, afirmó que “no es necesario” que el gobierno replique el modelo del Centro de Confinamiento del Terrorismo (CECOT) de El Salvador, pero que sí tomará referencia del sist - Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSXh2Y2RpUFM4WWNUcnAtWjJwVEFzcXdIRnRCWFZmbGNrcGlRX3IwQm8yODlEY0toRFdUOUZnZ2lzUTVXcTQ1blRwT0JiWHp5UFk3R0RZQ3N4VVpGZVFWbFJ5cm5hYzBnbVNna2VnM3NROXdiZk1lcDhYZzFZeGQzT3E0TUJjRmwxSF93RW1zaGw5cU91VUJKZThOZll3RlE4LVFjcnFWQUxweFlFQUM3SW1ZRlpKRjVTWEdydkdhYjFOeEJHNFJlYnZkS00zVkU2eFNJeGE3SlZYRnJtcmJ0Z3ZxZG1LTllwUm5J?oc=5",
+   "source": "Facebook",
+   "summary": "🔴🔵 Tras una sesiòn del Consejo de Ministros, el titular de Justicia, Erenesto Àlvarez, afirmó que “no es necesario” que el gobierno replique el modelo del Centro de Confinamiento del Terrorismo (CECOT) de El Salvador, pero que sí tomará referencia del sist Facebook",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "a20015204ed8c14b",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Angie Cruickshank aclara que no renunciará por hacer su trabajo y visitar el CACCO - Periódico La República (Costa Rica)",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUlZWmt1TDM3aUt2VXV1dUhsVnowQTFVWUVmdFo5OWJsS1NLWVlrMk0wMUpZX3UtMG0zN1NVYkFueG5zVFBFdmlfZEJlUnRkNU5YZFh0M2RpdjY5NzBpWTZiSkJId25tUXF3SjNnRU5SQ1hWN0VfUjRta3VpWUY4M0lvR3VxSklpLTJoTEw1aHAyVlZCSzliV3cydGp3MTUydmFpZVhRTEFhbUpxNzVjVA?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -2962,6 +3084,23 @@
    "query": "CACCO Centro de Alta Contención",
    "id": "bbe6fb2d5f2b7d4d",
    "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "El CACCO suma su primer homcidio: muere reo tras golpiza - AM Prensa",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN3BQU0JHUWVJZ0ZsWUdxQlljdERpb2toNkw3ZHdxYmgydjNaLTVOeFRrdldNb2s0SUIxa2pPU3hpNlRBSmhRWldJbndNRE00a3JGVklfY19SWGx4Q2R5MXkwbFhLRFB1LU10MGJUM1Z6VkxBbTQ1R0czSXV3U2pHb0lhOA?oc=5",
+   "source": "AM Prensa",
+   "summary": "El CACCO suma su primer homcidio: muere reo tras golpiza AM Prensa",
+   "date": "2026-11-19T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "69a21a7ac10113fe",
+   "first_seen": "2026-12-05T20:27:13+00:00",
    "topics": [
     "Alta contención"
    ],
@@ -5842,6 +5981,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "¡Directo al CACCO! Reo ataca a policía penitenciario y… - AM Prensa",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbzRMdjBYN3JPX0E0Xzdfd0h3d1VTTkFKU3NNR3hoNmF5a2xrVjN1SEdTakk0ZlNKcmQ2UVhvdF80VzItdjFqbktWQ1JiVjBoVW5YUXg3VFlVRTVCaGRjMU9BWEJYZWpEMWZlVHdQdjlqbzF1SUJaWWNIbS0wVU5UeDRuVlppX19zaTdxSDdhOGZUbTF3WkVYN3RyeVJGVlZocklQdVozd1FNSVZzeU1CUGdEV19iczY4dE5BMWxORE5EM01H?oc=5",
+   "source": "AM Prensa",
+   "summary": "¡Directo al CACCO! Reo ataca a policía penitenciario y… AM Prensa",
+   "date": "2026-11-06T02:37:03+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "40bc6886adf68c1e",
+   "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
