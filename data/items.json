@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-05T20:27:13+00:00",
- "count": 572,
+ "updated": "2026-12-06T07:27:20+00:00",
+ "count": 574,
  "flagged": 19,
  "items": [
+  {
+   "title": "Costa Rica: investigan ataque armado que dejó dos muertos y dos heridos en Cartago - Infobae",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbngzUExMU1pPSW5TdkphTnZRVzdrX3VGZ2o4TFNSTVNhaVJJdExlVzIzRDJock9RNmhybzZpMkdVOTl3TEhkamFGLWJIRDJ4YVc2dDRWbU9jM1FSVm5XQkZubkIxSl8tNXhIMGtzbGd1YVZVbWFBcU14aEZTdG9zZWc1TW42ajV2WHIxQjIwVHZaRm5tb20wNVg4ZTczSldDWmtZZlBwTUplMWRvNWJQOXZfT2p3U0NmQ3RmckR4NDg2RXFfS2NV0gHiAUFVX3lxTE9jdG1MQXZiUS1ZODhfU3JBeVhRNkxjN25CQ0dUWjdXNWRKMXA3dXh2SzJ3Z0s3UHlZOVhIMUR3REZIRlVqMEQtZzktRER1QWtGZ2NwSm05WVlwMGpaUTVZbUoxaDNtZWpUaXBGaTUyOW9UbWJxVE5GVGRTN1pmM081aTBPZ3dFWVEyVThOUEUyRVlnY0N2ZWF2dE1SaTBXdDdTZ2VNaUduZklZRXpuQzk0WUVQOUd4VGI2ek1BT3hwRXAxMTJGVV9PUGpuS1VyYzlSR3E2Nm0ybHY0NFJ0M05QbUE?oc=5",
+   "source": "Infobae",
+   "summary": "Costa Rica: investigan ataque armado que dejó dos muertos y dos heridos en Cartago Infobae",
+   "date": "2026-12-06T01:59:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "9c2d32843f0f175e",
+   "first_seen": "2026-12-06T07:27:20+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "El Supremo de EE.UU. rechaza frenar la ejecución por fusilamiento del autor de la masacre de Fort Hood - Euronews.com",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbUZLeEtCcWFJaFRBNTZwWUZnMmdPNTZ1OXVFMVY0MmxsenpfLVlKNVZOWElVNlZCSENEc3BRQktGV1NqRjZxWUVBLUdHVHR1VlpyenlUNEhWdU1RNTZKaFJmZ0NrbXhsdG5wS2czTEtTUmdVdXRXamlNOHdVbUxzMVpUdG9PMVd0RFBsWFpJY0Vvbk9KSVBHQy1KTS1wcnYtd3NzSkFSazJpdVU0MzJLY25CWm1vTXU1MzRCYzIxLXhLUjg?oc=5",
@@ -2644,6 +2659,21 @@
    "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
    "id": "a20015204ed8c14b",
    "first_seen": "2026-12-05T20:27:13+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "La nueva ley estipula una multa máxima de 3.000 millones de VND y añade medidas de servicio comunitario. - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY3BBZl9HUUkyQnh2Z2NMMTNpRGY5N0V5a1JZZFQ1S1NVTmtkTU52cThIaGlBckRJS3kwbllzUnlyRkJLTG16TEFOOUpoc0FPMHJGQnJKU2EwTmdyU0NEZGQ0TkFwb01tNDdyVlpkNW10OFN3aGl1c2d1dmNmSWI4LXNhTndENmFBNUlTS3FaT3QyRVFBUmlIdHFreDBTczRZeFhObmJCdW0?oc=5",
+   "source": "Vietnam.vn",
+   "summary": "La nueva ley estipula una multa máxima de 3.000 millones de VND y añade medidas de servicio comunitario. Vietnam.vn",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "a3adb1720ef1a24b",
+   "first_seen": "2026-12-06T07:27:20+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
