@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T07:27:20+00:00",
- "count": 574,
+ "updated": "2026-12-06T20:28:01+00:00",
+ "count": 578,
  "flagged": 19,
  "items": [
   {
@@ -2680,6 +2680,21 @@
    "flag": false
   },
   {
+   "title": "Asesinó a un abogado y ocultó su cuerpo: cirujano recibe la pena de muerte en Florida - Univision",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX29DRlROdy02YU5pcThqQ0dpbHhMLTZwN3hMNGNKbzlvMTd5RHpxRDNsTm4xUDNzMWtGNzlTZWRTSENtOUhpSmtyUmVoVGxoZWxZVmdUOFFmUVBCSmViSGtFRE9HNm9iaU1rQXdUbWdQY3RKU2h6X0VRZURZWFNtR0NrMVpIVlFicS01QVFxejZMbW1XTTkxWF8tN0dwNUN2S0hOdWNHdVd5Y1J5Znc5VjBVNWpvTkRMTFV2NVN5c3hCZUVuamRCVGd5bw?oc=5",
+   "source": "Univision",
+   "summary": "Asesinó a un abogado y ocultó su cuerpo: cirujano recibe la pena de muerte en Florida Univision",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "d3821dab5e9c10bc",
+   "first_seen": "2026-12-06T20:28:01+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Angie Cruickshank aclara que no renunciará por hacer su trabajo y visitar el CACCO - Periódico La República (Costa Rica)",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUlZWmt1TDM3aUt2VXV1dUhsVnowQTFVWUVmdFo5OWJsS1NLWVlrMk0wMUpZX3UtMG0zN1NVYkFueG5zVFBFdmlfZEJlUnRkNU5YZFh0M2RpdjY5NzBpWTZiSkJId25tUXF3SjNnRU5SQ1hWN0VfUjRta3VpWUY4M0lvR3VxSklpLTJoTEw1aHAyVlZCSzliV3cydGp3MTUydmFpZVhRTEFhbUpxNzVjVA?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -3628,6 +3643,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Reo habría quedado con muerte cerebral tras riña en el CACCO - AM Prensa",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM3pfdERHeXZ5RUNpNFlmWjIwb1FINzdzZHVWWmF5Q3NfUE5BVDl0UWxuR0JUbWRIdkhmaWFEeTFvaUw2cjFHZFUyTG5fdUJYTVdNQTJxb01PSUdrUDdoUE85amwxRjNpVldWYTNYdTBmdUx6ZmEzbDkyaWlHWHM0TmVBaTY?oc=5",
+   "source": "AM Prensa",
+   "summary": "Reo habría quedado con muerte cerebral tras riña en el CACCO AM Prensa",
+   "date": "2026-11-17T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "ebe228943c26122e",
+   "first_seen": "2026-12-06T20:28:01+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
@@ -4597,6 +4629,23 @@
    "flag": false
   },
   {
+   "title": "Fiscal general llega de sorpresa al CACCO tras denuncias de presuntas torturas a reos - AM Prensa",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTE5XUHIwWTJwcUJON2Rzb1M1TFNRZTU2V3F5R2l3LV9mNVNHUVF1eGdBZFViV2d5WUt2em1Hb2NDejRheHh1dHRnLXhYZnMxZlQ3QlBWcU5oclVkS0ZSTndSckhST0lqcTVzV3ozeF9yX0J5U2ViT01wVXlWZ3g0OXVTS0E3VG85RDJjbEFjbUpsZw?oc=5",
+   "source": "AM Prensa",
+   "summary": "Fiscal general llega de sorpresa al CACCO tras denuncias de presuntas torturas a reos AM Prensa",
+   "date": "2026-11-13T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "7222d9539a932622",
+   "first_seen": "2026-12-06T20:28:01+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Limón, San Felipe y Hatillo figuran entre los 10 distritos con más homicidios de 2026, según el OIJ - El Observador CR",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQm1fWXZSVHIxQmxQQ2RYUGdwdzFNVDkzYVFlSEcyQUhpZnI2RWxFckNSeWJXb0p5MU9qZVFyaXVNOVZ1SlZ3Nk5sa05WOXlrTHNQMUZfWVZ5WWt6cGlVVUNNbF9wZ1pKVEJDaEZSS2cwMVVEY1dfa2xEMUdfdTNqNlU3U21SLUZLd1lXcFQwalF3eWVjWUMzRnBES19qYmM0RkVxaGVsYkRGNTVDUkNyVGx5dWZyZmhWZnZXXw?oc=5",
    "source": "El Observador CR",
@@ -5503,6 +5552,21 @@
    ],
    "signals": [],
    "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Pleno de la Asamblea Nacional aprueba la Ley Antimafias que reforma el COIP - Lexis Ecuador",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVlWUXE2RUhJWHpPNng2ekxXb2NvSzNVRjlWTzd6WXNNLVdFYndoeXJyblVyblVmSjAzTjhyblRMeHFhZGJuc25FQmFtUGhlX1lyNEpWU01oRDNiMGFIdDNlLUdTekhHX1pjNktBb052R3hMYzRhX3F5NzZpNm5CNjFRWUplM191UFp6RGd2YVo2NWZwNUdPNVYzckNpdUc5M3pNSlpENTBMZVFXbEE?oc=5",
+   "source": "Lexis Ecuador",
+   "summary": "Pleno de la Asamblea Nacional aprueba la Ley Antimafias que reforma el COIP Lexis Ecuador",
+   "date": "2026-11-09T08:00:00+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "1b09d16f923ece14",
+   "first_seen": "2026-12-06T20:28:01+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
