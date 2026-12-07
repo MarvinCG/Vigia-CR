@@ -1,8 +1,23 @@
 {
- "updated": "2026-12-06T20:28:01+00:00",
- "count": 578,
+ "updated": "2026-12-07T08:02:24+00:00",
+ "count": 580,
  "flagged": 19,
  "items": [
+  {
+   "title": "El Tribunal Constitucional nuevamente protege la libertad de expresión - Acento",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1lYNmJXMlh6QjdLYlRoSFlmUzJGRVhhRzd4YmdROUZfRVd2b0kzM3ZvU0x0WUoxeXRucXd0elBYbWh5X05vNUpocTM1dGt4WTUtd2R4bk42ZDNEVzR5WlFBeklFVTRTZ1VmZmhUV3JVNWNVUXdnSXZwU0p4WkswZVJVcUM1RVNzTlhsbFlZMG9JWHROVFJxZ0VGQzBEZzdSQmNrc2hibzhpOTFDQVA1SnMza3lxZ9IBtgFBVV95cUxOb1lYNmJXMlh6QjdLYlRoSFlmUzJGRVhhRzd4YmdROUZfRVd2b0kzM3ZvU0x0WUoxeXRucXd0elBYbWh5X05vNUpocTM1dGt4WTUtd2R4bk42ZDNEVzR5WlFBeklFVTRTZ1VmZmhUV3JVNWNVUXdnSXZwU0p4WkswZVJVcUM1RVNzTlhsbFlZMG9JWHROVFJxZ0VGQzBEZzdSQmNrc2hibzhpOTFDQVA1SnMza3lxZw?oc=5",
+   "source": "Acento",
+   "summary": "El Tribunal Constitucional nuevamente protege la libertad de expresión Acento",
+   "date": "2026-12-07T03:02:29+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "394e95aa727153b4",
+   "first_seen": "2026-12-07T08:02:24+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Costa Rica: investigan ataque armado que dejó dos muertos y dos heridos en Cartago - Infobae",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbngzUExMU1pPSW5TdkphTnZRVzdrX3VGZ2o4TFNSTVNhaVJJdExlVzIzRDJock9RNmhybzZpMkdVOTl3TEhkamFGLWJIRDJ4YVc2dDRWbU9jM1FSVm5XQkZubkIxSl8tNXhIMGtzbGd1YVZVbWFBcU14aEZTdG9zZWc1TW42ajV2WHIxQjIwVHZaRm5tb20wNVg4ZTczSldDWmtZZlBwTUplMWRvNWJQOXZfT2p3U0NmQ3RmckR4NDg2RXFfS2NV0gHiAUFVX3lxTE9jdG1MQXZiUS1ZODhfU3JBeVhRNkxjN25CQ0dUWjdXNWRKMXA3dXh2SzJ3Z0s3UHlZOVhIMUR3REZIRlVqMEQtZzktRER1QWtGZ2NwSm05WVlwMGpaUTVZbUoxaDNtZWpUaXBGaTUyOW9UbWJxVE5GVGRTN1pmM081aTBPZ3dFWVEyVThOUEUyRVlnY0N2ZWF2dE1SaTBXdDdTZ2VNaUduZklZRXpuQzk0WUVQOUd4VGI2ek1BT3hwRXAxMTJGVV9PUGpuS1VyYzlSR3E2Nm0ybHY0NFJ0M05QbUE?oc=5",
@@ -2177,6 +2192,21 @@
    "query": "Juzgado de Ejecución de la Pena ordena",
    "id": "210d82218c3323c4",
    "first_seen": "2026-11-21T19:12:46+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "América Latina proyecta al menos 16 megacárceles bajo el modelo de Bukele - teleSUR",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBocHBfR2p3OVh2MnVaNEMwMUJ1OXhyYldGbExuLWdvcG9nMy1PUDdvdVRwVEhlYkI5bUh2SXh5MDN0dnJLOHdDVnZ6b2pPZzhZUXNFTVc2Q3Q4OHc2VHQxZUtteDlGSFZTYV9SZGc4NUFuQVhTM3RYMWhDOA?oc=5",
+   "source": "teleSUR",
+   "summary": "América Latina proyecta al menos 16 megacárceles bajo el modelo de Bukele teleSUR",
+   "date": "2026-11-21T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "644ec9ca84bb5187",
+   "first_seen": "2026-12-07T08:02:24+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
