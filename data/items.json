@@ -1,8 +1,25 @@
 {
- "updated": "2026-12-07T08:02:24+00:00",
- "count": 580,
+ "updated": "2026-12-08T01:57:50+00:00",
+ "count": 584,
  "flagged": 19,
  "items": [
+  {
+   "title": "INTERPOL, capturan a hondureño con notificación roja y orden judicial pendiente por homicidio en su grado de ejecución de tentativa - El informativo.hn",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNU0RwWjhHV3RSTEVEemZadVdsV1RiNk9yZGE1UHdQTndyN0hoSjZMQTB5bW03dm40N1d1S2R2M2x3LVl1My1McnVLRzNxQ2xrRHRPVkVLQQ?oc=5",
+   "source": "El informativo.hn",
+   "summary": "INTERPOL, capturan a hondureño con notificación roja y orden judicial pendiente por homicidio en su grado de ejecución de tentativa El informativo.hn",
+   "date": "2026-12-07T13:40:09+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "803f17df1f32b795",
+   "first_seen": "2026-12-08T01:57:50+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
   {
    "title": "El Tribunal Constitucional nuevamente protege la libertad de expresión - Acento",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb1lYNmJXMlh6QjdLYlRoSFlmUzJGRVhhRzd4YmdROUZfRVd2b0kzM3ZvU0x0WUoxeXRucXd0elBYbWh5X05vNUpocTM1dGt4WTUtd2R4bk42ZDNEVzR5WlFBeklFVTRTZ1VmZmhUV3JVNWNVUXdnSXZwU0p4WkswZVJVcUM1RVNzTlhsbFlZMG9JWHROVFJxZ0VGQzBEZzdSQmNrc2hibzhpOTFDQVA1SnMza3lxZ9IBtgFBVV95cUxOb1lYNmJXMlh6QjdLYlRoSFlmUzJGRVhhRzd4YmdROUZfRVd2b0kzM3ZvU0x0WUoxeXRucXd0elBYbWh5X05vNUpocTM1dGt4WTUtd2R4bk42ZDNEVzR5WlFBeklFVTRTZ1VmZmhUV3JVNWNVUXdnSXZwU0p4WkswZVJVcUM1RVNzTlhsbFlZMG9JWHROVFJxZ0VGQzBEZzdSQmNrc2hibzhpOTFDQVA1SnMza3lxZw?oc=5",
@@ -28,6 +45,21 @@
    "query": "OIJ homicidios Costa Rica",
    "id": "9c2d32843f0f175e",
    "first_seen": "2026-12-06T07:27:20+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Así fue la ejecución por fusilamiento del exmayor Nidal Hasan en EEUU - Periódico Cubano",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYjltWVRKR0E5SENrcXFWNjlkWjBQQk9tbGZsQ25Wb2wybnNQTlhnMUlNeTRVdlZnazZJRDZBWXZNT3BucngyS1BqeFhZbjdxVUVic0RsaU8tQllKcktRNE1OSlFpRXpCbU1rQko0VmJ4ME04OEFja1Q4QzViSDZCbFdmOUhnRlUwRVItS1hYY2FkODZVVXJKMUZnMG5MMUduRzg5WNIBrAFBVV95cUxQYlMxUVFEb2J4bFB0RlJua1NVcmhzcEhoM192aC1ILXgtT2pEMm1WajBvaTU5MkQtZm8zS0ZlOXplelhNMENVNE8xTlo1Zl9zd0tSSnJEVndBZmJMbEhsWHpGd0Jwd2VURGloSGRlajI1Xy1NV3pWdzc0VWVkbG5VclhBOXRvVENtNTc5WExSX0FuZFZPSGVGMUp1a2JLcHJXd1ZLbklzMFFPajJP?oc=5",
+   "source": "Periódico Cubano",
+   "summary": "Así fue la ejecución por fusilamiento del exmayor Nidal Hasan en EEUU Periódico Cubano",
+   "date": "2026-12-05T22:10:09+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "d81cc58f493a1b57",
+   "first_seen": "2026-12-08T01:57:50+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -1051,6 +1083,21 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "edc00726d4e06365",
    "first_seen": "2026-11-29T20:28:50+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Al menos 48 postulados como magistrados al TSJ han estado vinculados a causas políticas - Correo del Caroní",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSGg2bmstc1FVYWFNak4wdm9XUkZHcTBueU93M1BZQmpyZFphaGc4Zy1FcHlYd3VmY3VUTV9FXzVMX3hzVy11el9fUlJ3aXB4cXI5d09GeVZkTDNPYlZwYUpCOFg0NlZhWTJ6T2RUZlJvdFh1dU9VSEp1TENUOFh5ZFpVbnBUQU9JdW9Lb3lxLWFlaHhQWllqeXFQODNSUjN2WXZ2V1c3dWhSazlnM0dhLTFGVVVmUkxIWEVUemNxMGY2UHdfRVhLQTZ3?oc=5",
+   "source": "Correo del Caroní",
+   "summary": "Al menos 48 postulados como magistrados al TSJ han estado vinculados a causas políticas Correo del Caroní",
+   "date": "2026-11-29T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "da6683217d8c8e1a",
+   "first_seen": "2026-12-08T01:57:50+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -2722,6 +2769,23 @@
    "topics": [],
    "signals": [],
    "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Justicia omitió construir cocina para el Cacco por mal cálculo de población penitenciaria - CR Hoy",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXBDYXh5RzZaQ3k1TUh2Vy16NzlEQndudzUyVFpkR19sNDg3V1BaMHA0NmhtamRheUg5LVl3NW5rRWw1NkxOSGJabHJGV0V5dmwyX0lnWWtGTGgzbS1HZkdpOVlRRmdFUFRTeTdpandRSnRBdXlJQVkzbHZYTnR3U0owemhtQ3h0Z3BiSjdPLVdNb1EzWjBoLUNxSVA5TTM0WXQwejlpTGc0XzBpajVrNEZVc1J0T3NCV01n?oc=5",
+   "source": "CR Hoy",
+   "summary": "Justicia omitió construir cocina para el Cacco por mal cálculo de población penitenciaria CR Hoy",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "defensoria",
+   "query": "CACCO Centro de Alta Contención",
+   "id": "1e32e97418a90910",
+   "first_seen": "2026-12-08T01:57:50+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
