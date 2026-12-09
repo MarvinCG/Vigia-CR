@@ -1,8 +1,73 @@
 {
- "updated": "2026-12-09T03:48:19+00:00",
- "count": 607,
+ "updated": "2026-12-09T20:52:02+00:00",
+ "count": 621,
  "flagged": 19,
  "items": [
+  {
+   "title": "Costa Rica llega a 800 homicidios: OIJ prevé cerrar 2026 con hasta 850 víctimas - La Nación Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVl9SQkU3emthWXU4QmVaWUZva3U0Tm5PSmZXclhsc1p4U3NuR0E2ZEp0a3g5Q3pCbE9WcTNwVzdVU3NCeWphdHVnYVdMSkxsSmhfVWNoSFlHc0pESk1LUWV6bVRQc2xfYlREUjdud1NhUEhoWVdRclQyVzgwcUZERW5kVUx0dHAxS2NRZGZ0Z292WWRobVhIRDVDaVBIaFpZSEx0azR0UFFQLTVCSVNrUHZLdXAtZw?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Costa Rica llega a 800 homicidios: OIJ prevé cerrar 2026 con hasta 850 víctimas La Nación Costa Rica",
+   "date": "2026-12-09T17:06:06+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "715c3ec2d180c9c8",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [
+    "Derechos de víctimas",
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 2,
+   "flag": false
+  },
+  {
+   "title": "OIJ detiene a dos personas por asesinato de hermanos que aparecieron en una fosa en Tucurrique - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRi1ZVWFjWnZ0cHRPcTNWM204d0M1TkRJenZ0ZHlrSlcyb0NLTkpsdk1qZ08zbWdPUzZabm1uWS02YWVJSUJ6X2VRUXo3bzlXLXhFM0xzU2xWSjRBNVlvem1SblgwbjU0WjQtQ0gtWTN1LUMyOUEwVGhqVWxTTU5wcS1UVm1fOWNEZngtN2JjOTVEU0pkRl93bHctSHRlTGdIRjVqMmVqcExwSXJLWlVGYi0yOFNnQmNk?oc=5",
+   "source": "El Observador CR",
+   "summary": "OIJ detiene a dos personas por asesinato de hermanos que aparecieron en una fosa en Tucurrique El Observador CR",
+   "date": "2026-12-09T15:31:16+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "40ce9b3f4f7ed531",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Director interino del OIJ: Costa Rica se acerca a la cifra de los 800 homicidios este año - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOHJtQzNqNXBWWlFfd2dFYkItMjY4dUZaZFNoS1lyRGlqSXhJMFg1QXNPVVlRWFJYV1BCNjRCZmEyOFdHTWl3aXJSTkZMaEdoMmlTd2JMRkRwajB0X09MNnNhT1pjZFdIcEtRcWRmTHhPcEJPZENtb0lQeUI4S1RzU2FMcVpVdENUVl9VQlpGcHQzOWo0T3Y4RklOZU5OTVZWa3Y2ZlBhYkc3OXBYNFBHTg?oc=5",
+   "source": "El Observador CR",
+   "summary": "Director interino del OIJ: Costa Rica se acerca a la cifra de los 800 homicidios este año El Observador CR",
+   "date": "2026-12-09T06:05:00+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "4ba742d0837f1696",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Ecuador: apelación militar frena reparación por desaparición de los niños de las Malvinas - teleSUR",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRjdCUGxRdi1YNl92MXBpdmN5Z1VGQWV4N2NyU1dYSVVwUGR0UWlfRjZtOURsUVAtdUU4NGR5MjBqV2pGcTI3c3J4Y3RaRUlFMldVZ3RqRVMtaU83eDl2RG9zdHV6dGlUV0RGRk5PSmJWZDQ1OFFJNXI5TDBFUllIeVdQWU9ZZG43ZjNybGNhUkVJbFhpdnJ0ZUtCdHlDZw?oc=5",
+   "source": "teleSUR",
+   "summary": "Ecuador: apelación militar frena reparación por desaparición de los niños de las Malvinas teleSUR",
+   "date": "2026-12-09T04:55:55+00:00",
+   "category": "tribunales",
+   "query": "Sala Constitucional privados de libertad",
+   "id": "f57d73136627b907",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
   {
    "title": "Costa Rica suma 796 homicidios en 2026 y Limón supera a San José como la provincia más violenta - CRprensa.com",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA1R3FPU3dITWt1VkxVZzE1b1RIODJacUM2RkhtaEFWamtlWTdVRTZ2b3R5dHNMTlFfMmdDY1NqMnpxNlZQSE5COUVvMnVFQ0Z0Tms5TU01MDdlTHRvRnh6QUhjX1p0UVVlV2Z1ZnAxMFVQWFZZSmhhWVFlR2V3QQ?oc=5",
@@ -35,6 +100,38 @@
    ],
    "signals": [],
    "score": 1,
+   "flag": false
+  },
+  {
+   "title": "OIJ busca a mujer sospechosa de planear el homicidio de su pareja - El Observador CR",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTUdZbkVuQXRkU1pOdk5sVUpmSmZtOFVKeFVieV9MRW1ncF8zSU5LeXFkcWdta0g0WjdZWU9CQzNLdXlLTEpONWdyNXFrZ1BDc1dXeWhubzMyckFVSjJiNzAxSG8tdmZ5bGdmbXNJVXJYS1dVSXd5LVo0UXZKU2ltMHhTbkhYTk5aVGtPdWs4QjNfUQ?oc=5",
+   "source": "El Observador CR",
+   "summary": "OIJ busca a mujer sospechosa de planear el homicidio de su pareja El Observador CR",
+   "date": "2026-12-09T01:26:52+00:00",
+   "category": "noticias",
+   "query": "OIJ homicidios Costa Rica",
+   "id": "159cdc37311fdf56",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [
+    "Homicidios"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
+   "title": "Llega al Congreso Local denuncia de Tania Flores - Periodismo digital",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOekNTNlJ6NG8zRUJnbmVnLWt0b2s4ZVZybUFFMU0xMkRVSG9PVHQ5ZS1GbE8wQ21NWHF2aWJPcFFTMGFmTEhxZEpHbUEwZlR4UmlhdmpJTDZQdGhweFpJNnl1N2xrcDJzZGdRYkZwa0c2WkhIX1E3N3g1OWlnRFNFcTNHR0ZpTXc?oc=5",
+   "source": "Periodismo digital",
+   "summary": "Llega al Congreso Local denuncia de Tania Flores Periodismo digital",
+   "date": "2026-12-08T23:57:44+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "4ac9d22c36ca34f0",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
    "flag": false
   },
   {
@@ -102,6 +199,23 @@
    "flag": false
   },
   {
+   "title": "Velasco presenta proyecto de ley contra el crimen organizado que plantea cárcel de máxima seguridad - Urgentebo",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNS2xXQlNKNmwzTGdKaUJJQWE2emlCbFZ2VEo2VUhOUnoySG80YjlFYmJHcTVveXhuMHlUcEpDS0ZEWUNwMGNIZl9HQjBLc0M1NXZDUGs4R012bHNaOWdKV1pDd3VvNHhQSzllTWVVdjBYTFZpVnJSWmh5bjNTT18xeFJrVkdtbENQREhKZHBaMHdUemhMYjJhaGgweUFDQ1AxaTJTSnpBRlNsQ3gwaGRWbFloX092aE8zby1vUQ?oc=5",
+   "source": "Urgentebo",
+   "summary": "Velasco presenta proyecto de ley contra el crimen organizado que plantea cárcel de máxima seguridad Urgentebo",
+   "date": "2026-12-08T14:30:48+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "e1e9cb021dc289cf",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [
+    "Alta contención"
+   ],
+   "signals": [],
+   "score": 1,
+   "flag": false
+  },
+  {
    "title": "Alerta por el retroceso de las libertades cívicas en Argentina - HolaSalta Noticias",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSHB4YzlQTjRIbDg1TjZxaXNuTFNDVVN3UlFhWHJ1NTFMbngwakdfNHhNck1VU2VQMXdjQmtXUDRYOVM3dXE4VlVnV0gyWUUtazYzLVF6VlJ3S2R5S2s1LUVhZzlhX2NHT1JEbzBTU0xCZVhiTVJGcnI0NlhJM0hYc29rMkJnZTFKOUdnOXBUSE1mdkU3bDV4dnBxVDY0NjJ1N1lfeWl6VWZOR3Y5Q2w5cDlHb09fTTA?oc=5",
    "source": "HolaSalta Noticias",
@@ -146,6 +260,23 @@
     "deja sin efecto"
    ],
    "score": 2,
+   "flag": false
+  },
+  {
+   "title": "Expresidente de Subcomité de la ONU contra la tortura sobre visita al país: «El que nada debe, nada teme - Radio Columbia - Tu Estación de Radio Costarricense",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMFNkdlpLQ1RPXy1KSFRiRWkyMlBPcmdTYUtVbXFtSzVEaTRWOTBua3JLX1JldjdnTEdlSjlZRkpId2RWV2c3V2RCSDJwbFVGMXZmWUJUWEY1VmxHc0JqRl9vOTV3bE9WcTB0Z0hnWW56Rm9zbkE3Q0F5cE02QkJwaVNSbVp0Y2lmQk1ERU5Bc1V1c0M0THhWRGZ3QVNyb2QzV01UOGtsenpLVVFmMHMtVllrY3JzNFc5U1lZc0ltNjItZw?oc=5",
+   "source": "Radio Columbia - Tu Estación de Radio Costarricense",
+   "summary": "Expresidente de Subcomité de la ONU contra la tortura sobre visita al país: «El que nada debe, nada teme Radio Columbia - Tu Estación de Radio Costarricense",
+   "date": "2026-12-08T02:23:43+00:00",
+   "category": "defensoria",
+   "query": "Mecanismo Nacional de Prevención de la Tortura informe",
+   "id": "00be7a92ede1678d",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [
+    "Visitas"
+   ],
+   "signals": [],
+   "score": 1,
    "flag": false
   },
   {
@@ -494,6 +625,36 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "419c0892f574fe21",
    "first_seen": "2026-12-05T07:40:20+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Fallo en San Luis Potosí exige devolver casas a familias de La Peña - El Sol de México",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSnIwdnBnS0FwRld4akh6em1aZ3c4dDQwNV9zMldrUm5QLVB5MF9NYTVNejMyeTdtUlFYaWJSYTlOc29WeGprdFFyRlFmQkJOUVJzZV80M1pVTmJYTXBnWjBmUHhaeDlxMjgxQThBazdKVE1DdnBQMjFHRXB5YWV2alBtVVBMcVhTOENyRXBkZjU5LW5CUDkyLUdEUUZvcV80bUVkY0p4Z3l5MWc1TG9NWUdmdVkzWGc?oc=5",
+   "source": "El Sol de México",
+   "summary": "Fallo en San Luis Potosí exige devolver casas a familias de La Peña El Sol de México",
+   "date": "2026-12-04T01:14:31+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "e1e78d91b244ddfe",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Plan de \"cero ocio\" impulsado por Laura Fernández avanza en el Congreso - Teletica",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdldHdEw4MU9FVnFCa0l5cUJwWldEa3ZnaC1acEcyN0ZzWVhZV3ZId1ZIeHA0dnJTcjFfQzdWRmN0Nk1yWkFXTlZtc1VSY0IyUnlsNW80RVk5MjZFeERuaGZtRmt0N1JQbXJlclpfZWxmRnJ6ZGpxQXNGYXJvYlBWOC1wT05vVnhWOGVPRzlLckdIdk9nZTYwdVZqUjV2RU9Oc3U5aFpRZExDRVZsbXRV?oc=5",
+   "source": "Teletica",
+   "summary": "Plan de \"cero ocio\" impulsado por Laura Fernández avanza en el Congreso Teletica",
+   "date": "2026-12-04T01:04:24+00:00",
+   "category": "asamblea",
+   "query": "Asamblea Legislativa proyecto de ley seguridad crimen organizado",
+   "id": "72f9b80ab16f9c4c",
+   "first_seen": "2026-12-09T20:52:02+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -2249,6 +2410,21 @@
    "flag": false
   },
   {
+   "title": "Costa Rica registra un aumento de la violencia - 24/11/2026 - Mundo - Folha de S.Paulo",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPVEdCNU1Na1MtTFBaNmcxTDFRZ3VWWi1ILU5xQ3BLYVJUeGdiSTRwU1RORC02Vm9sMnYwLW4wcFhHYzFSQzU1SXVNd1J4Q0FvRWtnNllLRXlOOVg4WHRFdXNwc29CQjhkOEVpMUV4blI4cklmQkJjVTMyaTNXaGQyQjYwZXZSTFhxQTdqLUlwam9KczhWYUJ2Y2N4QlppczQtaEZ0VFZJZWVxQ1NJcjJUMkt4TVlDQUFQV09VdVBqRTNKOGswNC1YdVowRzBBNl9hcHE1NUZHcEpxTkFXcGF1ZG9ZeUxna3dEQlNMVHpucEJidGlTczRWcUY2MDRWT2FuX28xWkZhS2lsYjZWb0I3RGxrcjNOQQ?oc=5",
+   "source": "Folha de S.Paulo",
+   "summary": "Costa Rica registra un aumento de la violencia - 24/11/2026 - Mundo Folha de S.Paulo",
+   "date": "2026-11-24T08:00:00+00:00",
+   "category": "noticias",
+   "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
+   "id": "d8ddb5ad0826cc78",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
    "title": "Trump exigirá pena de muerte para asesinos de niños en Estados Unidos - 24-horas",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVDZCREV5WjB1U2d6eDNHWW81SzVHRTZVVE1OS1RRUzFEVFVLRmpwejMyemR6aVZjdmM4blljNVZ0ZXhCLXhDeWp2ZGtHY1BrazlhQnJOWW9xWVQ1ajhVTDd5NjctUmYyUll5TVRkT3l2N1JOQ05IRzFZTWNWZzlYcg?oc=5",
    "source": "24-horas",
@@ -3103,6 +3279,23 @@
    "flag": false
   },
   {
+   "title": "Poder Judicial rechaza pedido de prisión contra Magaly Medina, pero emite advertencia a la conductora - Perú Informa",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYnMzTGlyNFVvRTBkOEY3YkJ3T3BrSkRkM3dtdVlSUEJtNktHRGhuS0hJaVdPRV96Ry1rMmRiaEFsYUFVUm00MEd6T0lyMm1Tajh2ODNObzhHUTU1TmtEVEU1anlWY2pRcEYwNmd1UHJMOW1CdV9mXzU4WS1JUFZQQUFYRUc2TDBoakZld3ZoMUdXVkJIeE9Femo1VVFuRmJIdTdFQlU5d2VxTEdULWpCS2s0SUtEb0Nnb3F0STRHV24tbWx6OEZtcA?oc=5",
+   "source": "Perú Informa",
+   "summary": "Poder Judicial rechaza pedido de prisión contra Magaly Medina, pero emite advertencia a la conductora Perú Informa",
+   "date": "2026-11-20T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "399df9d5b9efa221",
+   "first_seen": "2026-12-09T20:52:02+00:00",
+   "topics": [],
+   "signals": [
+    "rechaza"
+   ],
+   "score": 2,
+   "flag": false
+  },
+  {
    "title": "Angie Cruickshank aclara que no renunciará por hacer su trabajo y visitar el CACCO - Periódico La República (Costa Rica)",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYUlZWmt1TDM3aUt2VXV1dUhsVnowQTFVWUVmdFo5OWJsS1NLWVlrMk0wMUpZX3UtMG0zN1NVYkFueG5zVFBFdmlfZEJlUnRkNU5YZFh0M2RpdjY5NzBpWTZiSkJId25tUXF3SjNnRU5SQ1hWN0VfUjRta3VpWUY4M0lvR3VxSklpLTJoTEw1aHAyVlZCSzliV3cydGp3MTUydmFpZVhRTEFhbUpxNzVjVA?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -3788,6 +3981,21 @@
    "query": "Ministerio de Justicia y Paz cárceles Costa Rica",
    "id": "08c36faff54dd224",
    "first_seen": "2026-12-04T07:53:12+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "La inhabilitación de Tapia debe ejecutarla el Poder Judicial, sostiene abogado Zapana - La Prensa Regional",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOci1zQk42eEZzTE5IQWJ1Y0JTNEMtSWFhcTA0RFk3OFR0eUQtVXhkMGI5VWpWVWJtekt4N05ocDBnaXFDOXZqUFhVdXAtd3E1cnhDUGpQYm5ZM0MxT2p2aEk5ZW5TdnRRMDREb3JHM2ViMVJrWnptSk9tUWl0NTViXzA1YWNwTzRMMnRDZEdqcDBtQ2p0cXduZ3dEdWM1dGV0ZjZKMWI4ZlFSLTdHcWVwRA?oc=5",
+   "source": "La Prensa Regional",
+   "summary": "La inhabilitación de Tapia debe ejecutarla el Poder Judicial, sostiene abogado Zapana La Prensa Regional",
+   "date": "2026-11-18T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "5c7ced071ca6a19f",
+   "first_seen": "2026-12-09T20:52:02+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
@@ -5420,6 +5628,21 @@
    "query": "Sala Constitucional privados de libertad",
    "id": "36f67ec5c9af3b89",
    "first_seen": "2026-12-08T18:17:18+00:00",
+   "topics": [],
+   "signals": [],
+   "score": 0,
+   "flag": false
+  },
+  {
+   "title": "Declaran inoficioso recurso de torturador Eusebio Torres y debe cumplir pena de 30 años - Última Hora",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckdUUmhTSVVvRnYzYWN4djZPTWJLTmx0OG9zME8yd1NNZGZZWEsxRndUUDlEaURkaUI3aHZCMHZHdXdDZUVPNDNmNUd5bktZSjg1TGd2dWdXQkdVWlVRaXZQTHRSNlZmRFljamIwUXRHa2hjZmVzMGxSc2NvRWk0VEVOdy1WelQ1Z255bUp5UFJ0a2hvQUkyWFBpMUN4ZG5hTnRBNVI4ZEVFSTZnREhVM2dpRTbSAcIBQVVfeXFMUG1FMzJqMXIwOTRMdW1VUEdhWEpIYXlMblBQa1puZjJQZTdNZzc0cUdHdFpEaUV3RXpSSW1yWmJvSkVQNUVsSi1JWXBsa0VvVjNwM0xNSHRDNmktbUVhQUxxQUlpTXI4dWlHQXFsb3FvVm5yYm04QXBlU1VkdE5YNVVIUUFuTUhmNVNmWDhHem15SHVjdGQwZ2sxc1paWkNjbHU2b0dWVlg1b0hVVXZUWEhIWUV0TUM5NklPUGxrSHdBVEE?oc=5",
+   "source": "Última Hora",
+   "summary": "Declaran inoficioso recurso de torturador Eusebio Torres y debe cumplir pena de 30 años Última Hora",
+   "date": "2026-11-12T08:00:00+00:00",
+   "category": "tribunales",
+   "query": "Juzgado de Ejecución de la Pena ordena",
+   "id": "10e1ec2fd5bedb90",
+   "first_seen": "2026-12-09T20:52:02+00:00",
    "topics": [],
    "signals": [],
    "score": 0,
