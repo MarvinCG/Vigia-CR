@@ -1,47 +1,38 @@
 # Vigía CR
 
-Monitor ciudadano que cada 6 horas busca novedades sobre seguridad pública y cárceles en Costa Rica (Asamblea Legislativa, Sala IV y juzgados, Defensoría/MNPT, noticias y OIJ), marca posibles choques normativos para revisión y publica todo en una web pública con fuentes.
+Web que cada 6 horas reúne **buenas noticias** e **inteligencia artificial y tecnología** de Costa Rica, en español, inglés y alemán, y las publica en GitHub Pages.
 
-Costo: **₡0**. Usa GitHub Actions (búsqueda programada) y GitHub Pages (web), gratis en repositorios públicos.
+Costo: **₡0** en repositorio público (GitHub Actions + GitHub Pages).
 
-## Puesta en marcha (10 minutos)
+Web: https://marvincg.github.io/Vigia-CR/
 
-1. Cree una cuenta en github.com y un repositorio **público** nuevo, por ejemplo `vigia-cr`.
-2. Suba todo el contenido de esta carpeta (botón **Add file → Upload files**, o con `git push`). La carpeta `.github` es obligatoria.
-3. En el repositorio: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. En **Settings → Actions → General → Workflow permissions**, elija **Read and write permissions** y guarde.
-5. Vaya a **Actions → Monitor y publicación → Run workflow** para la primera corrida.
-6. La web queda en `https://SU-USUARIO.github.io/vigia-cr/`.
+## Cómo filtra
 
-A partir de ahí se actualiza sola cada 6 horas. Para cambiar la frecuencia, edite `cron` en `.github/workflows/monitor.yml`.
+- Busca en Google News (RSS público) con las consultas de `scraper/config.py`, en ediciones en español, inglés y alemán.
+- Solo guarda noticias que mencionen Costa Rica (o lugares como Guanacaste, Limón, etc.).
+- En "Buenas noticias" descarta titulares con palabras negativas (homicidio, accidente, crimen, murder, Unfall…).
+- Marca como ⭐ destacadas las que tienen palabras como premio, récord, rescate, award, Auszeichnung.
+- Si la misma noticia sale en varios medios con el mismo título, se guarda una sola vez.
+
+El filtro es automático por palabras clave: puede colarse alguna noticia neutra o quedar fuera alguna buena.
 
 ## Qué editar
 
 | Archivo | Para qué |
 |---|---|
-| `scraper/config.py` | Búsquedas, páginas oficiales vigiladas, temas y palabras que marcan "para revisar" |
-| `data/contenido.json` | Textos fijos: derechos, fallas legales, impacto, otra postura, qué hacer |
+| `scraper/config.py` | Consultas por idioma, lugares que cuentan como "Costa Rica", palabras negativas y positivas, temas |
 | `site/index.html` | Diseño de la web |
-
-## Reglas de contenido
-
-- Todo dato publicado lleva enlace a su fuente. Sin fuente, no se publica.
-- La marca "Para revisar" es automática por palabras clave. **No es una conclusión legal**: alguien debe leer el documento.
-- `comparaciones` (preso vs. ciudadano común) está vacío a propósito. Agregue entradas solo con cifras oficiales y fuente para ambos lados, con este formato:
-  `{"preso": "...", "ciudadano": "...", "fuente": "...", "url": "https://..."}`
-- No publique datos personales de particulares (víctimas, familiares o reos sin condena firme).
+| `.github/workflows/monitor.yml` | Frecuencia (`cron`, en hora UTC) |
 
 ## Probar en su computadora
 
 ```bash
-python3 scraper/monitor.py --fixture   # datos de ejemplo, sin internet
-python3 scraper/monitor.py             # búsqueda real
-mkdir -p site/data && cp data/*.json site/data/
-cd site && python3 -m http.server 8000  # abra http://localhost:8000
+python3 scraper/monitor.py --fixture --reset   # datos de ejemplo, sin internet
+python3 scraper/monitor.py --reset             # búsqueda real desde cero
+mkdir -p site/data && cp data/items.json site/data/
+cd site && python3 -m http.server 8000          # abra http://localhost:8000
 ```
 
-## Mejoras posibles
+## Mantenimiento
 
-- Resúmenes y detección de contradicciones con IA: agregar una clave de API como *secret* del repositorio y un paso que analice los elementos marcados.
-- Alertas por correo o Telegram cuando aparezca un fallo de la Sala IV.
-- Descargar y leer el texto de PDFs de la Defensoría y la Asamblea.
+En repositorios públicos, GitHub desactiva las tareas programadas tras 60 días sin actividad. El bot hace un commit cada vez que encuentra noticias, así que normalmente sigue activo. Si deja de actualizarse: **Actions → Monitor y publicación → Enable workflow**.

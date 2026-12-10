@@ -1,65 +1,87 @@
-"""Configuración del monitor: qué buscar y cómo clasificarlo.
+"""Configuración del monitor: qué buscar y cómo filtrarlo.
+
+Las palabras clave son expresiones regulares que se buscan al inicio de una palabra
+(por ejemplo "asesin" encuentra "asesinato"). Use r"palabra\b" para exigir la palabra completa.
 
 Edite estas listas para ajustar la búsqueda. No hace falta tocar el resto del código.
 """
 
-# Búsquedas en Google News (RSS público, gratis, sin clave).
-# Cada entrada: (categoría, consulta)
+# Ediciones de Google News por idioma: (hl, gl, ceid)
+EDITIONS = {
+    "es": ("es-419", "CR", "CR:es-419"),
+    "en": ("en-US", "US", "US:en"),
+    "de": ("de", "DE", "DE:de"),
+}
+
+# Búsquedas: (categoría, idioma, consulta)
 QUERIES = [
-    # Asamblea Legislativa
-    ("asamblea", "Asamblea Legislativa proyecto de ley seguridad crimen organizado"),
-    ("asamblea", "Comisión de Seguridad y Narcotráfico expediente"),
-    ("asamblea", "ley ejecución de la pena Costa Rica"),
-    ("asamblea", "reforma Código Procesal Penal prisión preventiva Costa Rica"),
-    # Sala IV y juzgados
-    ("tribunales", "Sala Constitucional privados de libertad"),
-    ("tribunales", "Sala IV alta contención recurso de amparo"),
-    ("tribunales", "Juzgado de Ejecución de la Pena ordena"),
-    ("tribunales", "Sala IV acción de inconstitucionalidad reglamento penitenciario"),
-    # Defensoría / MNPT
-    ("defensoria", "Defensoría de los Habitantes privados de libertad"),
-    ("defensoria", "Mecanismo Nacional de Prevención de la Tortura informe"),
-    ("defensoria", "CACCO Centro de Alta Contención"),
-    # Noticias y OIJ
-    ("noticias", "OIJ homicidios Costa Rica"),
-    ("noticias", "Ministerio de Justicia y Paz cárceles Costa Rica"),
-    ("noticias", "delito ordenado desde la cárcel Costa Rica"),
-    ("noticias", "celulares decomisados cárcel Costa Rica"),
+    # Buenas noticias
+    ("felices", "es", "Costa Rica buenas noticias"),
+    ("felices", "es", "costarricense logra premio"),
+    ("felices", "es", "Costa Rica reconocimiento internacional"),
+    ("felices", "es", "Costa Rica rescate fauna liberación"),
+    ("felices", "es", "Costa Rica récord turismo"),
+    ("felices", "es", "estudiantes costarricenses ganan"),
+    ("felices", "en", "Costa Rica conservation success"),
+    ("felices", "en", "Costa Rica award"),
+    ("felices", "en", "Costa Rica wildlife rescue"),
+    ("felices", "de", "Costa Rica Naturschutz Erfolg"),
+    ("felices", "de", "Costa Rica Auszeichnung"),
+    # Inteligencia artificial y tecnología
+    ("ia", "es", "inteligencia artificial Costa Rica"),
+    ("ia", "es", "IA Costa Rica empresa"),
+    ("ia", "es", "Costa Rica tecnología innovación startup"),
+    ("ia", "es", "Costa Rica semiconductores"),
+    ("ia", "en", "Costa Rica artificial intelligence"),
+    ("ia", "en", "Costa Rica AI"),
+    ("ia", "en", "Costa Rica tech startup"),
+    ("ia", "de", "Costa Rica künstliche Intelligenz"),
 ]
 
-# Páginas oficiales que se revisan directamente para detectar cambios
-# (si cambian, se registra un aviso con enlace).
-WATCH_PAGES = [
-    ("defensoria", "Defensoría - comunicados", "https://www.dhr.go.cr/"),
-    ("tribunales", "Poder Judicial - noticias", "https://pj.poder-judicial.go.cr/"),
-    ("asamblea", "Asamblea Legislativa - inicio", "https://www.asamblea.go.cr/"),
+# La noticia debe mencionar a Costa Rica (título o resumen)
+MUST_MENTION = [
+    "costa rica", "costarricense", "costa-rica", "costa rican", "costaricanisch",
+    r"tico\b", r"tica\b", r"ticos\b", "san josé", "guanacaste", "puntarenas", "limón", "alajuela",
+    "heredia", "cartago",
+]
+
+# Palabras que descartan una noticia en la categoría "felices"
+NEGATIVE = [
+    # es
+    "homicidio", "asesin", "muert", "fallec", "crimen", "narco", "balacera", "sicari",
+    "robo", "asalto", "accidente", "tragedia", "víctima", "detenid", "captura", "cárcel",
+    "violencia", "estafa", "incendio", "inundación", "huelga", "crisis", "denuncia",
+    # en
+    "murder", "killed", "death", r"dead\b", "crime", "drug", "arrest", "shooting", "violence",
+    "scam", "fraud", "accident", "tragedy", "victim", "prison",
+    # de
+    r"mord\b", "ermord", "getötet", r"tod\b", r"tote\b", "verbrechen", "drogen", "festnahme", "gewalt", "unfall",
+]
+
+# Palabras que suben la prioridad de una buena noticia
+POSITIVE = [
+    "premio", "gana", "logr", "récord", "reconoc", "celebr", "rescat", "liber", "inaugur",
+    "primer", "éxito", "orgullo", "beca", "medalla", "campeón",
+    "award", "wins", "record", "success", "first", "celebrat", "rescue", "proud",
+    "auszeichnung", "erfolg", "preis", "gewinnt", "rekord",
 ]
 
 # Temas: palabra clave -> etiqueta
 TOPICS = {
-    "llamada": "Llamadas", "teléfono": "Llamadas", "telefon": "Llamadas", "celular": "Celulares",
-    "visita": "Visitas", "conyugal": "Visitas", "íntima": "Visitas",
-    "encomienda": "Encomiendas",
-    "prisión preventiva": "Prisión preventiva", "medidas cautelares": "Prisión preventiva",
-    "beneficio": "Beneficios penitenciarios", "año carcelario": "Beneficios penitenciarios",
-    "libertad condicional": "Beneficios penitenciarios", "descuento": "Beneficios penitenciarios",
-    "reincid": "Reincidencia",
-    "alta contención": "Alta contención", "máxima seguridad": "Alta contención", "cacco": "Alta contención",
-    "homicidio": "Homicidios", "sicariato": "Sicariato",
-    "extradición": "Extradición",
-    "lavado": "Lavado de dinero",
-    "víctima": "Derechos de víctimas",
+    "inteligencia artificial": "IA", "artificial intelligence": "IA", "künstliche intelligenz": "IA",
+    r"ia\b": "IA", r"ai\b": "IA", "chatgpt": "IA", "machine learning": "IA",
+    "startup": "Emprendimiento", "emprend": "Emprendimiento",
+    "semiconduct": "Semiconductores", "chip": "Semiconductores",
+    "turis": "Turismo", "touris": "Turismo",
+    "fauna": "Naturaleza", "wildlife": "Naturaleza", "tortuga": "Naturaleza", "turtle": "Naturaleza",
+    "parque nacional": "Naturaleza", "conserv": "Naturaleza", "naturschutz": "Naturaleza",
+    "bosque": "Naturaleza", "rainforest": "Naturaleza",
+    "estudiant": "Educación", "universidad": "Educación", "beca": "Educación", "student": "Educación",
+    "deport": "Deporte", "medalla": "Deporte", "fútbol": "Deporte", "surf": "Deporte",
+    "ciencia": "Ciencia", "científic": "Ciencia", "science": "Ciencia", "research": "Ciencia",
+    "renovable": "Energía limpia", "renewable": "Energía limpia", "carbono": "Energía limpia",
+    "cultura": "Cultura", "música": "Cultura", r"arte\b": "Cultura",
 }
-
-# Señales de posible contradicción o choque normativo.
-# Se marcan para revisión humana: NO son conclusiones automáticas.
-CONTRADICTION_SIGNALS = [
-    "contradice", "contradicción", "desacata", "mayor rango", "rango normativo",
-    "jerarquía", "ilegal", "inconstitucional", "anula", "deja sin efecto",
-    "ordena restablecer", "restablecer", "con lugar", "sin lugar", "rechaza",
-    "vacío legal", "laguna", "ambigüedad", "no acatará", "incumpl", "choca",
-    "reglamento", "circular", "directriz", "decreto",
-]
 
 MAX_ITEMS = 1500       # cuántos elementos guardar como máximo
 MAX_PER_QUERY = 15     # resultados por búsqueda en cada corrida

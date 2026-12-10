@@ -37,7 +37,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp site/index.html _site/
-          cp data/items.json data/contenido.json _site/data/
+          cp data/items.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

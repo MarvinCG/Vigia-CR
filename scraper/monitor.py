@@ -1,8 +1,9 @@
-"""Monitor de seguridad pública y sistema penitenciario de Costa Rica.
+"""Monitor de buenas noticias e inteligencia artificial sobre Costa Rica.
 
 Corre sin dependencias externas (solo librería estándar de Python 3.10+).
 Uso:  python scraper/monitor.py            -> busca en internet y actualiza data/items.json
       python scraper/monitor.py --fixture  -> usa datos de ejemplo (para probar sin red)
+      python scraper/monitor.py --reset    -> borra los datos guardados antes de buscar
 """
 from __future__ import annotations
 
@@ -24,8 +25,17 @@ import config  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 ITEMS_FILE = DATA / "items.json"
-PAGES_FILE = DATA / "pages_state.json"
-UA = "Mozilla/5.0 (VigiaCR monitor ciudadano; +https://github.com)"
+UA = "Mozilla/5.0 (VigiaCR monitor; +https://github.com/MarvinCG/Vigia-CR)"
+
+
+def rx(words) -> re.Pattern:
+    return re.compile("|".join(r"\b" + w for w in words), re.IGNORECASE)
+
+
+MENTION = rx(config.MUST_MENTION)
+NEGATIVE = rx(config.NEGATIVE)
+POSITIVE = rx(config.POSITIVE)
+TOPICS = [(re.compile(r"\b" + k, re.IGNORECASE), v) for k, v in config.TOPICS.items()]
 
 
 def now_iso() -> str:
@@ -43,91 +53,78 @@ def clean(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
-def google_news(query: str) -> list[dict]:
+def google_news(query: str, lang: str) -> list[dict]:
+    hl, gl, ceid = config.EDITIONS[lang]
     q = urllib.parse.quote(query)
-    url = f"https://news.google.com/rss/search?q={q}+when:30d&hl=es-419&gl=CR&ceid=CR:es-419"
+    url = f"https://news.google.com/rss/search?q={q}+when:14d&hl={hl}&gl={gl}&ceid={ceid}"
     root = ET.fromstring(fetch(url))
     out = []
     for it in root.iter("item"):
-        title = clean(it.findtext("title", ""))
-        link = it.findtext("link", "")
         source = clean(it.findtext("source", ""))
-        desc = clean(it.findtext("description", ""))
+        title = clean(it.findtext("title", ""))
+        if source and title.endswith(" - " + source):  # Google agrega " - Medio" al título
+            title = title[: -len(source) - 3]
         try:
             date = parsedate_to_datetime(it.findtext("pubDate", "")).astimezone(timezone.utc).isoformat()
         except Exception:
             date = now_iso()
-        out.append({"title": title, "url": link, "source": source, "summary": desc, "date": date})
+        out.append({
+            "title": title, "url": it.findtext("link", ""), "source": source,
+            "summary": clean(it.findtext("description", "")), "date": date,
+        })
     return out[: config.MAX_PER_QUERY]
 
 
+def accept(item: dict) -> bool:
+    text = f"{item['title']} {item.get('summary', '')}"
+    if not MENTION.search(text):
+        return False
+    # Las buenas noticias no pueden tener palabras negativas en el título
+    if item["category"] == "felices" and NEGATIVE.search(item["title"]):
+        return False
+    return True
+
+
 def classify(item: dict) -> dict:
-    text = f"{item['title']} {item.get('summary', '')}".lower()
-    topics = sorted({label for kw, label in config.TOPICS.items() if kw in text})
-    signals = sorted({s for s in config.CONTRADICTION_SIGNALS if s in text})
-    item["topics"] = topics
-    item["signals"] = signals
-    # Puntaje simple: señales normativas pesan más si coinciden con temas penitenciarios
-    item["score"] = len(signals) * 2 + len(topics)
-    item["flag"] = len(signals) >= 2 or (len(signals) >= 1 and bool(topics))
+    text = f" {item['title']} {item.get('summary', '')} "
+    item["topics"] = sorted({label for pat, label in TOPICS if pat.search(text)})
+    pos = len(POSITIVE.findall(item["title"]))
+    item["score"] = pos * 2 + len(item["topics"])
+    item["highlight"] = pos > 0
     return item
 
 
-def item_id(url: str, title: str) -> str:
-    return hashlib.sha1(f"{title.lower()}|{url}".encode()).hexdigest()[:16]
+def item_id(title: str) -> str:
+    # Por título normalizado: la misma noticia en varios medios cuenta una sola vez
+    norm = re.sub(r"[^a-z0-9áéíóúñü]+", " ", title.lower()).strip()
+    return hashlib.sha1(norm.encode()).hexdigest()[:16]
 
 
-def load(path: Path, default):
-    if path.exists():
-        return json.loads(path.read_text(encoding="utf-8"))
-    return default
-
-
-def check_pages(state: dict) -> list[dict]:
-    """Detecta cambios en páginas oficiales comparando un hash del texto visible."""
-    new = []
-    for cat, name, url in config.WATCH_PAGES:
-        try:
-            text = clean(fetch(url).decode("utf-8", "ignore"))
-        except Exception as e:
-            print(f"  ! no se pudo leer {url}: {e}")
-            continue
-        h = hashlib.sha256(text.encode()).hexdigest()
-        if state.get(url) and state[url] != h:
-            new.append({
-                "title": f"Cambio detectado en: {name}",
-                "url": url, "source": name, "date": now_iso(), "category": cat,
-                "summary": "La página oficial cambió desde la última revisión. Revise si hay un documento nuevo.",
-            })
-        state[url] = h
-    return new
-
-
-def run(fixture: bool = False) -> None:
+def run(fixture: bool = False, reset: bool = False) -> None:
     DATA.mkdir(exist_ok=True)
-    items = {i["id"]: i for i in load(ITEMS_FILE, {"items": []})["items"]}
+    stored = {"items": []} if reset or not ITEMS_FILE.exists() else json.loads(ITEMS_FILE.read_text(encoding="utf-8"))
+    items = {i["id"]: i for i in stored["items"]}
     found: list[dict] = []
 
     if fixture:
         found = json.loads((ROOT / "scraper" / "fixture.json").read_text(encoding="utf-8"))
     else:
-        for cat, q in config.QUERIES:
+        for cat, lang, q in config.QUERIES:
             try:
-                for r in google_news(q):
-                    r["category"] = cat
-                    r["query"] = q
+                for r in google_news(q, lang):
+                    r.update(category=cat, lang=lang, query=q)
                     found.append(r)
-                print(f"  ok  {q}")
+                print(f"  ok  [{lang}] {q}")
             except Exception as e:
-                print(f"  !   {q}: {e}")
-        state = load(PAGES_FILE, {})
-        found += check_pages(state)
-        PAGES_FILE.write_text(json.dumps(state, indent=1), encoding="utf-8")
+                print(f"  !   [{lang}] {q}: {e}")
 
-    added = 0
+    added = skipped = 0
     for r in found:
-        iid = item_id(r["url"], r["title"])
+        iid = item_id(r["title"])
         if iid in items:
+            continue
+        if not accept(r):
+            skipped += 1
             continue
         r["id"] = iid
         r["first_seen"] = now_iso()
@@ -138,12 +135,13 @@ def run(fixture: bool = False) -> None:
     payload = {
         "updated": now_iso(),
         "count": len(ordered),
-        "flagged": sum(1 for i in ordered if i.get("flag")),
+        "by_category": {c: sum(1 for i in ordered if i["category"] == c) for c in ("felices", "ia")},
+        "by_lang": {l: sum(1 for i in ordered if i.get("lang") == l) for l in config.EDITIONS},
         "items": ordered,
     }
     ITEMS_FILE.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"Nuevos: {added} | Total: {len(ordered)} | Para revisar: {payload['flagged']}")
+    print(f"Nuevas: {added} | Descartadas: {skipped} | Total: {len(ordered)}")
 
 
 if __name__ == "__main__":
-    run(fixture="--fixture" in sys.argv)
+    run(fixture="--fixture" in sys.argv, reset="--reset" in sys.argv)
