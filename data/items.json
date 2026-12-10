@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-10T02:46:43+00:00",
- "count": 53,
+ "updated": "2026-12-10T14:25:57+00:00",
+ "count": 63,
  "by_category": {
-  "felices": 22,
-  "ia": 31
+  "felices": 26,
+  "ia": 37
  },
  "by_lang": {
-  "es": 31,
-  "en": 19,
-  "de": 3
+  "es": 36,
+  "en": 23,
+  "de": 4
  },
  "items": [
+  {
+   "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaFU3dm1TU3VOT2FzSzdIeGJYMnh0TFZ2WjdKS1ZLVDBMam5RQndfUW1FLUVqNzBoZ2FxWEhiMkhDUTJnRHhHbGFLcmptVzRZNjFaMGZzeUIzN0tmMnZmcmpOUjZGejZpMTB4TVJFZnpDdmlpdHNJV1FmeEJoUWJGVzNFYUNrcWxUN0xiRTZvTVZ5WURYMFo4cXowcldKUdIBowFBVV95cUxOMEFRb3VnZGJ1Um1laHA3cklmV0VoRDRuU0NsT3A3Z1M0aHFpOEx4TlZoX1ZIRFc3bUZMSVFNMTNOZmkwb1hxLWpCUGViTlhlUjBfYjVrbU9DaE94NHZTOFJiNnpQMHVkeVJha2dUVVh0V2lVRGlqN2ltc2EzYVZ2aTJFOXhVa3NXTFQ1N3NwOE13eVYyazFPUzRmQUJVejQxdmx3?oc=5",
+   "source": "news - Mongabay",
+   "summary": "Costa Rican wildlife corridor provides safe passage for tapirs news - Mongabay",
+   "date": "2026-12-10T13:41:15+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica conservation success",
+   "id": "e18c49a6c506514d",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
   {
    "title": "Unesco y la Nunciatura Apostólica promueven diálogo sobre inteligencia artificial y dignidad humana en Costa Rica",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVRpLS14elJzeTktSkxTNWJhVURyUnAzLU94Wl92ZXlDMzNyS2NKSUR1YlNORGdtMUtNSDRfZmpUc3diNVY2dmRtSHBkVDh3dm1rU1hMcVZ3NW1oWWV4QzdiQ2dYSkJsd0tkNGx1X3d6eXB0R3JUemZmS0NyMnhuQVZ4c2xwVWVmUmJ6c2dsdUZGc0s2R2dSY3BHVWJIWFdUMTluLXowWkFxcnN5LU9xLTNTNXVKRV9nS2VSdXZMSnBDQnR2R3lWdnJON29lZVk?oc=5",
@@ -27,6 +44,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Costa Rica Leatherbacks Dwindle as Ecuador Sees Record Nesting",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR0VaTkpxa1dSamNxVTRiaHlIYVFfZ3AwMTdoUFpYLW9SMV9zWGtnVHFyR21XR1JSMGlrWkpWaUJpU3IyWXdHdHhubDRaOXdRRGQ2TkhaeVlMQjRBbHZJYUR0UGxJZFA0SDZaQlp5aWd6UWpQVnRsNlNyeHVlS2tHVWtVTW8yaGJBdGs4bktJWQ?oc=5",
+   "source": "The Tico Times",
+   "summary": "Costa Rica Leatherbacks Dwindle as Ecuador Sees Record Nesting The Tico Times",
+   "date": "2026-12-09T20:23:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "ec2eace3bf10dc5c",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Inteligencia artificial en el trabajo: ¿cómo aprovecharla según su profesión?",
@@ -111,6 +143,24 @@
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica atrae turistas con mucho más que sol y playa",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZklfeUFia1N2dGsteHllclB0V0ROSnJqcVBSdlNjVnZsYTBxc09HeFJWMnhqY09zR0pkS0l2TEw0UEtpdkJScGtJTFh3SzVkbnFwamdyWUpET21BMjJ5MC1RRHFMd0wwLUZWMmVVcXE2dDhHTEh3LVc4UWhKLXNKVGExWExkTFBkbUI0dU9hUkl1NlVEd0IyVWVXVURidmQy?oc=5",
+   "source": "Teletica",
+   "summary": "Costa Rica atrae turistas con mucho más que sol y playa Teletica",
+   "date": "2026-12-09T08:00:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "ad4fd116cd31bd8f",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [
+    "Naturaleza",
+    "Turismo"
+   ],
+   "score": 2,
    "highlight": false
   },
   {
@@ -259,6 +309,21 @@
    "highlight": false
   },
   {
+   "title": "Millicom to exit Costa Rica and bulk up fiber in Guatemala and Honduras",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeWNvQjR5bjhjOEMzbGdiMDNpeDN5cDhZak5vYURqbW51c1lnbkt0SVhBREhFS21SbklWTGZTOEQxMnlnUXV1SS1zZmpUUmN5NEdmX0Uyc0p3OWM3Z1VwY0ZsTExfaUpHUG5SeU56RDV2ZUdZZy1iVzA2TWpUZXk5cG9rUkMwN21YVmU0RE1FY2tzSUFfYmlUQWRPREtZdFFNSDF5WmFCVjZBT01mRGVB?oc=5",
+   "source": "BNamericas",
+   "summary": "Millicom to exit Costa Rica and bulk up fiber in Guatemala and Honduras BNamericas",
+   "date": "2026-12-08T17:20:12+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "8cfb9e0fbdb79030",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
    "title": "Expertos internacionales debatirán en Costa Rica los desafíos de la inteligencia artificial y derechos humanos",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDNCZExhRkxLU3o4R3lKNTlZeU83TjdoX0RtUmxLX0FwcU5tTmgwS2JiSnlleHpSaXRfV3g0Y2wtTEZ5bnNjQjUycy0zMi02Zm5yYTUwS05ZMXVUV3YtTWp3Z19SV0Z3RkJ0UUNhWmJiRTJyakRwSkhpNlEzQnVDaF9zNGVMMlFzS01NYzBidHh2a1BxMmNFdFRCaU9TcDN3bk9EOVJwU19od2IxMmpmdl85aWh3LVdzeHRCQjAzMkEtc1FLMmNOLUo4dGI2Y3BLRkZHWlZBVkg?oc=5",
    "source": "El Mundo CR",
@@ -393,6 +458,21 @@
    "highlight": false
   },
   {
+   "title": "Costa Rica | Centro de datos en Bagaces: qué se sabe hasta ahora, qué dicen los vecinos, la empresa impulsora y los diputados",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbnFfbGpQeEc5LW1OUUNPQnZQRThEZklQWE03RjZmUzRneHZkaXh5WXR0c0ZGQjc0Q0FJSm9JTnY4YkxtOXZWSXlPT2RxeHBZcEl2cHRjS3AxRVF6ZDhydzBidTJjLVI1bVZTV2dNQjlIT01xRHFNUmt0RUxqTmViR3ljRmpCakVBT2ZhWEFqTHBKd1BwUFRWbkFiRDlBWmJMM1ZNeEdTeDdHMWs0c1VhcWx0Y2pUOUh6czJKdl9FUGxuRmY0UXZuOGRCbHJOUmh0M1hNZUcxR0U?oc=5",
+   "source": "DPL News",
+   "summary": "Costa Rica | Centro de datos en Bagaces: qué se sabe hasta ahora, qué dicen los vecinos, la empresa impulsora y los diputados DPL News",
+   "date": "2026-12-07T23:07:05+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "9662b9f461d6c931",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
    "title": "Costa Rica Has Courted Nvidia for Two Years With No Office to Show for It",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45NzJibElKSlRXLUYwRDVjM1ZrY3JSTnpnd0k2bUkzNW5VWDVyR1RQMW9qanRCcU1hMERpbTVfWl9td2Y2NEQxaGJpMzN3bDVnZXRkSlZ0RmlYVTIwbmtLclk0aVVDSHROMXhVZ0dzLWtmc0wtU0NNekd1ZUlwUDA?oc=5",
    "source": "The Tico Times",
@@ -423,6 +503,23 @@
    ],
    "score": 3,
    "highlight": true
+  },
+  {
+   "title": "No se pueden ignorar los temores sobre la IA",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY1lSSktERTdFbWlVVGNHOVVkNmxuS2REb3pzTll5Q3FuVFFNMUtvTVFoaDBxRDRvNXJmU0JKNEJXRlBxbzhhdEtlZTZCMS1ySTZ6TGNJX0hPb05nNlhZUXZ0Y0VkZTBTemxqUVZvZmp1aWlLWVRjaVZZc3F5ZG95UGxTbXoxcXRGTE15bzNxWFBMeG52NS1RaUwyMWJUSnpvOWIwNVU3QUV3LUZpRFA3SERkd2xlSE9l?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "No se pueden ignorar los temores sobre la IA El Financiero Costa Rica",
+   "date": "2026-12-07T18:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "a369d47f55cb2ec9",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Climate challenges shape Costa Rica's 2027 power tariffs",
@@ -757,6 +854,23 @@
    "highlight": true
   },
   {
+   "title": "Nvidia rastreará la ubicación de sus chips en el extranjero para evitar que lleguen a China",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTmlWWmhYdW4xWnlianBZZUlXNy16OWZkZ19yd2VPbUw3Z3RGRF9GTzBaem0wSkxQTGItNGRiZC1TV3VhVHMwS2dCbE9OaWUzS05GcVlMejFLakYyNVdoelRMRUpmN0Nic0libnNIM0ZYZVpQZE1wNEdXSXFPQjg5QldiMVY2SkRyU3BMcGV5bldvdWQ5YW14TEhidmdWOW83UFRiS2Z4UTdLSnRIeTEyeFhfWU0?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Nvidia rastreará la ubicación de sus chips en el extranjero para evitar que lleguen a China La Nación Costa Rica",
+   "date": "2026-11-30T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "ec14d71836232774",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [
+    "Semiconductores"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
    "title": "Skill Forward impulsa talento especializado para fortalecer la empleabilidad y la competitividad de Costa Rica",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVE9lTUVZb0g0S05yZEQ3TEFsVl9UcEoyaXJEcmluVlE0MHpoelAxenNQZnhfZEVISEJKRXBVM1RiVEtPaEtBdnp2cFpmWE80M2toeEZGbWQ2azlfbERocHJkZVJhbjJZY3JENktFeXRxUTF4S1U2Q2lEMjZyUlJ1aVlxNHVlcUp6Ukg0a21rOEM4RVJKQTJ2Z0RCUVM3T05zOEluQ0IzdGhUTHBBUDlqTWlzNXI0bkhjNmNiamJIS29SekxJOU9lNXZnS1NxanFfUXc?oc=5",
    "source": "Revista SUMMA",
@@ -802,6 +916,23 @@
    "highlight": false
   },
   {
+   "title": "Costarricense gana final iberoamericana de monólogos científicos",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmljQlFJODFiRUxhM2ZlTXNxXzAwTWRzVnhiR0xyeVF2SFY5V2Vnc21lOUQwZ1NpVjRTODdyQ0lqRnIzSHl2d21xQXJGSzlNa28zOGFTalhEbkt4TXVxNEVYNmpmRFl3NU83anRMUlU4dDFCblBnclp1SDV1Ri16bkMyVDRfZXlkS3djaGp0Y19uc2VDSlE?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Costarricense gana final iberoamericana de monólogos científicos Delfino.cr",
+   "date": "2026-11-28T23:37:40+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "6f3cc54291f4488d",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [
+    "Ciencia"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
    "title": "Costa Rica Cyberattacks 2026: Weekly Threats Surpass 2,000 Amid AI Surge",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HWGg2YUlsTUh4TXRObWVIZERxNjZRSHk5a0w5LWFHTWpNQ3lJZXpTaEQ2TDgyN0NTOGhzZE1TMDRpd044ZTNTN0RUem5RWlJBN1MtWTV4ZVNXa3Q4Sm15OVNLSXlRMWdrbmhZOE9LQXhzRV9VX05KcTE1UHZhUQ?oc=5",
    "source": "The Costa Rica News",
@@ -834,6 +965,21 @@
    "highlight": false
   },
   {
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2VoMndtNTd4RDVMS1V3cVFGeDNQWnVGMjZEWlluT2FZMEZMY2FpU2tzQ19ObGo4dFl4UzRkbldqRFFxUndaWlJkM2hwbzRkc0N3ZkxCQXEzNjJIT3duQmVieVRDM1dGaHBId0JDbjMyRjRZcFpNRl9jVFBWSDVkUWU3bnVkeFJfdVduZkJzdTFOUjN4bnBwYVQxVmJNNVg2TXM5ZGJjWTVkdDM0RjBJa3FERnNZem9kYUE?oc=5",
+   "source": "The Guardian",
+   "summary": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country The Guardian",
+   "date": "2026-11-28T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "031e8df3471c5d24",
+   "first_seen": "2026-12-10T14:25:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
    "title": "Grupo costarricense Flamma logra cuarto lugar en \"World of Dance Colombia 2026\"",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3kyOUF1ZlhXVkVZQnAyVnBIMGdxSnhtcUhWR1pYTHota3NqalNmV0VSZFJPZ3kzTVdhc3BRWlYzSkRuUFdtVEdpVXZmVjk4eHFzZW1XTjFBeVJKcEFsdUhWZmRVUUkwbUpoSy1yekJpQm5tRFNrNnliVG51VHppMkhvVGdiSVk2UW5uOGh0cEJJOEtydUlvMTRqU2o5N3h0UGVqbTlqNA?oc=5",
    "source": "Delfino.cr",
@@ -859,6 +1005,21 @@
    "query": "Costa Rica künstliche Intelligenz",
    "id": "2ae1c49d27eb32f7",
    "first_seen": "2026-12-10T02:44:19+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica verweigert UN-Berichterstatterin Albanese Einreise",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZW96QXJfZzRkQ3VZX1FvblZEMUVYTTRIa0xXYmFsbGcydER6SVFYYm4xMkhSeUZxbXJKaDRqNjVpZnpWRjdCU3VKbEZKb2YwWXhxRTJnU2RKdlFtNTcwYTVtaDB6dzZVT25YYXdmcmpLaXFwcTFZb0diaUlRSFRRWXBWR3RyVm9EblMyNXNJWUxCUDc0R2hSVXh6ZGlackxtalNERGVnRlZNQ3JRMWVmMEtOV0s1WVJyYXc1ZmZQWnZGaldC?oc=5",
+   "source": "Watson",
+   "summary": "Costa Rica verweigert UN-Berichterstatterin Albanese Einreise Watson",
+   "date": "2026-11-27T08:00:00+00:00",
+   "category": "ia",
+   "lang": "de",
+   "query": "Costa Rica künstliche Intelligenz",
+   "id": "83d8fe6e15c71e7a",
+   "first_seen": "2026-12-10T14:25:57+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
