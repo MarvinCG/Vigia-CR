@@ -80,8 +80,13 @@ def accept(item: dict) -> bool:
     if not MENTION.search(text):
         return False
     # Las buenas noticias no pueden tener palabras negativas en el título
-    if item["category"] == "felices" and NEGATIVE.search(item["title"]):
-        return False
+    if item["category"] == "felices":
+        if NEGATIVE.search(item["title"]):
+            return False
+        # Debe tener algo positivo: una palabra positiva o un tema "bueno"
+        topics = {label for pat, label in TOPICS if pat.search(f" {text} ")}
+        if not (POSITIVE.search(item["title"]) or topics & config.GOOD_TOPICS):
+            return False
     return True
 
 

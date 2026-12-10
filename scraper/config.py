@@ -51,18 +51,26 @@ NEGATIVE = [
     "homicidio", "asesin", "muert", "fallec", "crimen", "narco", "balacera", "sicari",
     "robo", "asalto", "accidente", "tragedia", "víctima", "detenid", "captura", "cárcel",
     "violencia", "estafa", "incendio", "inundación", "huelga", "crisis", "denuncia",
+    "insegur", "inflación", "alza", "encarec", "desempleo", "pobreza", "deuda", "alerta",
+    "peligro", "riesgo", "preocup", "caída", "pierde", "cierre", "despid", "niega", "rechaz",
+    "condena", "critica", "sismo", "temblor", "malaria", "dengue", "droga", "cargamento", "intercept",
     # en
     "murder", "killed", "death", r"dead\b", "crime", "drug", "arrest", "shooting", "violence",
     "scam", "fraud", "accident", "tragedy", "victim", "prison",
+    "insecur", "inflation", "warning", "danger", "risk", "layoff", "crisis", "decline",
+    "deni", "detain", "stranded", "limbo", "falls from", "hit by", "die-off", "earthquake",
     # de
     r"mord\b", "ermord", "getötet", r"tod\b", r"tote\b", "verbrechen", "drogen", "festnahme", "gewalt", "unfall",
 ]
 
-# Palabras que suben la prioridad de una buena noticia
+# Temas que por sí solos cuentan como buena noticia (si no hay palabras negativas)
+GOOD_TOPICS = {"Naturaleza", "Educación", "Deporte", "Cultura", "Ciencia", "Energía limpia"}
+
+# Palabras que hacen "buena" una noticia y suben su prioridad
 POSITIVE = [
     "premio", "gana", "logr", "récord", "reconoc", "celebr", "rescat", "liber", "inaugur",
-    "primer", "éxito", "orgullo", "beca", "medalla", "campeón",
-    "award", "wins", "record", "success", "first", "celebrat", "rescue", "proud",
+    "primer", "éxito", "orgullo", "beca", "medalla", "campeón", "mejor", "nuev", "impuls", "patrimonio", "defiende", "título", "estren",
+    "award", "wins", "winning", r"won\b", "medal", "record", "success", "first", "celebrat", "rescue", "proud", "heritage", "best",
     "auszeichnung", "erfolg", "preis", "gewinnt", "rekord",
 ]
 
@@ -75,12 +83,13 @@ TOPICS = {
     "turis": "Turismo", "touris": "Turismo",
     "fauna": "Naturaleza", "wildlife": "Naturaleza", "tortuga": "Naturaleza", "turtle": "Naturaleza",
     "parque nacional": "Naturaleza", "conserv": "Naturaleza", "naturschutz": "Naturaleza",
-    "bosque": "Naturaleza", "rainforest": "Naturaleza",
+    "bosque": "Naturaleza", "rainforest": "Naturaleza", "ballena": "Naturaleza", "whale": "Naturaleza",
+    "perezoso": "Naturaleza", "sloth": "Naturaleza", "playa": "Naturaleza", "beach": "Naturaleza",
     "estudiant": "Educación", "universidad": "Educación", "beca": "Educación", "student": "Educación",
-    "deport": "Deporte", "medalla": "Deporte", "fútbol": "Deporte", "surf": "Deporte",
+    "deport": "Deporte", "medalla": "Deporte", "boxeo": "Deporte", "medal": "Deporte", "fútbol": "Deporte", "surf": "Deporte",
     "ciencia": "Ciencia", "científic": "Ciencia", "science": "Ciencia", "research": "Ciencia",
     "renovable": "Energía limpia", "renewable": "Energía limpia", "carbono": "Energía limpia",
-    "cultura": "Cultura", "música": "Cultura", r"arte\b": "Cultura",
+    "cultura": "Cultura", "música": "Cultura", "película": "Cultura", "cine": "Cultura", "film": "Cultura", r"arte\b": "Cultura",
 }
 
 MAX_ITEMS = 1500       # cuántos elementos guardar como máximo

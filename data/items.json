@@ -1,13 +1,13 @@
 {
  "updated": "2026-12-10T02:44:19+00:00",
- "count": 76,
+ "count": 51,
  "by_category": {
-  "felices": 46,
+  "felices": 21,
   "ia": 30
  },
  "by_lang": {
-  "es": 41,
-  "en": 32,
+  "es": 29,
+  "en": 19,
   "de": 3
  },
  "items": [
@@ -29,21 +29,6 @@
    "highlight": false
   },
   {
-   "title": "Siete de cada 10 personas consideran que la inseguridad en Costa Rica es muy alta",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYWlYQ2NUcUVLWmRqQk56YjJBaEVzcm41ZDRBa1ZBNzE3YUdZYTRWSUFlWnR0NzRHdndXSUQ2TlNkVW13aWpRbzVfdldJczdkQ3ZLMm43VVljUExBMlBqNk4yUS1RQ3R2ZWVOVW9QaHpFdkpVZTFLeGJrd2hseEtfQXNRTHE1UmF0Z1N6SnNqeWlKVGRmUGxfY1h1aWh1dDU3MHRmX1lKNnhORG42OHNJWlVoQkVqR1JVQ21QcWYtWDFvWTA?oc=5",
-   "source": "Teletica",
-   "summary": "Siete de cada 10 personas consideran que la inseguridad en Costa Rica es muy alta Teletica",
-   "date": "2026-12-09T20:35:05+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "982d13d370c0a5f4",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "Inteligencia artificial en el trabajo: ¿cómo aprovecharla según su profesión?",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQklGRjNhb2ItYkxtMXg5Q2toNFhhSjZHRTZjOEJ4ckp0bk9aY3lXSE1VMXJ0R2l2TURMR09oZ1FSdHdVbWhhNGJndjEzN19kWmlSQmdqdWVSeUo0Z2M5aDVvWlNaS09kWHY0Ukp5YTUwc0M0Z2NMa0ZnS1gtREszVUhoZ0lwakJac2VacmNITUFYZEx5WktETkhDUWt5emJGMWVsaFJxTms?oc=5",
    "source": "La Nación Costa Rica",
@@ -58,21 +43,6 @@
     "IA"
    ],
    "score": 1,
-   "highlight": false
-  },
-  {
-   "title": "What to Do If You See a Puma in Costa Rica",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KU2d1OEsxNjNkM0NNaVo2NFNJUHFOajFtM3pOS2RsRFlZQzJJUmlFQlhtZ2Rfc0hNMVBTVXptN2VORjJiVlB6ODdRM0hRWk5YVTcwOUFWWDBHb3MwTTNhSUF5YS1GSEw2bGxFcnNfQ0kzaVNZaFdLMFNlME0?oc=5",
-   "source": "The Tico Times",
-   "summary": "What to Do If You See a Puma in Costa Rica The Tico Times",
-   "date": "2026-12-09T16:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "47f81d4e05a0a46f",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
    "highlight": false
   },
   {
@@ -111,21 +81,6 @@
    "highlight": true
   },
   {
-   "title": "Costa Rica Airfares Jump 35% in a Month as Inflation Rises Again",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWTJTaW9kRlZMSkhobDdvNnJzVkl4TlkyRW10S1FPTGxWTmRieDI5U28yUkxWSHJRVGFNdG50YnY2X0E5U3BhTHB1QzJVcmttWGpTYktIU0c0c3NJUUxvcmVscksybHBwaElqVzYtSU5zQkdwMEhHVHRBZWlPYU00bHRfb0dkN081bkE?oc=5",
-   "source": "The Tico Times",
-   "summary": "Costa Rica Airfares Jump 35% in a Month as Inflation Rises Again The Tico Times",
-   "date": "2026-12-09T13:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "f5adcce4c79ad90b",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "Universidad Latina impulsa formación para industrias de dispositivos médicos y semiconductores",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORkx2UmkwczF5MlRNSHJ6a1pmWGR3WmtrenpRSVl1eW1mWkZ4a2dXZk1rdmpzczRVVy1CdVlaUmZ5UmtLcUZWT0I1SjNzZnB4MG9WME1TY2tuTGxCc3Bxa3hvXzREQ2RlWjVhUWJtOU1iYkdzUFlMYXNZdnBWd2xUTkJ5UktQSFFaQUoxOTlOTnpOMm5RWmNOVWdLR2pXeW5zTmF2RENlUWlDTnRQZ1VPX3d3RDd3eWwwdmZac0dVQ3I?oc=5",
    "source": "Periódico La República (Costa Rica)",
@@ -140,8 +95,8 @@
     "Educación",
     "Semiconductores"
    ],
-   "score": 2,
-   "highlight": false
+   "score": 4,
+   "highlight": true
   },
   {
    "title": "Veeam’s Workforce in Costa Rica Rises as Demand Grows",
@@ -231,23 +186,10 @@
    "query": "Costa Rica award",
    "id": "894671bb909b481c",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Costa Rica interceptó tres lanchas con un cargamento récord de drogas en el océano Pacífico",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdkNBb01Oeld6dkdVYV84WW1SQ0YwN2FhaXlQMUZGSVV3Rk04R2Y4b2VRXzU0V1dXanNvUmhIMmFLTmNuY3UxRXJEYnQtNjAyb0FmRGRPNnNJZVV2T3dIbHpKY3psTXpreWlNS3VTWE5YaUpXakxUWTZHTENCQkp4SWhCaTZjMGo3Nl9Kc0xoVThSNF9lUDJ4S0tjRjVxSy1td2hJZ21uTV9lSVEtN2VFSERvVWF1Y0lvSGlpcm5YQUFmWVU?oc=5",
-   "source": "LaPatilla.com",
-   "summary": "Costa Rica interceptó tres lanchas con un cargamento récord de drogas en el océano Pacífico LaPatilla.com",
-   "date": "2026-12-08T20:06:20+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica récord turismo",
-   "id": "d2de8e629caff275",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 2,
+   "topics": [
+    "Cultura"
+   ],
+   "score": 3,
    "highlight": true
   },
   {
@@ -359,9 +301,11 @@
    "query": "Costa Rica award",
    "id": "d6ed7c74c692f1b8",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
+   "topics": [
+    "Deporte"
+   ],
+   "score": 3,
+   "highlight": true
   },
   {
    "title": "Fidélitas, universidad de Costa Rica, abre 3 cursos de IA",
@@ -410,23 +354,10 @@
    "query": "Costa Rica wildlife rescue",
    "id": "93a56cc42bb84945",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Vicepresidente revisará con la OCDE desempeño económico de Costa Rica",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWHhaZkM5NnA4QWFYN0FBRlFlNkdqZzdWZWtOMmkzaDZoY05IRm5qQ1pXb2d3cjlVWDYwc0YyS2hqMVZncHM4MTJnZFJyU1F5bE05MWlqVWFobmRTVUROU242b0RDVVFRczVPa21rcHVQd0NKRzNvVjMweXVjSzVLdUQ5R3JJNXlyZktEb1JnNzhWUHdsMDlXOG1TNXp1b2RiNTdTckQ2N3Vadw?oc=5",
-   "source": "Diario Extra",
-   "summary": "Vicepresidente revisará con la OCDE desempeño económico de Costa Rica Diario Extra",
-   "date": "2026-12-07T21:15:55+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "4c55af4fbda7eec6",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -458,38 +389,8 @@
    "topics": [
     "Turismo"
    ],
-   "score": 1,
-   "highlight": false
-  },
-  {
-   "title": "Costa Rica duplica los casos de malaria reportados durante el año anterior",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ01DczI2RkFEeU9VRVJWS1FVQkUxY2pGQWdrcnZSdjltYWMwenU0RWtoQXVBQlhfN0JWLUljUUpSbENyZ1Z0M2E0SDB4Nk1lZ05leTZmOEo0UWJYZVJhUVRUVlpDYzB4ZG9KTTBDNjJrbVFPTFBZMmViSDFTY2tsd2Zwb0NIdWQ2N3ZnYVlXZnJmY0hJT2RxTHExU2FkaVVncGxieTNhOXlHbi10UkFOeTZkMzNEU2VzbXc?oc=5",
-   "source": "Teletica",
-   "summary": "Costa Rica duplica los casos de malaria reportados durante el año anterior Teletica",
-   "date": "2026-12-07T20:00:32+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "4fea57afd4d21f11",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Video Shows a Puma Watching Hikers in Costa Rica’s Corcovado National Park",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43aGU2V1hPeWxXVTNvR2J3UFB1VW1ZMk05MExoLUEybWJzaGtoN0RxdVlmZGxaZ2t6MWt4U243S25Kc3VJOGlLZWxkZDZvZjVrVHZTT0IwM1NWbXhJQkg4WXozT2RJcV9TSmxFNw?oc=5",
-   "source": "The Tico Times",
-   "summary": "Video Shows a Puma Watching Hikers in Costa Rica’s Corcovado National Park The Tico Times",
-   "date": "2026-12-07T19:05:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "06ab22a1f708175e",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
+   "score": 3,
+   "highlight": true
   },
   {
    "title": "Climate challenges shape Costa Rica's 2027 power tariffs",
@@ -517,8 +418,10 @@
    "query": "Costa Rica buenas noticias",
    "id": "72b265eefe93980e",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -532,8 +435,10 @@
    "query": "Costa Rica wildlife rescue",
    "id": "7b11f62f010003be",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -548,8 +453,8 @@
    "id": "65094ebb2d549eda",
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
-   "score": 0,
-   "highlight": false
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Inteligencia artificial, empleo y liderazgo: más de 200 expertos se reúnen en Costa Rica para analizar el futuro de América Latina",
@@ -645,23 +550,10 @@
    "query": "Costa Rica award",
    "id": "4d86d2fc37f80bfa",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Conozca al costarricense que competirá por $5 millones en reality mundial de Mr Beast",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjV5X2E4TzBuWlhTeFlkbUdRU21XM2dTT2ctdERvdVBfakNwSnhFOC11SlJWWFY2TVNRUk9iVUVBTUhvU3ZQSmJxSnhRZTRLMWZ1RENSUmJUNDlhTVlDMnh4eGlBb1NIYlc2TjVqQ3FwMzl1ZFROcGVTTUZjQVVLSWV5MWF2X2VZM3VCcHpyVG92cXd5NkdYZ2V5MjhqV1pZdmw1Zk80aEhkVkg2aUww?oc=5",
-   "source": "La Teja",
-   "summary": "Conozca al costarricense que competirá por $5 millones en reality mundial de Mr Beast La Teja",
-   "date": "2026-12-03T21:04:43+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "costarricense logra premio",
-   "id": "e2730233d13cf2de",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -679,21 +571,6 @@
     "Semiconductores"
    ],
    "score": 1,
-   "highlight": false
-  },
-  {
-   "title": "Wastewater and Low Rain Put 3 Guanacaste Mangroves at Risk After Fish Die-Off",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVXlfM2dhN3JwUTBNak4zNlFzYVBfcWwyQWdjeGdRXy1wRk1pWGpZS25zbVJMVTBqNEczV0RTX2JjYkhrQnJaMmpWbUQyeG1EQmxtSlJfUzA1ajN4TV9waFdYbS0wc1M4Z2JlUDBZMTMzWUtScnpTSEt2b3lRUF84eDZlMTd6VDZFalVQWlZRcW0?oc=5",
-   "source": "The Tico Times",
-   "summary": "Wastewater and Low Rain Put 3 Guanacaste Mangroves at Risk After Fish Die-Off The Tico Times",
-   "date": "2026-12-02T23:30:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "7a512b9f0a7f1532",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
    "highlight": false
   },
   {
@@ -722,54 +599,11 @@
    "query": "Costa Rica buenas noticias",
    "id": "6d5211258a87921d",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Mexico’s Sheinbaum rejects UN Rapporteur's call to cut Israel ties after Costa Rica detention",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSzNnQlVrb2ptbTV0R2VpbkZXVkpvQWJXWTI2UXcxNjhkYTJuTW45N19JLUN0Vkx2eHdRQlRpRkVIT25Ja2I4MkROcWZ2MEdqSVhqUFpzVTk4QTI1QldEQ1djV0liM1lidzVtTzdIbXZ1UE9TOWRuc18wY205REtKbXlDM1lLdVZQNWU5YjY0TkZ5dUJfbjQtX0g5WHduRzVDVkVOdFNwX2d0bFV4OEdPekxBbk0tdTZYOHl6TVhudw?oc=5",
-   "source": "Aztec Reports",
-   "summary": "Mexico’s Sheinbaum rejects UN Rapporteur's call to cut Israel ties after Costa Rica detention Aztec Reports",
-   "date": "2026-12-02T19:53:51+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "fa79187bf41423cb",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Calor extremo y lluvias récord en un mismo día: Costa Rica tuvo un cierre de noviembre extraordinario",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNY0QtYjNaZll2OWx4UVdQOVFYV0NzSy1zUldPWS1GdWpBN3VvdGE4dlIydl9qZVB5Zm5YdVlFMU9TaEVsYzQzZ3hIUzZJTGNvUVF0WlhOa3hEeU53a1BBaUp4SWNLNVFfbnNHekRnYmxzSWpnaE5PVW5ERWIzcTA4WGdzQWt2OEwzTmNmVEJlTW9YRTVQcTY1Ni1HNDg5emxCSEZ2dG5sV25PQzZaVWZuY3Q5bzZQX2UwRWFRazRUb0o?oc=5",
-   "source": "El Observador CR",
-   "summary": "Calor extremo y lluvias récord en un mismo día: Costa Rica tuvo un cierre de noviembre extraordinario El Observador CR",
-   "date": "2026-12-02T19:17:30+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica récord turismo",
-   "id": "ae39e9727712fdec",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 2,
+   "topics": [
+    "Deporte"
+   ],
+   "score": 5,
    "highlight": true
-  },
-  {
-   "title": "Puma Hit by a Car in Guápiles Faces a Long Recovery After Two Surgeries",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZElSbjJnaGNrSUdpNTE3UG92dU1LS2ZVZjhWVThicEVDc1FTV3NnU2NTZklqZm54N0pqcWV4Yy1CWWNMX3BrWmQtd1U4bGNEMk1TQnRYQV80d2xqNGR0WF85TWg1SVJNMmwzV2xzbEthV0NSZ0NvYw?oc=5",
-   "source": "The Tico Times",
-   "summary": "Puma Hit by a Car in Guápiles Faces a Long Recovery After Two Surgeries The Tico Times",
-   "date": "2026-12-02T16:45:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "e6c34812c923ed51",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
   },
   {
    "title": "Director de Nvidia admite bajo juramento que chips de la empresa terminaron en China tras interrogatorio",
@@ -807,21 +641,6 @@
    "highlight": false
   },
   {
-   "title": "Temblor en Costa Rica: un sismo de magnitud 4,3 sacudió la región de Puntarenas",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcU5mOENvTGZ3YzJ2Q2d0a01FSy14LW1pTGhreVFMUTNYY1Vob2JwV2FOcHpDUy1YSWk3Zy1hR05MbjRtc0ZGenNMLWxqdkpGS09VS2poNVl6NGE5R1A2LUo3Y0JoZjR4Ylh0aGNubnBsSjh4YzZ3cGVYUFZabGI3TFlEczNfcWR4TGdiai1vNkt3MFhidy1fbVJUa28wMC1VR2xIVHYtTHZXa3dwZUlWRXNmZXVkSUFQTmE0RWFhOA?oc=5",
-   "source": "AgroLatam",
-   "summary": "Temblor en Costa Rica: un sismo de magnitud 4,3 sacudió la región de Puntarenas AgroLatam",
-   "date": "2026-12-01T18:19:51+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica reconocimiento internacional",
-   "id": "97c8f99de05a19f7",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "Costa Rica, México y Colombia: energía 0,9% vs OCDE 17,4%",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdEdzbldFTzdmMklhLVFKeVlVRHYwUlFkcnZqbzhZTnVLT1hjcnRwdDZJQnVRbTNjbHNrWFNfcUdqQ3ZUdm5pX1Nfa3BfeVBsU0RjSGZJLXN1aldiUHdXcjJzVVpDTGIzdkFhczFMVHl1LWVrTlhQMHFaRXVlOEFsTVU1dXVQekZmbHc?oc=5",
    "source": "El Ecosistema Startup",
@@ -839,36 +658,6 @@
    "highlight": false
   },
   {
-   "title": "Brasil condena la prohibición de ingreso de relatora de la ONU a Costa Rica",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSlpYUkEtNm5QVkhlYk9hc1Q3VWhid2JRcGNVcU9HY1ZocVZRWXJBZkRPbVZCRzk3R2VoQ0c0RVUwZ1gwZ2ZqTTRyYUExbmVTamxSV0I0QUZsRVZyRml2dC1aQ3hZSnBpdXAtYUk0bk1xRzFYOHRKVmxzOE11djFWYVFwNmpIOHlVU1hWNEFLaVFWTGxPX3pNNTZ5ME50MlB0T3pQdA?oc=5",
-   "source": "teleSUR",
-   "summary": "Brasil condena la prohibición de ingreso de relatora de la ONU a Costa Rica teleSUR",
-   "date": "2026-12-01T10:28:45+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica reconocimiento internacional",
-   "id": "bc156ffc3f210801",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYjRkZFg3c2lqc2RmOFdUQVpFY0RKaldyQkVFY1JxNkZUMDZmY1FDakg3dVFITDdiczdHalJUMXJoNVA4ODQ0XzJGWHowdFdhT1ZydkNmWDRLa0t3SVJWYUc5Nlc0OEs5ZDZaeVVZOVdNQTVZcUt6d1BCMF9LYzhvR0xYZ0hTdk8xcGVJ?oc=5",
-   "source": "Yahoo",
-   "summary": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla Yahoo",
-   "date": "2026-12-01T08:00:00+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "cf2d809a93f85015",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "In Costa Rica, simple rope bridges offer sloths a lifeline as forests disappear",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlNpQk9Kcmt5UVd1SDFiYXBnOWREVWo4VFJWV1BNa1hjVm5GWnhLM251RVhQeEhmTF9pM3gzYzZFcjFfNmFjTlR3YnBWRzZRaGZTeko1NlQ1R1UySEdtNnBDZDFQMUdNRHRqRXRVeE56Y2FpUkhuMnAta3BCZFRXREtrWnpVbWNUQTFnVUxsaFFJS1FSOTdBbDNQOVI3NFRtRmFVemJfZTVvX3dzaWtoa1RGZkpZSlVFX0tPQXRyYUp3RGc?oc=5",
    "source": "Los Angeles Times",
@@ -879,8 +668,10 @@
    "query": "Costa Rica wildlife rescue",
    "id": "8c36c9d4980529d7",
    "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -895,8 +686,8 @@
    "id": "7921fc8ec31b0ecd",
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
-   "score": 0,
-   "highlight": false
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Informe internacional destaca a Costa Rica como ejemplo de conservación por limitar actividades extractivas en áreas protegidas",
@@ -913,21 +704,6 @@
     "Naturaleza"
    ],
    "score": 1,
-   "highlight": false
-  },
-  {
-   "title": "Costa Rica Falls From 3rd to 45th in Global Environmental Ranking",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZFZ3RXhoRXdrekd6S0dhd3d4dEd3Zm8yOFppbWt6azBEU0EzNFd0YUVvOTV6V1h3MGlDN0EwdTF4b0lVelF4cnhUQnMwaGFNUEhJcDZva2Q5SXlYdHRpaC1QTGhwbnNoMkZZaWR0WXhicEx0Zkt1VWxhdVJMMlNwM0R3b2pNWC1aLThtb00xNUlyZ2NI?oc=5",
-   "source": "The Tico Times",
-   "summary": "Costa Rica Falls From 3rd to 45th in Global Environmental Ranking The Tico Times",
-   "date": "2026-11-30T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica wildlife rescue",
-   "id": "5e65741a178acab0",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
    "highlight": false
   },
   {
@@ -960,8 +736,8 @@
    "id": "d56660af9c2b879d",
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
-   "score": 0,
-   "highlight": false
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Así inicia Elías Alvarado las celebraciones por el cumpleaños de su hijo",
@@ -979,21 +755,6 @@
    "highlight": true
   },
   {
-   "title": "UN expert Albanese arrives in Mexico after Costa Rica denied her entry",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbktGbkM2eFltMG1sRkRHSWZQZHJ1R0VYOXBMbXM5ZFY0ZEZaU0l4aDY0QnM2dlo1SEVpNGJRcGVQNk9PQUNvUF9fbEJYWkJFbzFLYXhDdlY2RTFlZzVmRXF0bmc5Zmc4d2RZN2p3aWxtTVV2SDZ6dUtKaktUOTF6Uk9PQVFzeldITXlMWDVpTllfcDROWDc1NE95bnRMYm9i0gGgAUFVX3lxTE9RdXR1Y2FreXlOT0F2V1hyWjRRb3Bnc0hyQk1iaHJSaE53SnV1dy1sYkZCY2pnOEFoMlFwa3VLMEEtV0czRGlhYThqU0RWN1MxZzJCNmQ5VkFjcW5wT1duOUVUQWU4elMxNUE3QkExVWRKTzVVWlNXM2MxOHFnNGV0SzBaYXhwWTNkSG9pWFBxUHV2Zm5YYTFSLUZtWXlZcGk?oc=5",
-   "source": "DW.com",
-   "summary": "UN expert Albanese arrives in Mexico after Costa Rica denied her entry DW.com",
-   "date": "2026-11-29T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "0853c51c92d2b50b",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "UN Expert Francesca Albanese Barred From Costa Rica, Flees to Mexico After Airport Standoff",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYVdyb28zZTZ3ZDFpdUJIQnNtd05PbGY2U21jb0tLZVgtOHpjanlzb1ZpX3FuOXpTRExGNnRvcHBtWnJCZEpXOFlSWWFZZTAxSnFIZWZEQjIwc2pHdElKdERPM083cUVJWjBVNDctNHZwX3Y5eGZRSEN6cDFoZ0VuZVkyOEg2cGI3eEVJekptS1dLZVFoSmM5MlFoN21VRFBydDZiREVTeVJjRWZxcmRwS1MybFVEUl9XdDNORQ?oc=5",
    "source": "Hoodline",
@@ -1003,51 +764,6 @@
    "lang": "en",
    "query": "Costa Rica AI",
    "id": "2e55ef554563547e",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Albanese y la tormenta diplomática que causó Costa Rica: \"Me voy; la vergüenza se queda\"",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczNhMUtrTEhyRXpjNG5IbWdQUFZOVEUtOUlNazVRSUtDZ2NVVmcyOEUxOTlOM1c0aVpzcDdZbTZFYlVZOC00ZnBqTVVIaTNuNGJJTEFadmdzUFo5OWt0OXExd0FfOU8tVU9YM1BDMjVKejM1Q0tmc2VDcWotQmhLdU5zTVphd0JVaXJ4TTdjQ3dwUVlIa2NMYmpZVE5EdTVtd3VzQmtIVXQ5NjlWMlR1T0daZF9oN3F3OS1rcmVZOHVtZjAyd3dj0gHbAUFVX3lxTE9jRnVwd3VQdGRXNS05U1hwWFIydnFndFVudERNTlRKb0dVcTI4Mml4Tk9ndldxcUhuTDdVNVM4ZXRLQ1dIZ2drUXRXbGplUDlaMFIyajFxb05ka3hXS3hzMmNmZlp0QzJvREVWY3pINi15cW8tUXdLNmtPVzVUSWNUNVJid1BtMWpHejB5bS1YMGxvSEJsdXpNdDJHS1gzRElwUVJQQ0hsdjNNS1MwaFBSdGZRSDhGWVZuS0ZoVkUwNEp6UWt5MDZGa0tkQTU0SGxKekh5azRpN005aw?oc=5",
-   "source": "El Espectador",
-   "summary": "Albanese y la tormenta diplomática que causó Costa Rica: \"Me voy; la vergüenza se queda\" El Espectador",
-   "date": "2026-11-28T18:04:51+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "041fe49268a55a00",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Albanese Spends Second Night Stranded Under Guard At Costa Rica Airport After Entry Ban",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVHAtaWJ0NUFaOUNFZ2tWTUFBZ1pfcHQzTkd1VWF6UC1mSTgxOExwQ21XcFlDTnBDcDJZSUdxTmU2R1o2allxX3NSUjBXYkdPVVJ1djlqclFSa25ORElUbEVDTGMxNEI0d1JrTzhJQWZDN2JaM0J3S0FFNFBGMFR4cWE2OTM5NWFQOW0wWm5OcXlWZDc2dWx2QXhrcWl3dmROemVxaHdiVzBHU0M2T3oyYXVlYkpBbnRHRjg0MHBnRG5RWUtSNVZaSW1wb1NjemRHblhJ?oc=5",
-   "source": "i24NEWS",
-   "summary": "Albanese Spends Second Night Stranded Under Guard At Costa Rica Airport After Entry Ban i24NEWS",
-   "date": "2026-11-28T11:22:19+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "908a3eeb1b314dd9",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Francesca Albanese: Costa Rica denies access to UN Special Rapporteur",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hZE5LVkQwTGdQM25IRTFLaVlfaTIzcVo4dUpILXBLWmRtQW5OSTNtYlFUcUdTSngtTmt6TkhuN0tUeXpSZERKV0VpWVhvekFhaVY5LVZnUi1xbkk?oc=5",
-   "source": "BBC",
-   "summary": "Francesca Albanese: Costa Rica denies access to UN Special Rapporteur BBC",
-   "date": "2026-11-28T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "973c8511a4bbaf9e",
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
    "score": 0,
@@ -1086,21 +802,6 @@
    "highlight": false
   },
   {
-   "title": "ONU critica a Costa Rica por no dejar entrar a relatora de territorios palestinos ocupados",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ1hFSGR1aW5FdDlWOGxBVFJqbFlaOTFrNGxBYzdJRE9Qc3VxektPWms4UWF1SFBmRzlKS2VHTV9jWHdfLXVwanZmNzNkZkZkelF0SWprellXcWVsT0YwVjNJNzBScy05OXJ1TWFaMEVmbFdPUGFMR0RpMUtzdHo1LVFvMFlWMjBncUV4akJXdFl2SkhQQzBHZDRRMC02SlRhd0xEZGF5cEpZRWkxaGctZzhKVTZFbTMtRzJYM2hXbUI3cEFsNjBXNDM2ei1KSlXSAeMBQVVfeXFMT2pfeXd3aHF1cFlTVklqVVRhaU9fblFDNUlWeHVYQUUtblhlSGc0OExxOVk4dDJyZzhqS2ZzMzZPel9ILUI5Q0FvV0NpclJ2a09Tckp6ZDY1QV9IZjY0cTZjejdaTXl6RnNHT3NhMjljOXU5OFVUMXBDZHJNR1FvNXVVQWxGbVhTclhoTHNGT3JQRVI4eGV6WTFpUDhwYU05Wjh0TFJfeHFXcnU5VEVHeHNmVmtZQkxLMXlPY2FESU1qNi12eUhLd2Jkblp0b3ZfSFIwWThHMk16TDN0ZkRrTDByVm8?oc=5",
-   "source": "El Espectador",
-   "summary": "ONU critica a Costa Rica por no dejar entrar a relatora de territorios palestinos ocupados El Espectador",
-   "date": "2026-11-27T15:18:38+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica buenas noticias",
-   "id": "93b042dab5ccbb04",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
    "title": "Grupo costarricense Flamma logra cuarto lugar en \"World of Dance Colombia 2026\"",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ3kyOUF1ZlhXVkVZQnAyVnBIMGdxSnhtcUhWR1pYTHota3NqalNmV0VSZFJPZ3kzTVdhc3BRWlYzSkRuUFdtVEdpVXZmVjk4eHFzZW1XTjFBeVJKcEFsdUhWZmRVUUkwbUpoSy1yekJpQm5tRFNrNnliVG51VHppMkhvVGdiSVk2UW5uOGh0cEJJOEtydUlvMTRqU2o5N3h0UGVqbTlqNA?oc=5",
    "source": "Delfino.cr",
@@ -1114,66 +815,6 @@
    "topics": [],
    "score": 2,
    "highlight": true
-  },
-  {
-   "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kR2haSlB4ZDQzMTlBRkdpcnE4emJhd2UzUmlwSEhKUVBkT2FYVGg3NU0xc1ZaR1dHbUtYMThTY1hBZmdMLUdxUHFma3JOVXFJRXROU0lDWl9zWFRZ0gFiQVVfeXFMTUVvZUVXSUVOaDBLRDZnUmlHcmVzMjl3WjdyUTBONUtZbmtrQzg1cTJCT1hKSC0xcEtCSmpRR19LaUJqMWRuaWhDT3ZVUEJRamtSeXpNclI5UUtwdWRrdHZQWnc?oc=5",
-   "source": "BBC",
-   "summary": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos BBC",
-   "date": "2026-11-27T08:00:00+00:00",
-   "category": "felices",
-   "lang": "es",
-   "query": "Costa Rica reconocimiento internacional",
-   "id": "d790f772b0dd5af1",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXhUNkxlMHRGMTJidzZpeDZIVzYtYUdsQWdpcFFNZVlxSUd1MWFkRWhmVXU1Mko4VXBUbVJWbWlkV1o3NHdkT094WGFaWUNxbWEwWkdUQ19HRFdkOEZXdmduNTdTT29PSWg3X2lTX3E1c0xNZW1jMjhTdlcxenh1dS1NRnJKWTFtQnhGcXVLSG1jcldDTjRZUVgzcTVQenFobExoYjBJSDlhd0p1RjlYV0FR0gG3AUFVX3lxTE1PWjRmT2NVdk5WazB0LTh3dGU3V1V4azgxUlhHb3h5VnpOcGZqRGMyVnZrMVdYTDByLVpLbHhiUl8yYjc0eUJRU01taWo5cFRzamZNel9rX2ZXN0VPVVFDbzB5RUdtV2x1bGM4YXNocllMSnRvVjVuWXNvRmJjemdwTUlxcFo0QTNuNFBGdkx1TVBoZ3hwM01JaTdYSVlEekZhby15bmZhR2FBcDhHQjV3eEM2bHh5NA?oc=5",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "summary": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica ABC News - Breaking News, Latest News and Videos",
-   "date": "2026-11-27T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "98fefb4d71f11503",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "João Couto named player of the match in U17s' win over Costa Rica",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjZxSHo0dW9Ic2xMekJoN1JHRVg4S3lhSkxaT0lMNjd4MVdoakVNd0VTVnRTdWNULTRSZnVsejQwTEJkMU96M2p3bWpBak1DRmtwVHZIb3ZKTnZ6Rk5yQzN1SldPV2dsdHNZVzJ2UWFva2F1M1N2bXdJX0ptcnduN0FHUnFKRmowYkMxb0ViTE0?oc=5",
-   "source": "Yahoo Sports",
-   "summary": "João Couto named player of the match in U17s' win over Costa Rica Yahoo Sports",
-   "date": "2026-11-27T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "5a9cde4b0e2dc7cf",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
-  },
-  {
-   "title": "Costa Rica Detains Francesca Albanese Over “Links to Terrorist Acts”",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JRHYtQ0RlaFpJMEU4d1JBb05VOG5WZDBuSVZCa0RVMDBlSm93WUswbDZ6ZVE4MHdxeUtSam53OE13RElfMHhEUUpWbG9acDgxTWZhZW55Y2d3TGh2d0VjYU1tNExlVlc4VG8yQU9uVDRNTnBYN1lnalN4X2Y?oc=5",
-   "source": "www.ahmedshihabeldin.com",
-   "summary": "Costa Rica Detains Francesca Albanese Over “Links to Terrorist Acts” www.ahmedshihabeldin.com",
-   "date": "2026-11-27T08:00:00+00:00",
-   "category": "felices",
-   "lang": "en",
-   "query": "Costa Rica award",
-   "id": "9d021b40424c8721",
-   "first_seen": "2026-12-10T02:44:19+00:00",
-   "topics": [],
-   "score": 0,
-   "highlight": false
   },
   {
    "title": "Costa Rica verweigert UN-Sonderberichterstatterin Francesca Albanese die Einreise",
@@ -1202,8 +843,8 @@
    "id": "a947b141965360a8",
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
-   "score": 0,
-   "highlight": false
+   "score": 2,
+   "highlight": true
   }
  ]
 }
