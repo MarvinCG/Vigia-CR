@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T02:44:19+00:00",
- "count": 51,
+ "updated": "2026-12-10T02:46:43+00:00",
+ "count": 53,
  "by_category": {
-  "felices": 21,
-  "ia": 30
+  "felices": 22,
+  "ia": 31
  },
  "by_lang": {
-  "es": 29,
+  "es": 31,
   "en": 19,
   "de": 3
  },
@@ -242,6 +242,23 @@
    "highlight": false
   },
   {
+   "title": "Costa Rica: 37% de universitarios aspira a empleo y negocio",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORFRXMHM0dWZQSkZXSmVNV1FTQWdqemx1U1Nxc3dfcjBqZDZKeVpuX3I2MlhfV2VXMWFIbF9YSi1fN3VmRXZpWldiSklVWXVCMXJ0SlNRSzZhNWxjR1RvTzRLQ0hyTDdpMmhmVURVQ0Vzalc0OEk1d1NTcWxTVEx1cDdvVFpBY3NSWmtPMmxUT2oxUQ?oc=5",
+   "source": "El Ecosistema Startup",
+   "summary": "Costa Rica: 37% de universitarios aspira a empleo y negocio El Ecosistema Startup",
+   "date": "2026-12-08T18:06:43+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "fe3c4a80c570aff7",
+   "first_seen": "2026-12-10T02:46:43+00:00",
+   "topics": [
+    "Emprendimiento"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
    "title": "Expertos internacionales debatirán en Costa Rica los desafíos de la inteligencia artificial y derechos humanos",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDNCZExhRkxLU3o4R3lKNTlZeU83TjdoX0RtUmxLX0FwcU5tTmgwS2JiSnlleHpSaXRfV3g0Y2wtTEZ5bnNjQjUycy0zMi02Zm5yYTUwS05ZMXVUV3YtTWp3Z19SV0Z3RkJ0UUNhWmJiRTJyakRwSkhpNlEzQnVDaF9zNGVMMlFzS01NYzBidHh2a1BxMmNFdFRCaU9TcDN3bk9EOVJwU19od2IxMmpmdl85aWh3LVdzeHRCQjAzMkEtc1FLMmNOLUo4dGI2Y3BLRkZHWlZBVkg?oc=5",
    "source": "El Mundo CR",
@@ -257,6 +274,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Origins Luxury Lodge gana por tercer año consecutivo como mejor lodge de Costa Rica en los World Travel Awards",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVG5odUZsa3RMekJrdDJKeTVQVFE3ZV9RYlR4N2JGN2hlRkc1cjR4WlpaQURKOG5sN2tGcXpjRWxqMlUweE1TTTZkOXBkZ0pvdnV3LURXNHdvVWFvSjZkMEx4Y1NLeDdBZnVrdXhyRDN5LTlpWUxVTlIxcTNnVWE1eUUyUll4OFVfUm5uSWVTMTctak45QVIxcWFpQTlOZXZFZjZXaWZUQWRQVVdxOU9mcVRKYjU3RTNtT0NrT3RJNmY1M0VnSUkwYURkNTJsV1poSlE?oc=5",
+   "source": "Revista SUMMA",
+   "summary": "Origins Luxury Lodge gana por tercer año consecutivo como mejor lodge de Costa Rica en los World Travel Awards Revista SUMMA",
+   "date": "2026-12-08T16:02:36+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "89769ab1ac9266ca",
+   "first_seen": "2026-12-10T02:46:43+00:00",
+   "topics": [],
+   "score": 6,
+   "highlight": true
   },
   {
    "title": "OECD reviews Costa Rica’s economy and pension sustainability",
