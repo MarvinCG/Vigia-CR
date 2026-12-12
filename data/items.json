@@ -1,16 +1,66 @@
 {
- "updated": "2026-12-12T05:51:38+00:00",
- "count": 84,
+ "updated": "2026-12-12T22:04:53+00:00",
+ "count": 93,
  "by_category": {
-  "felices": 35,
-  "ia": 49
+  "felices": 40,
+  "ia": 53
  },
  "by_lang": {
-  "es": 48,
-  "en": 32,
+  "es": 54,
+  "en": 35,
   "de": 4
  },
  "items": [
+  {
+   "title": "La IA podría cerrarles la puerta a los nuevos profesionales",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd0FpRlh6aF9hdEZLU2lBdGJnWnRTV3paN2JuZlhFU2d3RDBqOUpVbm81TVA2WHlUSVdpaml6akRpTHNnalBBU21ESFBKaGFxMlpQdkt0aTZyS3R2UGN0VENPQzNrMWxvRmlEMFpMME5IbWFkUmd4dWg1NEpUSGhwYlZFZXlxSFFDaGt3UURFdklGMDBKTUhYaUhISmxaaEdqMDJZU3VNc0hlLWFPa1N5cVFPTjY2VmlCRlZMZzYyYw?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "La IA podría cerrarles la puerta a los nuevos profesionales La Nación Costa Rica",
+   "date": "2026-12-12T11:30:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "13252037befa3d67",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Solo 24,3% de empresas de Costa Rica usa IA, según Micitt",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSzRpWHA4aTJNdnV3eVFTT19jLW9jTEVLNk43bzFUeUh6cFN2a3FBdXJtZ19aRER1LWhjZVJGdkFvLVkxWVgwT1U5Z0MwRVZLbWFyemVZLUktTE40M0RFQmVsbU52TlBnNkMtbkFEY29ONEJVRE5Vc2FsSE9Qc3JrVXhJWHFrVmZ3VG5UNEtB?oc=5",
+   "source": "El Ecosistema Startup",
+   "summary": "Solo 24,3% de empresas de Costa Rica usa IA, según Micitt El Ecosistema Startup",
+   "date": "2026-12-12T09:21:37+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "6274fc2c7bc72ed7",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [
+    "Emprendimiento",
+    "IA"
+   ],
+   "score": 2,
+   "highlight": false
+  },
+  {
+   "title": "¿Recuerda al ganador de ‘¿Quién quiere ser millonario?’ especial de Mundiales? Esto hizo con los ¢35 millones que ganó",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb3pPSDlPeTF0eDh4aUZrRk9sOHQ1V1pwMXdRNGNITFQyc0t0WUxIRDFMVGNITDdGMzdEWXI1dmFqOHZCM3ZPZDdxWHdzVmJTa2N4ZFBWN0s0ZlFYWDFvNE5wd1VIZGllS0dmUGFZQ1pXTUREZHp3eXJIeEkzUE1tZjhvZ0NoQ0dXU19LdTRXSzVYOV9RbzZjdjM3MWljY2s5bDZiZ0JjZ3VSMWV3Tm1NcXFB?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "¿Recuerda al ganador de ‘¿Quién quiere ser millonario?’ especial de Mundiales? Esto hizo con los ¢35 millones que ganó La Nación Costa Rica",
+   "date": "2026-12-12T03:01:51+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "costarricense logra premio",
+   "id": "4b7c8ad80b1d6977",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
   {
    "title": "Año nuevo recibirá a costarricenses con buenas noticias en torno a la gasolina",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXYycHFfdmNSNm5ZSjR2d3ROaHI3Ri0ydTJON2Z2SHU3b25FclVNaDk0VEFhcGFOZ0tLU1BIQW1JdHhtb0RCVEpXZWV5dFNBLTVVcmpmVUd0SnppWElGd1kxdm91ejJUUFZQYXFmbEV6T0tPcmsyQm5PRjBFSl9hYXcxT3VnbVphVndGbG4zYlAyZDFDeTFPNF9TSHJuWEVUT2QyalR1ZUQzdzg?oc=5",
@@ -74,6 +124,21 @@
    ],
    "score": 3,
    "highlight": true
+  },
+  {
+   "title": "To the Stars: Costa Rica Strengthens Its Presence at NASA",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalRZUWI5MGlJSW9DMW9TZ0hjRmFLUTVVWkFFV3hhd0lqUUEtSEE4cFNrVERJLTFPQktrdnBmV1JGeXZTNkpJUHJKalBCRWVFaVlvMmlaQ1cyUXd6WXNmQWkzVjlaaXBnQXlUaFVsVkRWMDdCd0N6MEYtZWFnSHNzLTRYcXlRbHpSMGdqcHQyWQ?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "To the Stars: Costa Rica Strengthens Its Presence at NASA The Costa Rica News",
+   "date": "2026-12-11T19:11:59+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "65aedc7f5638043e",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Costa Rica Real Estate Brokers Launch AI Property Search",
@@ -251,6 +316,21 @@
    "first_seen": "2026-12-11T09:13:31+00:00",
    "topics": [],
    "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica impulsa una nueva reforma eléctrica para abrir el mercado a la competencia entre empresas públicas y privadas",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNc0NEdW9BRVE1X01vWmJ4VTl0RHBVQkFUTERiTE1fdVlKcVBJODVVbTNyNFJJLUgxUzVWOGQ2ZEFMXzJPVUNYTWtsQW9MaEdCbS1TUXk1Wm1NNEk0NFBnM2taTmg0VGxveDlJN0VuUzJGMnhMYUlpOWwwQW1DdFlRcEZ2cVAtYmU3cGhBY2lLZTN5aW9FdVUxODJRMEdIdHFFcThpWnBwWm8wdE1KSjNYVWRRamVvdzQ2eXpOWHdHVjBydjVPNG5uUFA2WFVoVW5nNlBzOWJHbF9CbWFsNzMtRzdkb19WN0wxbXNFLThJSElvLUVUSTZWUlJxc9IBlgJBVV95cUxQbkxFZkdoWHk4NllkZE8wSXRzc3pXa1JlZ1BfeElySlJRaU9qdHdtWnlsWjVmRDdHbTVwcFlnVENXOXNDQXRCR0N4aWlwb0lBNDFZMmdQVUJNdVIwSnBZa0hERWZBWXB4UjNlWEp5MnIxaUUtdXp6UHV2aGJWT1Nickp3UU1HamxBOFAwRERqOHpmeXMxMWo3SGRGRk56eE1mV0R3NFg5YnRVTzFzRUtiTkdLc0VVQ3JSWHpKUE9TYlZBdFAzeUNpQWViRUR4eWJ6R09wT21aaURXS1lpWGgzOGVxRlFfV0liRVZPMTlseng5bjB4QmNtUURJVmV4T3FWQURTbGFJcjYtQTE5Z0R1R1lhMmRtUQ?oc=5",
+   "source": "Infobae",
+   "summary": "Costa Rica impulsa una nueva reforma eléctrica para abrir el mercado a la competencia entre empresas públicas y privadas Infobae",
+   "date": "2026-12-10T02:16:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "5d2b50ebecb99a48",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 4,
    "highlight": true
   },
   {
@@ -647,6 +727,21 @@
    "highlight": false
   },
   {
+   "title": "Nvidia: una novela de espionaje con la Casa Blanca en el reparto",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0hxMzlzZ0hibVloVWtFdEhHbVpwNUxNMVN1OWdGcTdQSWxFTG51a3NaZnNhSFZpWFM1ZDNjRFNWbFQzZ2hzcW0wZ3N2Vkk1YnN5cmZPMGlQZ3NOTmJiLU9RTTRZeU9xR2gxcS0wN0pKSmNXWTJsMW1kLU5IMmxRZGVfTmhFVWhkUDdseUxGMzF6OENicG5TNjNlT1Bxb1RpWjcyOXlhMzdxdjNPLUpWQVNzdVFlazZsTDVzYUZBNjJfaEZ3?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Nvidia: una novela de espionaje con la Casa Blanca en el reparto La Nación Costa Rica",
+   "date": "2026-12-08T11:50:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "f1bdb849666e83b3",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
    "title": "Costa Rica at ICU Worlds: Results & Medals",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ld2o2VXBsQXBIQkg0SFFMQW5nLTAwUFg5YXYydHZLSHFHR1ZueGUyLVJsSExwVW50aERCTVk0Sy1sdVZBdXR1YUR5T25UT0Y4dFZCc19MOEY?oc=5",
    "source": "Cheer Daily",
@@ -681,6 +776,21 @@
    ],
    "score": 3,
    "highlight": false
+  },
+  {
+   "title": "Estados Unidos reconoce la trayectoria del sismólogo costarricense Marino Protti por sus aportes al estudio de los terremotos",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQ1pLcFVyd1NiT0NqSU1SZjV5bEt3Qk8zdEpQZUN5YnZtR0dzX2huYXNrR0hMVVJONUFzaUMxY0lrcGoxNVoxTTM0alI3UTFWSFVROGFHajQ4Q0t3U0k2TFNUR1JIZmNyOUpUOW1mdFZ6V3RkOU1OOVhEemVKbG1tSGdXT3hDTVZVaU5BVWc4SFhTU3QzVXdRdTdkZ2RzM3Z0U3hSVEZzMndzaFZ1SWhtTUtqRHVYY2hSbWxGeXBQb0hqWlQzM0Z0b1hVMXdHNzVlcE9zWWZiZTBBbllSaTgzVkQzSDhGV0xnOFpmVGlLTllJc293YVI1NWF6WUtWcDNfSUHSAZwCQVVfeXFMT3dWWVJaamlIeXZqbkZtb2lzSUlfaFpuV3VndFhGeVNxQzBiZmZGMi1KeWNKUXN3T2pwZ3BpUVl6eEVIOVZoTlJzZ3d5TG5BQTdFYS1kZzJMV1NjbjFUNnk3bzBYTUVVdDNZVnI3bjlqdEx0TzQyYUlkT1U0MFY0Q1VoNkN1NTR0RVJiYXQ1cUJvQ1Uzb2xxMjBHZ29oWHlwVnRXM0cwODFVY1VfY184emt1dEZOU1hEZ0lma1JaUm9Ga3B4cEJTaDUyNjVCem5UdFRaOG1aeEQtUkRCNmV1RFZ6VU9xU21rUGNRXzhqU2pEVVBLNlB5VzRMRnJVeW1tcjF1dUdTVHp6clBoLUVJV3lPY3BnZUlKTGd6NlI?oc=5",
+   "source": "Infobae",
+   "summary": "Estados Unidos reconoce la trayectoria del sismólogo costarricense Marino Protti por sus aportes al estudio de los terremotos Infobae",
+   "date": "2026-12-08T02:33:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "6b04b5ec11fce439",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Google Cloud refuerza su apuesta por la IA y la formación de talento en la región",
@@ -953,6 +1063,23 @@
    "query": "Costa Rica award",
    "id": "4d86d2fc37f80bfa",
    "first_seen": "2026-12-10T02:44:19+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Blue Flag Beaches in Costa Rica: What the Flag Means",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRXp2WTI0RVpfMl80bUdKajdlTG1iWXF6b0tEMDlLdTdOZ2l3VUtaTUpYM3ZDdUpZN1hzYTAyX3JwNkRTTkNxVnN2SGNmVXcwN0F6UEV5Q2V2eDVNbmV1TFpTUmxKNlRSR1B4UGNEU2cxeU9Ma2ZxcWY0RWVLNlVUYXBOUWtQWjZyeWw4?oc=5",
+   "source": "CentralAmerica.com",
+   "summary": "Blue Flag Beaches in Costa Rica: What the Flag Means CentralAmerica.com",
+   "date": "2026-12-03T23:04:21+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "ff567f9e907615aa",
+   "first_seen": "2026-12-12T22:04:53+00:00",
    "topics": [
     "Naturaleza"
    ],
@@ -1239,6 +1366,21 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWlJpRkloQWtzTU9QRW1FRTBJYWVSY3d6X014U2RsM3lRMy1PNzcteHR3bUlTVDJwRmZnWE82aWYtZ1VscV9Fci1GZUZfYldmaFpXVkhwWGFLaDE2amhoblF1NUVPOVFSRFU5dmp5VS15NGFkV1pXQmtESnRiSFUwTDNWSmFZMXlkVVZv?oc=5",
+   "source": "Yahoo",
+   "summary": "Costa Rica bars UN Special Rapporteur from entering country for award Yahoo",
+   "date": "2026-11-29T08:00:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "3d2334a093a0a525",
+   "first_seen": "2026-12-12T22:04:53+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Costarricense gana final iberoamericana de monólogos científicos",
