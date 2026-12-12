@@ -1,16 +1,129 @@
 {
- "updated": "2026-12-11T09:13:31+00:00",
- "count": 75,
+ "updated": "2026-12-12T05:51:38+00:00",
+ "count": 84,
  "by_category": {
-  "felices": 30,
-  "ia": 45
+  "felices": 35,
+  "ia": 49
  },
  "by_lang": {
-  "es": 40,
-  "en": 31,
+  "es": 48,
+  "en": 32,
   "de": 4
  },
  "items": [
+  {
+   "title": "Año nuevo recibirá a costarricenses con buenas noticias en torno a la gasolina",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOXYycHFfdmNSNm5ZSjR2d3ROaHI3Ri0ydTJON2Z2SHU3b25FclVNaDk0VEFhcGFOZ0tLU1BIQW1JdHhtb0RCVEpXZWV5dFNBLTVVcmpmVUd0SnppWElGd1kxdm91ejJUUFZQYXFmbEV6T0tPcmsyQm5PRjBFSl9hYXcxT3VnbVphVndGbG4zYlAyZDFDeTFPNF9TSHJuWEVUT2QyalR1ZUQzdzg?oc=5",
+   "source": "Periódico La República (Costa Rica)",
+   "summary": "Año nuevo recibirá a costarricenses con buenas noticias en torno a la gasolina Periódico La República (Costa Rica)",
+   "date": "2026-12-12T01:25:26+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "b45aa83e3ee9732a",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica alcanza récord histórico de decomisos en 2026 con apoyo de EU",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTG9XMmlMT05ZTGV6cnRfa3VmQmdrQTNTcF9EUlpVckpTQVBQcE1wS2lPamhSQkJuMVp0WWFHcWNKOVRIdk50MmRfLWozbFpEOEVTZm81UFpLNzQxdWY2NzE1MmVUWHY2WkxSTXYwQmhOTTZ1S2ZGelFfSUU3SGx2Z3l2djh5UktqemVXR1p4QjdINThja3lLUlN2RDhZWmxDT1JicWhNckl1dThhOE1EdTZMN2ZWLUlkZHh4a1pXc256V2NBc1ZZ0gHMAUFVX3lxTE1QajZfb25yUWtXdEdEMUlhR2N3eUhnbE5Dc2xhRkEwTTF6aDRXWXdWek11OEJaWkxydVV5MzY1UWVHQkY1c2FEYjFXaWxXckpvTENSbG45QV9GOGRWOW1ZWGx1dFk3ZjZNS0dDQklyU0RPcjgtM1l6QkMwTHhobUVwODZ4M25mU0RiLVJaVi14d0lpNmk0NjNnLUVGMERoVE9sOEs4TldBaTR0LXY3MXRTZnhWeG96Q01iNmt6dEQtLWdPRjBjWDZxaDlVQg?oc=5",
+   "source": "El Economista",
+   "summary": "Costa Rica alcanza récord histórico de decomisos en 2026 con apoyo de EU El Economista",
+   "date": "2026-12-11T22:32:29+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "966967d4b034bc4f",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "La Inteligencia Artificial confirma cuál será la final del Apertura de Costa Rica 2026",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS1hHa0hHZm1HcFl2UHBWOTFtNXF2NDN5QWs2LTB1cWRveExmbklFRFJ2N0trZmExMVlHQXNILV9rNWxTcXN4TXNmMHRzeEVBSXA4ZVAzc2F4QVdxUmxQczVxemFpazg2SUozVlJJbHhhMHAwTzhITUZ5ZjFaVTRiMzBST05nOXNuR2ppbktvaDNsYzhQZjRPXzd0aS1PaTJIa0g3Q0dLWjh0b25aUy1VSl93QVVnLXZ6c29VTGJNc0xLV3lZQkhXWjRrWjRXSEN0akxYLWNpeUhUUQ?oc=5",
+   "source": "Claro Sports",
+   "summary": "La Inteligencia Artificial confirma cuál será la final del Apertura de Costa Rica 2026 Claro Sports",
+   "date": "2026-12-11T21:39:07+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "b1f7728de42f5256",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Hasta octubre Costa Rica supera los 2,45M de turistas y recibe el título de ‘Destino del Año 2027’",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVk02U3J2ejRxVG15N3ZGbEw5NHVJNGowMVhDLXBBVXR3RjhGMmI4OWcyU1QzcXZtbFFUaTRuX3BoSzIyUHZpY3lHYWxtaGQyZ1l6Q2lKbXpKZlJfcW9oeVd0eWE0bFE1SU5jRUhJUk5BR1AzX0wyNXk4TzJqVzRiQnF3S3g5M29lMWpSQ1dPcGNYVkNFVzNnVVFLdzBWV0V1MFRuenR1V1JVc3I5eV9mYjhFSFdHVVBMeF9r?oc=5",
+   "source": "Expreso - Diario de viajes y turismo",
+   "summary": "Hasta octubre Costa Rica supera los 2,45M de turistas y recibe el título de ‘Destino del Año 2027’ Expreso - Diario de viajes y turismo",
+   "date": "2026-12-11T21:00:40+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "f71715395720762a",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica Real Estate Brokers Launch AI Property Search",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43Z2NzazVhQ283SWhSOGpnb2c4bUFiQWdlbExKQTN5dkZ5R0VpUTBJbVUyUmZYZGgyR1FDVHVWQ25zYlYtQ0FVNFV4eXBhV3pjcUw2S3lpV0RncW1SU3EwbGM4bEx6cjVnRU9oOV8zX2c4R2FGcFE?oc=5",
+   "source": "The Tico Times",
+   "summary": "Costa Rica Real Estate Brokers Launch AI Property Search The Tico Times",
+   "date": "2026-12-11T19:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "b74b00a22f57d903",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Lanzan plataforma con inteligencia artificial para facilitar búsqueda de viviendas y terrenos en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONllWeW42TklxYTlmTmVMNjdRRG9vVUZOTDVpbFY3R1FCWHFsV1pxSktaSmRZQVR6RHRXaENPYnVqYTktdlNDWHJ1cEFWbVNYX29BYXNFMlkwUHFyakE2V1VkZzg4V0VJdlc2UVNrSXZiakxpN3dMUDYwVFlzczZ2NlFQT241dUh3Sk9mTU5BeDZSdGl1UDhyWXNQbHI0OEQ2UnJscmxMVnNsTzdKdDdvWTJtb0tmZld0MjNmc0lJQjRnMUhTNUxTLXhUQV8xQlNNTUdQR3J5NXIyOEtQOG1xVVVJRQ?oc=5",
+   "source": "Radio Monumental",
+   "summary": "Lanzan plataforma con inteligencia artificial para facilitar búsqueda de viviendas y terrenos en Costa Rica Radio Monumental",
+   "date": "2026-12-11T16:53:35+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "40a50f62e7decd04",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Factura petrolera de Costa Rica supera los $2.550 millones en 10 meses y apunta a récord histórico",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQURLdmdEcEl2NGhUTlBuZWRmMW1FMHFnc29wbU81Q0JrYnRxTHpyQk1yLVRXWnE4blFjRlRVeW5MdTZjWmFQWGtzZUhjZVJOUDVWZTBQbG5UUC00MWw0QzNleWxGS0xJODc5S3N5RDFiTFZMRGNXa3MxSll1OElwR0FYY09GeVFhOGFLbVRGT2NRSEE4aU5pSlJPQ3VubGhQLWNfYmhIbWppSE9sNHVjRFQ1Q29jQm80aEJRRA?oc=5",
+   "source": "El Observador CR",
+   "summary": "Factura petrolera de Costa Rica supera los $2.550 millones en 10 meses y apunta a récord histórico El Observador CR",
+   "date": "2026-12-11T06:01:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "7a2f0c7501f7c745",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
   {
    "title": "Five Trends Shaping the Future of PCs in 2027",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRmE5THdOenZhejVDdWF1MnhmOFZJQUotaUQySDZmMkhkU3dLejNmRkl4bjA2aTR2M1J2OGJBZmdtai1RQzlBanp1MkttcDJkYXRkRHRXVHhMYWhwMjhXMVlQdVRPN0F1b0NycTFIVHdXaGR1bk10V3hnaC1JUExScQ?oc=5",
@@ -104,6 +217,23 @@
    "first_seen": "2026-12-10T14:25:57+00:00",
    "topics": [
     "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Microsoft: Costa Rica se puede convertir en líder de IA",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNME9TMzktc2dzdGlqUmtkZWwwSXF1NUhKVnUxRGpjeWE5R1VYNlBaUlNreEZiUDJtUE8xMWZYdnB1em5kYUR0a3BtYmtpbkYtckFZbTJKUnFIVmdxaFppVE5RazRMdnlsdE50WVBfNWh6eHphVlVsUmZ2S0ZUX1p6Wk5UZ2RSUWVURF81bg?oc=5",
+   "source": "CR Hoy",
+   "summary": "Microsoft: Costa Rica se puede convertir en líder de IA CR Hoy",
+   "date": "2026-12-10T10:31:02+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "b2c120730eda1e90",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "IA"
    ],
    "score": 1,
    "highlight": false
@@ -1045,6 +1175,25 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Estudiantes costarricenses lideraron medallero en Olimpiada Iberoamericana de Ciencias Junior",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXVJcElCcGFtVWJEOXF2M0cwUkVDY2c4VDE2dlVIaG5YYWJEWWRuNUNueU9LSF9HRzF2cHlxTTlzNFByRS1rU3YzZTdnMC0yTlBVdkZReHRTVURCV2RlY2JDLVBWUzI2X21Icmc2bXA2UEVTQW9tOVVqeWFJNGJ3bnFZNmZIazVEc3Q3RW9MWmh3NklJVFE2UFZsMkRsT0hqdklXWWVrT3VNWFoycWVLUXphMHlPaTgwMEFpSw?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Estudiantes costarricenses lideraron medallero en Olimpiada Iberoamericana de Ciencias Junior Delfino.cr",
+   "date": "2026-11-30T08:00:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "8c81df4257c82a91",
+   "first_seen": "2026-12-12T05:51:38+00:00",
+   "topics": [
+    "Ciencia",
+    "Deporte",
+    "Educación"
+   ],
+   "score": 5,
+   "highlight": true
   },
   {
    "title": "Skill Forward impulsa talento especializado para fortalecer la empleabilidad y la competitividad de Costa Rica",
