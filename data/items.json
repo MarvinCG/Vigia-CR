@@ -1,16 +1,134 @@
 {
- "updated": "2026-12-14T07:50:18+00:00",
- "count": 94,
+ "updated": "2026-12-15T10:02:47+00:00",
+ "count": 102,
  "by_category": {
-  "felices": 41,
-  "ia": 53
+  "felices": 45,
+  "ia": 57
  },
  "by_lang": {
-  "es": 55,
-  "en": 35,
+  "es": 59,
+  "en": 39,
   "de": 4
  },
  "items": [
+  {
+   "title": "¿Productores o consumidores? La inteligencia artificial en Costa Rica y América Latina, entre las reglas y",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02aDdSWWphekhVRkNFaFBoYy1jQVI0bG4wako0bm9zdFNnZFFBV1FFRjZNV1dQTldjdnEyVXp5UVdDWUpVdWFQS0luRnZ6TGZydFNXY3BpLUxCZGFqM0p3MFdWMUFBRGc2UU9RS9IBckFVX3lxTE04ZFIwV0h0WXBNUnFqWW1YTHRaejhodjNzUHowTFN6ZDNycnNkNEJ5eDAwZ1BIWEpvMlZlbHc3VTV4c0FHX1FJMTE3V2Z3a29pby1GOXRjakhaYXVnYXVWSkh2ek54S2FLT0FWZktxTVJWdw?oc=5",
+   "source": "Culturacr.net",
+   "summary": "¿Productores o consumidores? La inteligencia artificial en Costa Rica y América Latina, entre las reglas y Culturacr.net",
+   "date": "2026-12-15T06:37:20+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "d94c0106ea9224b3",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "Cultura",
+    "IA"
+   ],
+   "score": 2,
+   "highlight": false
+  },
+  {
+   "title": "AI Labor Transformation Costa Rica: IDB Ranks Nation Among Most Exposed in Latin America",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUl5Smh6SXdzZ1BpTVlSSzkxOUp2U0t6cDFaVURZQkRHd01xMFlYSHAxY2hxTWdrUHdVcElhenZ1emxqZ1JBQ181NGI3c1RsSk5HSnlTNTZwQU9oaVNBOUdjZEVqNnN4c0J2SFlCZ1R1V3R5NkR6NkJHNWJ1NU81aQ?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "AI Labor Transformation Costa Rica: IDB Ranks Nation Among Most Exposed in Latin America The Costa Rica News",
+   "date": "2026-12-15T03:47:36+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "82852d9c323bc9e2",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica among Latin America’s most AI-exposed labour markets",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPekN1dkg3N2RNSWt1aWg3Q21UWU1lVHVmb0l3US16eEs4Wjhtb2xheThlNkk4UkUwRGFHVG9LQS1wZUZVSlI5bGRSQlkxRzhIWVBDclJNWjNQMUswY1NRSEV2RHZSMzJaUE5JdUFXMHRlTE9RU2N5TXlTNGdrc2RwN081Vm5KYWdSZ3NYNzFGTGphRzNHSHc?oc=5",
+   "source": "IntelliNews",
+   "summary": "Costa Rica among Latin America’s most AI-exposed labour markets IntelliNews",
+   "date": "2026-12-15T02:50:17+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "e8e1f24d73f8c6a3",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica conquista medalla de oro en Olimpiada Internacional de Matemática",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqZFFWa1NGTXhISG5VY1lJVU1EQVN1S191TmdSVFBSbzFsZFVaNlRzYmwwS2wtY2hEa3NUTzhWT1kzOFRBZHU5Yldxdm9BUkw0Y1RXcmt5YWQ2SDlfdFA5VFI1M0VmX2VfaWJoLWRNaFZPb093RHNn?oc=5",
+   "source": "aDiarioCR.com",
+   "summary": "Costa Rica conquista medalla de oro en Olimpiada Internacional de Matemática aDiarioCR.com",
+   "date": "2026-12-15T02:32:27+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "c1c1f5437a7ce4de",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "Deporte"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Four Rescued Howler Monkeys Highlight Growing Threats to Costa Rica’s Wildlife",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3MldPeXpmbEFseVNyN2lpOWRTX2VDa2hhWjhyUjhlZ01JWkhfeE5jd09LbFVsbTZ1NW5iWEtHNTQ2cGR4M2FZVnk1VDcwT3UzQklHU203MFJENFdpUEZnWDJfemhQcmZxMl84dEtJY3dicXFIdUtyNUtETWFRQQ?oc=5",
+   "source": "The Tico Times",
+   "summary": "Four Rescued Howler Monkeys Highlight Growing Threats to Costa Rica’s Wildlife The Tico Times",
+   "date": "2026-12-14T23:00:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "6854735146191d58",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "1Point1 Solutions Limited obtiene un contrato de cuatro años por $10.8 millones en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb2l5THB2TW1tUmFMZ0xvR2JGWGNkU3A0MW5rX2tqX3hUdG8xbjdpNUFDekhDV0hYbXZBSzRTVEU2Z3ZFTXlfLXNObldnSnRKdmlzZGlHMWFLVXZMRFR5Wnh1aU1XRGZFQ1BMY2JDZzZqV1ZMZWp1ZXpRUHdUUUp5LTJNeEFlSjA?oc=5",
+   "source": "TradingView",
+   "summary": "1Point1 Solutions Limited obtiene un contrato de cuatro años por $10.8 millones en Costa Rica TradingView",
+   "date": "2026-12-14T14:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "7dabf186fd880e8e",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Four rescued young monkeys highlight the growing threats to Costa Rica’s wildlife on World Monkey Day.",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMEtPVm5BeERIckw4dGlsNXBSU1JPUlJHNGZWUXpBZDNZVGIyS3M1R3FPSEFDRUFabEtTemE3Sk01bEl6di1BSEk1bVBEU254ZjYyREFWUWhKWkVMOGN0Y0VUTWF4REUxcU9FSVFvR0k2eVZ6dEkwNjZHX2xhM0ZSQng1bVpXaVpUYk9tbkRreHdoNDNqT3RPcjlkWGJfZFdHcjBYWWVLRldNZ0lDSlBEQkxPT0Nnb21VWWFPVGFGSjBvU1RKWERTS2Q3SXVPUEdaQlZVZ1VocWJTNnFXU1JERzBqVlpQaEFiZDhXY0FzUzk5RV9ZRmZ6SA?oc=5",
+   "source": "Pressat.co.uk",
+   "summary": "Four rescued young monkeys highlight the growing threats to Costa Rica’s wildlife on World Monkey Day. Pressat.co.uk",
+   "date": "2026-12-14T08:21:43+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "dfee26f7d56ffdd2",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 3,
+   "highlight": true
+  },
   {
    "title": "Embajada de Estados Unidos anuncia beca para investigadores costarricenses: aquí los detalles",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRDBISHpKZnBpOFRCT0NLNVFFcTRpX2lXZ25HVjJRaTNfSUU2Ul9tb3M0SlFENEVXT21lZ0F4eVltRkhKUGlES002TjM2eDVxQjYxaDVlUC1QSlBUTGY5MUhuMldqQ1hVYU05TEFoc3NJb0JnaXdKaEtmTzI5YmxBbGZENGxmbFNaMnBSMW1VSWlEQVdhR2NUTmhteDNvMHFfakV6V0lyYmc3empoZFFYSkJfUVp6b09fTHNHRHNnNA?oc=5",
@@ -397,6 +515,24 @@
     "IA"
    ],
    "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Estas son las estudiantes costarricenses cuyos proyectos científicos en favor del ambiente fueron premiados en México",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb2xhQzVNTmoyRU9DczdNdnpndkdTOTkwcGVjeVRHLVY1bndkZzRZUjhmNFRUZmcwZ2M3cXdZdHJyTDhLa0R2eFg1QkN0aVFhQVktUnhsX1lHTjEtcVhMaEhXdklNb004LXh1RGZ3RkllV3BMVmtQVmJqbmtOYU1Sc3JpWk9xRUhRQW10bzdlNkQ4QUo3M0U3S1ExSjRJZWJCbWc1TkMydVZOOGR4aWQ1Z3JuS2FkWUpEWVRSMWZWd2thUQ?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "Estas son las estudiantes costarricenses cuyos proyectos científicos en favor del ambiente fueron premiados en México El Financiero Costa Rica",
+   "date": "2026-12-09T15:35:25+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "decc57ad50a0c6d8",
+   "first_seen": "2026-12-15T10:02:47+00:00",
+   "topics": [
+    "Ciencia",
+    "Educación"
+   ],
+   "score": 2,
    "highlight": false
   },
   {
