@@ -1,16 +1,80 @@
 {
- "updated": "2026-12-15T10:02:47+00:00",
- "count": 102,
+ "updated": "2026-12-16T05:55:37+00:00",
+ "count": 108,
  "by_category": {
-  "felices": 45,
-  "ia": 57
+  "felices": 49,
+  "ia": 59
  },
  "by_lang": {
-  "es": 59,
-  "en": 39,
+  "es": 62,
+  "en": 42,
   "de": 4
  },
  "items": [
+  {
+   "title": "Del Monte to shut 11 Costa Rica banana farms, cutting 3,000 jobs",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRE9EdnRrd253b18tUHlqbHVQc2xvaDhveFlBZDVhSTJlQndBNXpRRVp4bUpjN3poLTlLVGlfcGlHSVNjYVhFY2Q0QUpyY3ZrWXE1Tnh4Wmp5cGVjbXJxMmV1YllWNU9EX0FTQlktQlZGX3gxVjVzODRlOWxiZzVSX0MzSXBmU0pQR3A0bU9Lb0M2NVAwOEFwZWF0ZmJRZ3BNUkVnXzJLNzFMeWNWNFMxZFZ6SXNTQQ?oc=5",
+   "source": "MLQ.ai",
+   "summary": "Del Monte to shut 11 Costa Rica banana farms, cutting 3,000 jobs MLQ.ai",
+   "date": "2026-12-15T22:24:05+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "ffbde76190da6003",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Dos estudiantes de Ingeniería de Alimentos ganan reconocimiento internacional con un snack saludable con “sabor a símbolo nacional”",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNaGlwM1lKYWQ3VklCNkM0Y0Rnb20takdCVTk1M04zR3laOEdWQnJwUEtaM0NLRXZvNGp1cllPRk91WU5LMkY4SEIzVWc5Z2R3THRyUVdkel94Ry14SklrWTNFTk5ERkdnTUNBOG1HckZFOXI4SHZ0MXNlZGxES0FiUzVHbDQtVlk3VndqZVhvNk1iRHc4ZTJXYTBiV19IQjNVNTRWN2lXem56dVBkWjRJVEx1dFVNU25RUWFMWkRpSUlveHFLdW8tclR0RG1DM1R5eFdNU3gwaUxxSGVMU0lNVjJqNFRCaWUtMGZLLV9BTWhVTUd0ZDd3czR2U3FtZzNqZUJhYzJHOA?oc=5",
+   "source": "Universidad de Costa Rica",
+   "summary": "Dos estudiantes de Ingeniería de Alimentos ganan reconocimiento internacional con un snack saludable con “sabor a símbolo nacional” Universidad de Costa Rica",
+   "date": "2026-12-15T21:04:38+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "2f44b46d403642ef",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [
+    "Educación"
+   ],
+   "score": 5,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica vive el diciembre más cálido en 25 años: 37 estaciones rompieron récords de calor en un solo día",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbXplcDFEc2FNcEdXR1kzcExsbUFWQjNaNzl1Vy02NVZ6QlZYWkxYelV2ZkhRQ0xhWDVOYjVUbTRnN1JjTWJNY2dodF9rQnFCS0k3alRISl9yZTFoX21YMnFNckdhcFc3Wm1QYjdFVWI2dlZwaVdQc00yOWlHRUxuaEdRTG4tTlBTTFJMNndtZ1FTWjZnUlhnTlptOGJsZlpzVHJmbVl0aFhIM2lBSmc0V0hTT3FST2VnRUxNUnNDMXpBTXNIR1dkcg?oc=5",
+   "source": "El Observador CR",
+   "summary": "Costa Rica vive el diciembre más cálido en 25 años: 37 estaciones rompieron récords de calor en un solo día El Observador CR",
+   "date": "2026-12-15T20:14:04+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "503eab1e87c8f147",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "El fenómeno DONGFENG en Costa Rica: Grupo Cori Car recibe reconocimiento mundial tras crecer un 221,6%",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbFZsMVdrSFpFbnowaVdhdUEtaHFlVmdsTV8xRHVNdE16ekVhMW1SZDg1TXNlZ2J5dU1BWTFSY3BXMjZDcGk5bHdIRWxzWk11RGJuU2h1V09VNlNwQlZRWE92NFhIZHFFSTNtZmJYeU1sMnJUNHJJVkZYcnFyQTlpdHpMa0I3NHdlcmxVRWdtM1JGVlctY1FUbGw1ZmNWOFR0WFY3cU56WWJsSml5amRpWGI5WlpYM0Yw?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "El fenómeno DONGFENG en Costa Rica: Grupo Cori Car recibe reconocimiento mundial tras crecer un 221,6% La Nación Costa Rica",
+   "date": "2026-12-15T14:24:39+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "adfb03a8fda74adc",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
   {
    "title": "¿Productores o consumidores? La inteligencia artificial en Costa Rica y América Latina, entre las reglas y",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02aDdSWWphekhVRkNFaFBoYy1jQVI0bG4wako0bm9zdFNnZFFBV1FFRjZNV1dQTldjdnEyVXp5UVdDWUpVdWFQS0luRnZ6TGZydFNXY3BpLUxCZGFqM0p3MFdWMUFBRGc2UU9RS9IBckFVX3lxTE04ZFIwV0h0WXBNUnFqWW1YTHRaejhodjNzUHowTFN6ZDNycnNkNEJ5eDAwZ1BIWEpvMlZlbHc3VTV4c0FHX1FJMTE3V2Z3a29pby1GOXRjakhaYXVnYXVWSkh2ek54S2FLT0FWZktxTVJWdw?oc=5",
@@ -111,6 +175,21 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "1Point1 Solutions Limited Wins $10.8M Four-Year Costa Rica Contract",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNd1kwTVl2c09iSWhMZ2ktSU9CX3hqUU4zTnhqbW5JaXJvRlRJRjVaUzFwaUViUDlGUFpJUE1uVUdqekdseUhqOFJodVpiQU9GR1BUclU0YklFb2hXTURWTTJtb3dEc20tLWdDTHRTaHNOei1EUXhtMVhqUVgyUU5fSmdpUXBQYUV2WkQ0UGpvNDZKTWtKMVc2bURHSlk3RmwzVTRUVVNCRVRjRXZQQWtHSEQ4VU9CVzRJbHFQQ0FQdVN6cHlCWjM0?oc=5",
+   "source": "TradingView",
+   "summary": "1Point1 Solutions Limited Wins $10.8M Four-Year Costa Rica Contract TradingView",
+   "date": "2026-12-14T14:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "21087b80eb1badc5",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Four rescued young monkeys highlight the growing threats to Costa Rica’s wildlife on World Monkey Day.",
@@ -1319,6 +1398,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Panamanian Firm Won $86 Million in Special State Contracts Eight Months After Registering in Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbmZwczZodE84ZnRlZDl3VE5hbnBEaFRUZ0NnMl9FME1LRXRfT2ZFMUJQeHJaRmpTbm5OMTMxMGU4S0luZXl3WUVTR3JoNFU0cmJ2bzdaOUFfRGhTc3hoTklXMXVmLXR3b2hrTlRIUU56Rlc5RDlXTGZjcVpwQTBtU3Jod2htSDg?oc=5",
+   "source": "The Tico Times",
+   "summary": "Panamanian Firm Won $86 Million in Special State Contracts Eight Months After Registering in Costa Rica The Tico Times",
+   "date": "2026-12-02T08:00:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "a0f86bdc2d4449c9",
+   "first_seen": "2026-12-16T05:55:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Costa Rica frente a la inteligencia artificial: adoptar tecnología no es lo mismo que ser más productivos",
