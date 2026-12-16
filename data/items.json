@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-16T05:55:37+00:00",
- "count": 108,
+ "updated": "2026-12-16T17:10:20+00:00",
+ "count": 113,
  "by_category": {
-  "felices": 49,
-  "ia": 59
+  "felices": 50,
+  "ia": 63
  },
  "by_lang": {
-  "es": 62,
-  "en": 42,
+  "es": 65,
+  "en": 44,
   "de": 4
  },
  "items": [
+  {
+   "title": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlRETnh0QkM2VzU2Y0FnRUhudDY2QTdTWjBiYUV3UzdkU1FxX0ZoQ2pnWEZMRlR5clUzOTlXTlZoeFpHSEp1VWdtWVpEVnltZFBCLUMwajYwTzZ6dVR2SkUyMkEwN0lPNkRneFZsdUl1b1dLVTBsd1FJUlF3UVdJLW1Kck9lSUtuNkJiSE5BelJjYXB3LTNfMHdyUDRCaXNlQWRLdVFUWkstSE1DeHdFRnFRVQ?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas El Financiero Costa Rica",
+   "date": "2026-12-16T14:40:15+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "429619d7030c13ff",
+   "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [],
+   "score": 4,
+   "highlight": true
+  },
+  {
+   "title": "Zapote Culture in Costa Rica: Beyond the Bullring & Year-End Festivities",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXZDcG5jTEZMZHhUMUlIUXVFZXZCenZXTTlxSWJsWkNXc0tRUzZCV2lKQlBFbDZWNTZmc2VVU3RFRnJoSmVhQ3BFUF81OWdZenpBYlZoNy0tOTNUMVI1WDZ1LVk0SWVtdnA4ZVlMc196c0ZqTmlhcHUtVnNhamhGNXJ5WlFobUtDb2xnTERKR3l0XzFKTTVoNVBpSWtGLTFi?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "Zapote Culture in Costa Rica: Beyond the Bullring & Year-End Festivities The Costa Rica News",
+   "date": "2026-12-15T23:52:29+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "ee06ac46e69fafd5",
+   "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Del Monte to shut 11 Costa Rica banana farms, cutting 3,000 jobs",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRE9EdnRrd253b18tUHlqbHVQc2xvaDhveFlBZDVhSTJlQndBNXpRRVp4bUpjN3poLTlLVGlfcGlHSVNjYVhFY2Q0QUpyY3ZrWXE1Tnh4Wmp5cGVjbXJxMmV1YllWNU9EX0FTQlktQlZGX3gxVjVzODRlOWxiZzVSX0MzSXBmU0pQR3A0bU9Lb0M2NVAwOEFwZWF0ZmJRZ3BNUkVnXzJLNzFMeWNWNFMxZFZ6SXNTQQ?oc=5",
@@ -74,6 +104,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "Costa Rica hydro project draws bidders from Austria, China, Croatia",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLVZxeVl3c0IzeHhWc1owc1JzR0t6a09wRHZtZjFFWThyYXM0OXppMEtyMVFDeF9hNXpMeU84Sl92RWJBY1RYX2dyTzAxVkkzcG1nc0Y0LThKVXlESmlWSFhHNW1sSVRIbDRLUU4tbV9wZmh3d3RtTG5oVkxMa2wxdzczTE4weGwwRG5naVhkSWJySF8yYTQwMVlTN1BFdEZFUkE?oc=5",
+   "source": "BNamericas",
+   "summary": "Costa Rica hydro project draws bidders from Austria, China, Croatia BNamericas",
+   "date": "2026-12-15T11:12:59+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "15cebbe53c983f8b",
+   "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "¿Productores o consumidores? La inteligencia artificial en Costa Rica y América Latina, entre las reglas y",
@@ -207,6 +252,23 @@
    ],
    "score": 3,
    "highlight": true
+  },
+  {
+   "title": "Costa Rica figura entre las economías más expuestas a la transformación laboral por la IA",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHJEb1NVV29OZDBGVHpndGRnWVhpNHpWVmpidm5ZNWxPbDQtNVI4RXZndEw5UW9vZkY5LWV5NHpVVk12cE8xaFY2czh2MHZ2VWtUbXFVM283d19EbHU2YWFFUnl0Yk1WYzJvcXdRNXpPX1F4MEJHMHQtOHFET0hxcTFKQWxFWk96T0R0aW9Fc0Vsek1JVHZxeDRURkViYlBSY1ZqVmRpMU5UWVRJYl9PbTJB?oc=5",
+   "source": "El Observador CR",
+   "summary": "Costa Rica figura entre las economías más expuestas a la transformación laboral por la IA El Observador CR",
+   "date": "2026-12-14T06:02:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "a67834f943f8adb6",
+   "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Embajada de Estados Unidos anuncia beca para investigadores costarricenses: aquí los detalles",
@@ -1086,6 +1148,23 @@
    "first_seen": "2026-12-10T02:44:19+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Inteligencia artificial en el trabajo: las competencias que necesitan desarrollar los profesionales",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1NtZkFyWHhLUmZsZlVrRm9CZnhod3BidDBVMk5WakFaanpCX0hsWHVzMEptOXlLNmdDN0Qydi1oOHdHLVRzSTA0RlF3UFJ2QnFELWhDcGNlYWx4V2lxSVVoUUlrdnJSY3hLVTZuZEtpX2FnR3duQ2RpQlA0d2hIUzhEMGVvSGwwUnVRTmxvaXJtal9UZHdxQVBWSGlhdWpFUDV1b3dCVXo3M1BMVEdYNV9n?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "Inteligencia artificial en el trabajo: las competencias que necesitan desarrollar los profesionales El Financiero Costa Rica",
+   "date": "2026-12-07T20:52:44+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "c973dcc3a69e3396",
+   "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
