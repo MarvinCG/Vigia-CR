@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-17T00:01:53+00:00",
- "count": 116,
+ "updated": "2026-12-17T05:47:39+00:00",
+ "count": 118,
  "by_category": {
-  "felices": 51,
-  "ia": 65
+  "felices": 52,
+  "ia": 66
  },
  "by_lang": {
-  "es": 68,
+  "es": 70,
   "en": 44,
   "de": 4
  },
@@ -28,6 +28,21 @@
    ],
    "score": 2,
    "highlight": false
+  },
+  {
+   "title": "Costa Rica registra un récord de 361 millones de transacciones bancarias digitales y moviliza más de USD 332,000 millones en un año",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQLVFfZkxBT1F4SEhRdXBDMlRCQkZOMldYSTk1UmMxX19JZzhTVWpVbGE3YnFFYmd1WlYteVhkbnpPcW01QWJ3SG1nUnVSRkE4NjBuQmdjSEhiY1htSUFFaklPWGhMRXpJMWxaY3JxV05mOGNwZVdUYm1tRGZRT1ZRb09FdHJmQ2FncTFXQzRjY21YTHdub3M2N2llZnlqclBsU21VRTMxSGt0VFBZZ3BLOEhsRW83Mkx2aGZ2Ynpyd3ZuVjM4RUw5bmlFVkhjOFhlYW9INVNhb2JmS1EzWVUtcV9tWHhSYkdTTTdUZ3p5QWFOTC1PSkRqQk53VVRneV9hRkQ1OGc5Z3LSAaMCQVVfeXFMUG1tNC1rT0pPekZSbHhGalM1dC10U28wRFFYQmc4dUJSLW44V3dCaXFfZE9DU1h1ekpvcFA5ZUI3b0pSV2VZa1ZXTkIxVG5VOFFQWWdKaGtSTjYtSk1uSExzZlF6eFpxbkMwUlBhVHA4ZGIwQmRtV0x6YUZ3clVjb1h1TjNhalJCUXJqNHJMemtIUFpTYnlCRndpcTFNZEVfUXlZWE9CaHJfRDdJQmQ4RmU4TC05X1RUeDJlT0JwTkplTDlUSnBSYXljZlNvRk5xdEw0cFFBSF82YVVHZEZ6MzRPbWdRWmJFbm9ibHhzX3VIZUNZREt3djdYUU1jQ2g2QUxnUjVkSUlWUmJ0bTVIVmZvcTRmbDNXOWNOMU44UWhaZVB3?oc=5",
+   "source": "Infobae",
+   "summary": "Costa Rica registra un récord de 361 millones de transacciones bancarias digitales y moviliza más de USD 332,000 millones en un año Infobae",
+   "date": "2026-12-16T19:45:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "e9d1f35616431f7e",
+   "first_seen": "2026-12-17T05:47:39+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas",
@@ -1169,6 +1184,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "Nvidia hace endurecer el tono del Congreso de Estados Unidos frente a China",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0RKdkhudkhJRVpsMGdJcjBTbzM0YW5UdW9jblRhS19lc2MySG1aQTBfeWwycTI5dWNDUlBpd0JYR1lHRTR0SHdYQWV4QTJMVERqUWo1X2RveHhMaXJSZFdjbDlDQTFfRHJwdFk1NjJaVEFMRFd0R3JUOUI1eFdwTUJIejdmSzIwT2h5Rl9EMjl4d3J1a25HbHBIbGphaDBLbFBmLVhYUHBISzdmdmNhUA?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Nvidia hace endurecer el tono del Congreso de Estados Unidos frente a China La Nación Costa Rica",
+   "date": "2026-12-07T22:29:23+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "49f8bd07cf5cabcb",
+   "first_seen": "2026-12-17T05:47:39+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Costa Rica Has Courted Nvidia for Two Years With No Office to Show for It",
