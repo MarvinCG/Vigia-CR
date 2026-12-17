@@ -1,16 +1,61 @@
 {
- "updated": "2026-12-17T05:47:39+00:00",
- "count": 118,
+ "updated": "2026-12-17T12:57:19+00:00",
+ "count": 124,
  "by_category": {
-  "felices": 52,
-  "ia": 66
+  "felices": 55,
+  "ia": 69
  },
  "by_lang": {
-  "es": 70,
-  "en": 44,
+  "es": 73,
+  "en": 47,
   "de": 4
  },
  "items": [
+  {
+   "title": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
+   "source": "The Federal",
+   "summary": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report The Federal",
+   "date": "2026-12-17T11:26:31+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "d8ba210233a6902b",
+   "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "IBM cuts 230 jobs in Costa Rica via 10-minute teams call, as consulting visa policy tightens",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTVvTVotZmVKUDVNUzFNLUlXU3ZvVVRJOHhWbGxRdnN2Qnp5YWREZ3dRS1g4SG5VNFJnVmZ5TFdLUG5KMjEwTE81Z2k2dW1iT0VWdjhPZVVZbXRjZlhJNlo4WjQ0M21SWTRZOTVIMVo5MnFCUEl1QmpSWTdrNDFkTExQMHJtYjR6RmFz?oc=5",
+   "source": "Wocult",
+   "summary": "IBM cuts 230 jobs in Costa Rica via 10-minute teams call, as consulting visa policy tightens Wocult",
+   "date": "2026-12-17T09:08:32+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "8c2afd6bb86edb3d",
+   "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQckdPUXRnR19BNW1ydGVIamR1UHR2eWRXYmZPcTZjV3dVYUJOYkZZaG50RlBoWHpJZHp1ZW5FRm85bGhuNTVLb1d4dEVqUXI3TjBtOFJEU195RjA2N1RxVEZ3bUlrZXlZbXZ5SlhWM0ZGWHpDWGZvRnN2U0lpdWdaRjltdlBHbGJ5aEpYajNON1R2ejYxTklacVRRMVdLM242RkVpdUVyVG1NYXVGX3RMN2JKWU9XRjJsMWx5Z3VQZ2Z6eFJIV2xzX1hQSno0SktqME5TaUVXanhkQUVYbFpGcUt3b2Y4TUU2SzEtOEV3WkV4QU9mQzZrNmctYWFLejVyZ29VWWM1aFRVVmFPVWM0SlI0dGzSAZoCQVVfeXFMTlI1WFdYUzN1VmdONDhJdFB3V09sZXlmYTdkaTBET1lUMVB4YXJHQnpGUlFVaUs1aHJuV01hdUFqRF9OZXUyOXFHcTdKeUFtVzFOT1RJRm1jTTFaNmV5amlVM1JENXNGd0NqN080TWJvT0x5REJOWk5NM3BTa3hkVE10WS1tVTFmeXI4Ynp6UjZUTlk5NFoyNVA2ellmWkNyZVViZXh5ektsdDUtb1JXYy0yMUl0M2QzWWdPQkRDaGx6ZVFlODg4M3JnUVdKU1A5c0ZacEMtOXBFbnc4Vnk4dUxOSVltWVRtM0V5bnhzZU9McGh4NEhXX3NqWXZya0tScHVTSndZelRnckktMEViWGdnOHVwOFM3cl9n?oc=5",
+   "source": "The Economic Times",
+   "summary": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis The Economic Times",
+   "date": "2026-12-17T06:24:01+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "915306e7b3fa68e2",
+   "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "La Universidad de Costa Rica revela una radiografía sobre el uso de la inteligencia artificial en estudiantes de último año",
    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaVQ0SkxTOS1VSlZqWnpUOUV3ZWw4Y0Vnbm8zbk1UQnlnSk9PY1FlNEFMOW9DaWVXRjZkbko5NVFQQnNlZkpsWGNWbDY0NkFmUTNSNklfaWxOUmFNV0ZtQ2VvU1pNYjAtaVRHWXgwS0dadF84X3ZLQVpSN3VlaTNiNWh0U25ISUotMmNhNEROOFZYanAyVHk2czNGcF9kNTVYdEhNUjVsSm1GOUgyNmhtNXVOQl9WMld2YlJqdzY2X3dFdGdDLXhRX1cybWFIZi0xTlJWNm4wX2FnbWJsd05JTmdzNExXekZBamZiX19zalc0RDRpQnBZbktQZHRpZzg?oc=5",
@@ -206,6 +251,25 @@
    "highlight": false
   },
   {
+   "title": "¡Cine costarricense en cartelera, cinco medallas para estudiantes y un sendero inclusivo llenan el Súper Reporte!",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSTRNbzUyTU92YjBuMjdVTkNrTnpoOTY4aEV2YkV6VERkdUYyNHVWUGg3Y3dzcC1sQWs5WE96V25WWkhVZEU4eTRwdnI0d3BIMy1ITndBa2xlMGxoSVJkV0hxbGoxeDg1WWdWWEIwREZmQ1RtUTFOaVVrdFZkd0tIRFdxWVh4aEZDYXd1eldJY0h4bkx2eHM4d3A0MHNRU18xOXB5SFVEaU9aMTg3S3JaeXNGbG1mU2J0QmdINDNBYjMwcUxERGtiYTBqSUpzU2dPWUZR?oc=5",
+   "source": "Delfino.cr",
+   "summary": "¡Cine costarricense en cartelera, cinco medallas para estudiantes y un sendero inclusivo llenan el Súper Reporte! Delfino.cr",
+   "date": "2026-12-15T02:38:57+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "25d65f357d333fcc",
+   "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [
+    "Cultura",
+    "Deporte",
+    "Educación"
+   ],
+   "score": 5,
+   "highlight": true
+  },
+  {
    "title": "Costa Rica conquista medalla de oro en Olimpiada Internacional de Matemática",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqZFFWa1NGTXhISG5VY1lJVU1EQVN1S191TmdSVFBSbzFsZFVaNlRzYmwwS2wtY2hEa3NUTzhWT1kzOFRBZHU5Yldxdm9BUkw0Y1RXcmt5YWQ2SDlfdFA5VFI1M0VmX2VfaWJoLWRNaFZPb093RHNn?oc=5",
    "source": "aDiarioCR.com",
@@ -235,6 +299,23 @@
    "first_seen": "2026-12-15T10:02:47+00:00",
    "topics": [
     "Naturaleza"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica conquista cuatro medallas en la Olimpiada Internacional de Matemática para Primaria",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkxQalFYcjVWVEpqamhya21SZlJuSkpnTTNBT1U5MXBnN2lGY1pBUmFwQ2ZSSU9DUkNxX1E1NjFLb1IxYUtOaDlxTENHR2liSkFvWEdyX09oVjBkYXhxT2MtR1JGdHRDREZhdDJSUVNzOERxU2lWaWtjclhqQ0dWWWhKMUx5MW1VNlNMXzQwUWg2b0JoZVprTl93eTFfdEw3R3JGN3MtRjltZW1wMGFrY0Qxdk1ZU0dLRkVJSm5B?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Costa Rica conquista cuatro medallas en la Olimpiada Internacional de Matemática para Primaria Delfino.cr",
+   "date": "2026-12-14T17:58:59+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "de43b93e91712d68",
+   "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [
+    "Deporte"
    ],
    "score": 3,
    "highlight": true
@@ -1390,6 +1471,21 @@
    "query": "Costa Rica wildlife rescue",
    "id": "0789fddcd8d4dc91",
    "first_seen": "2026-12-11T09:13:31+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "María Griselda Bojórquez, orgullo de Costa Rica en el escuadrón motorizado desde hace 7 años",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLUtTRUFUNllPcnFlNjgxT0Rkc3NPYjVldUFLcFZ1MG5lZlZldGc0ZFYzbGFYMURxWXJ2UGRtYWo4QlQ0dm5EZDRoOTJMQ1BqWmdKSTVEMDJEbEFmbXhpc3JHcHY4N21XNXVQTjZUSDlfT2RQUzNPNUxaWGU1Y19nMlJSdERtckJnbWVZT0tldVBOdWdpclc4N0xJLUlpbF81WE5HZy1JRUhSQjVjVnl2Q3VCc3hXeFhIOTl2NURmeEVvQ0phLWxaVHdPekpRNmPSAdQBQVVfeXFMTjJHcC1wNWphOE9hWWNtSFgyTlIzM1dLX0h2VmhNMUNWdFdocFJKZTVRQWxXeFJucEdzME4wMWJ0X2ZTQ210MG9rQXlnMjhQN2EwaEgtRF9yVC1ndkdRSzN5Z3drVHA1VTBOdDJPUnJOM0NyTTQ5Vl9mR2JlX2ZTTnR4d3hINEZzVWVUYVk5MGFmakhJdGRKc210RFRzaHJOclpsTGxVMjV4SlpnZlM4Qy1KY0RlY1VZbHRqQ1VUSXVIeGNrdnpUTUNuQzNvXzhDcUpBZEU?oc=5",
+   "source": "Tus Buenas Noticias",
+   "summary": "María Griselda Bojórquez, orgullo de Costa Rica en el escuadrón motorizado desde hace 7 años Tus Buenas Noticias",
+   "date": "2026-12-04T08:00:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "c53b0d9dbe3fe0da",
+   "first_seen": "2026-12-17T12:57:19+00:00",
    "topics": [],
    "score": 2,
    "highlight": true
