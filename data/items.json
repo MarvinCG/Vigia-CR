@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-16T17:10:20+00:00",
- "count": 113,
+ "updated": "2026-12-17T00:01:53+00:00",
+ "count": 116,
  "by_category": {
-  "felices": 50,
-  "ia": 63
+  "felices": 51,
+  "ia": 65
  },
  "by_lang": {
-  "es": 65,
+  "es": 68,
   "en": 44,
   "de": 4
  },
  "items": [
+  {
+   "title": "La Universidad de Costa Rica revela una radiografía sobre el uso de la inteligencia artificial en estudiantes de último año",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaVQ0SkxTOS1VSlZqWnpUOUV3ZWw4Y0Vnbm8zbk1UQnlnSk9PY1FlNEFMOW9DaWVXRjZkbko5NVFQQnNlZkpsWGNWbDY0NkFmUTNSNklfaWxOUmFNV0ZtQ2VvU1pNYjAtaVRHWXgwS0dadF84X3ZLQVpSN3VlaTNiNWh0U25ISUotMmNhNEROOFZYanAyVHk2czNGcF9kNTVYdEhNUjVsSm1GOUgyNmhtNXVOQl9WMld2YlJqdzY2X3dFdGdDLXhRX1cybWFIZi0xTlJWNm4wX2FnbWJsd05JTmdzNExXekZBamZiX19zalc0RDRpQnBZbktQZHRpZzg?oc=5",
+   "source": "Universidad de Costa Rica",
+   "summary": "La Universidad de Costa Rica revela una radiografía sobre el uso de la inteligencia artificial en estudiantes de último año Universidad de Costa Rica",
+   "date": "2026-12-16T21:09:41+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "d0ee7d39fdc82cc0",
+   "first_seen": "2026-12-17T00:01:53+00:00",
+   "topics": [
+    "Educación",
+    "IA"
+   ],
+   "score": 2,
+   "highlight": false
+  },
   {
    "title": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlRETnh0QkM2VzU2Y0FnRUhudDY2QTdTWjBiYUV3UzdkU1FxX0ZoQ2pnWEZMRlR5clUzOTlXTlZoeFpHSEp1VWdtWVpEVnltZFBCLUMwajYwTzZ6dVR2SkUyMkEwN0lPNkRneFZsdUl1b1dLVTBsd1FJUlF3UVdJLW1Kck9lSUtuNkJiSE5BelJjYXB3LTNfMHdyUDRCaXNlQWRLdVFUWkstSE1DeHdFRnFRVQ?oc=5",
@@ -266,6 +284,23 @@
    "first_seen": "2026-12-16T17:10:20+00:00",
    "topics": [
     "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Países Bajos pedirá a Trump frenar proyecto de ley sobre exportación de chips en Estados Unidos",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanFUZjZhVFU5c0tuYWdPU1BSQmFGNUZkTXoyMld6SF84a3Blbk1CdjdsbDU0bkRJdnlXQ0xHU1R4U1lGNXhBSDVIRkw0a09GbG5IYmZOVHFNRzlabDlwR2Y1Zm9mLVhlZXVFSTZ0aXhneXBPcjVMeGNmWWg5aTN2OXV3Z2JieHpoQUZLNFlLbjFUczVBN3RSZFNJUHpFRHNJcFVkMnpoTHhSZF9tbWhaajhQa0ZqeFk?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Países Bajos pedirá a Trump frenar proyecto de ley sobre exportación de chips en Estados Unidos La Nación Costa Rica",
+   "date": "2026-12-13T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "25450e1c9315d6f6",
+   "first_seen": "2026-12-17T00:01:53+00:00",
+   "topics": [
+    "Semiconductores"
    ],
    "score": 1,
    "highlight": false
@@ -1325,6 +1360,21 @@
    "query": "Costa Rica wildlife rescue",
    "id": "0789fddcd8d4dc91",
    "first_seen": "2026-12-11T09:13:31+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Noviembre dejó 60 récords de calor en Costa Rica y diciembre ya supera marcas históricas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNk5YUWF3VzJma2ItSHJfOHJ4YjBqOFYtczBvM3N3UkxBX0FudWt3WHVDZXdwODVvUUtMMFdodU1IMDhMOUJFYzVfeEd0VVk0WEplemdTdVFWa1ZYelM2SXpwWE9BY21Jd1RMc1Q1OVdnV211Vk9xRUZXRWc3YUZ1ZzBQSzNUM0R2a2kwNDR3UFd4aURQSU1pZUUwc2I1OFFtN3h4Mzc3ZkFBc0l2YVF2TQ?oc=5",
+   "source": "El Observador CR",
+   "summary": "Noviembre dejó 60 récords de calor en Costa Rica y diciembre ya supera marcas históricas El Observador CR",
+   "date": "2026-12-04T06:02:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "56357c5e4fd865f7",
+   "first_seen": "2026-12-17T00:01:53+00:00",
    "topics": [],
    "score": 2,
    "highlight": true
