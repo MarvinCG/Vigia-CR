@@ -1,16 +1,112 @@
 {
- "updated": "2026-12-17T12:57:19+00:00",
- "count": 124,
+ "updated": "2026-12-17T22:01:22+00:00",
+ "count": 130,
  "by_category": {
-  "felices": 55,
-  "ia": 69
+  "felices": 57,
+  "ia": 73
  },
  "by_lang": {
-  "es": 73,
-  "en": 47,
-  "de": 4
+  "es": 74,
+  "en": 51,
+  "de": 5
  },
  "items": [
+  {
+   "title": "El CPIC analiza el informe del BID y propone condiciones para que la IA aumente la productividad en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2J2UUZrNVY0VmZXT0ZGc2xGdV9jOUl5dUpCY0Fydk1RblUwMlBWMkxwZW53SnphcS0zdzdnTExQRGtTOGlSY2E4ZksyUXQ5QThtLWZaYndUQ1ZWT25RODNPbzlieUdES1FPcjdNdWgzY0UwaFFjM2pGZVh0dVVfYlFJekk0QUdHWGNuaUtVVEZRM05wa0ROS0daaEVhYVJ1Q0F5eVM0TlFleVhMWXVvUGhwWmI2Umo5SUdUWDFvWnpMLVFJNm9tdzRzMA?oc=5",
+   "source": "DPL News",
+   "summary": "El CPIC analiza el informe del BID y propone condiciones para que la IA aumente la productividad en Costa Rica DPL News",
+   "date": "2026-12-17T20:11:21+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "4fe5a826e75761ab",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "IBM Lays Off 230 Employees in Costa Rica, Cuts 150 Jobs in Workforce Management",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNEo2YnRtMGNOUGllMC0zZDNpeUt2RVhadkdtSG9WMW0wSmtkdF9CakJ3Y0ZZNXhpRlJiZXppREdvZXVDcUNGVjNZeGtCTzBDYWJqS3NiaC03Z2cydEQ4YURsUS1CY3B6WWRqTmU3SENlc3ktYlVDQlotZi1zY0oyaXZmZTVPdGs0MEltYjNmOFFEa3NHYUhkcFZfUVZ0d19WUGc?oc=5",
+   "source": "TechStory",
+   "summary": "IBM Lays Off 230 Employees in Costa Rica, Cuts 150 Jobs in Workforce Management TechStory",
+   "date": "2026-12-17T18:26:09+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica tech startup",
+   "id": "7344face0f964cb8",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica Gives U.S. Deportees Another Year to Live and Work Legally",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CUjJaWVh0VGR5TjNTRUFOS3BsTTE0Q1B3U09XdUdFdWl6R0NiREZaVjFXYWtjUWE4RmlwU1pzSVZkZVluOUlPY3FYMVZhYUU1djFNVEUwbkI3UUlaaW1scnpFMjhRRnJiVmlBdFRlbXU5QzNOREJlbkJYeHk?oc=5",
+   "source": "The Tico Times",
+   "summary": "Costa Rica Gives U.S. Deportees Another Year to Live and Work Legally The Tico Times",
+   "date": "2026-12-17T17:30:25+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "ececd222163de732",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [
+    "Deporte"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Illegal Wildlife Possession Drives Half of Rescue Admissions",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGJ1ZEY0M0I5cVNmUkYyeUs3MlV5V3kxcGtJYTVkanFkUHJxS0pXbVgtTTg0T0lyWUI0V1hja0owaTZpcFUweHQxYkFKdUVLOENEMmViMGdJbTU1S285Nkl0WWp2dk9KUUd3QWVyN0N0Z2RyZ0VmZGNWc1M1NEZHaEE0bVV6UEM3UEhLYjFn?oc=5",
+   "source": "The Tico Times",
+   "summary": "Illegal Wildlife Possession Drives Half of Rescue Admissions The Tico Times",
+   "date": "2026-12-17T17:07:24+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "b7927cc12b2e46be",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica verschärft Regeln gegen Bestechung ausländischer Amtsträger, doch die Durchsetzung bleibt begrenzt",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU085LUxyd3djandKWVJ1bER2VGx6MkcwMmFUeTFuOC14Y3FPRUthUFlhek81SDExdU01MmVxVmlWRklSM08tU1IwcEdiS0dYam5oRmZEamJ5Z0hXaTRvZW1JMmJiVGNMVFR5MC1UOVplel9oLTlwNENSZEtpcDdfNS1nVnVCSDZpcTd3Tlo1OWJXRHVlRHl3M0x2ejFhaE0?oc=5",
+   "source": "Traders Union",
+   "summary": "Costa Rica verschärft Regeln gegen Bestechung ausländischer Amtsträger, doch die Durchsetzung bleibt begrenzt Traders Union",
+   "date": "2026-12-17T16:28:12+00:00",
+   "category": "ia",
+   "lang": "de",
+   "query": "Costa Rica künstliche Intelligenz",
+   "id": "6288927a688d3da0",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+   "source": "Firstpost",
+   "summary": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office? Firstpost",
+   "date": "2026-12-17T13:36:14+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "3bd0cde0c80e382d",
+   "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
