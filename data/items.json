@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-18T05:15:49+00:00",
- "count": 134,
+ "updated": "2026-12-18T12:39:02+00:00",
+ "count": 135,
  "by_category": {
-  "felices": 59,
+  "felices": 60,
   "ia": 75
  },
  "by_lang": {
-  "es": 76,
+  "es": 77,
   "en": 53,
   "de": 5
  },
  "items": [
+  {
+   "title": "Costa Rica recibió un 5,9% menos de turistas en noviembre de 2026",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnRXN0hjN3ZKTjJtS0RaajI1bXpIMHFFZW5UcnVlRUotVjJubVBTU2xGMHdSOU9BY05wTkV1YWR6MkNYT19SMkVrWGxIUjFCSWZPaEhGaDNFamF3TWpQS0toVEF5emNfV0FmVmpNUEpUT1NHalRwbWwydVZKSDlhUnBXSUl2RmtHdWZKLW9YV2c4Vkk0RW5CNzB0TFJlaWVqTVpOeg?oc=5",
+   "source": "Semanario Universidad",
+   "summary": "Costa Rica recibió un 5,9% menos de turistas en noviembre de 2026 Semanario Universidad",
+   "date": "2026-12-18T12:00:44+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "f36ba66244459989",
+   "first_seen": "2026-12-18T12:39:02+00:00",
+   "topics": [
+    "Educación",
+    "Turismo"
+   ],
+   "score": 2,
+   "highlight": false
+  },
   {
    "title": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
