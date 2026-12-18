@@ -1,16 +1,48 @@
 {
- "updated": "2026-12-17T22:01:22+00:00",
- "count": 130,
+ "updated": "2026-12-18T05:15:49+00:00",
+ "count": 134,
  "by_category": {
-  "felices": 57,
-  "ia": 73
+  "felices": 59,
+  "ia": 75
  },
  "by_lang": {
-  "es": 74,
-  "en": 51,
+  "es": 76,
+  "en": 53,
   "de": 5
  },
  "items": [
+  {
+   "title": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
+   "source": "BigGo Finance",
+   "summary": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts BigGo Finance",
+   "date": "2026-12-18T04:05:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "77c03cda6e2f65fe",
+   "first_seen": "2026-12-18T05:15:49+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Buenas noticias viajeros: MOPT pausará obras en rutas a Puntarenas, Guanacaste y zona sur para agilizar el paso a playas",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTTFGNTVKc1Y4NEh3TnZiUWt6NWtiVTZwbUdIeWlKNG9MY3pjY1NDb3QtbS1WajRSYVFCWVJrX1FLdHdkVTlKb2FFd0FpaXlkWEFnYzNRWGlxM0g3WTdYa1VXUDM2aWFwSVh5UFdHOGFpWW9NbnpiUEZGN0NreFVCekh4S1NCckg1Z1BodHlmWDczNnMybXdWWXRVRmRsYTF1MVBueXdORE1rcG9VdXNiNA?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Buenas noticias viajeros: MOPT pausará obras en rutas a Puntarenas, Guanacaste y zona sur para agilizar el paso a playas La Nación Costa Rica",
+   "date": "2026-12-18T00:26:52+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "e5b47b24729a206d",
+   "first_seen": "2026-12-18T05:15:49+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
   {
    "title": "El CPIC analiza el informe del BID y propone condiciones para que la IA aumente la productividad en Costa Rica",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPa2J2UUZrNVY0VmZXT0ZGc2xGdV9jOUl5dUpCY0Fydk1RblUwMlBWMkxwZW53SnphcS0zdzdnTExQRGtTOGlSY2E4ZksyUXQ5QThtLWZaYndUQ1ZWT25RODNPbzlieUdES1FPcjdNdWgzY0UwaFFjM2pGZVh0dVVfYlFJekk0QUdHWGNuaUtVVEZRM05wa0ROS0daaEVhYVJ1Q0F5eVM0TlFleVhMWXVvUGhwWmI2Umo5SUdUWDFvWnpMLVFJNm9tdzRzMA?oc=5",
@@ -27,6 +59,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Mauricio Porras, impulsor de iniciativas climáticas, es el nuevo embajador de esencial COSTA RICA",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORkFUWHpENnVVV2NjUURGdWl6c2hWU3pJWnZ1M0Q4STdQOWpvNUE4REFUWW5CUWNsUFNBSEVzUnpFQVZlanB4UnJqOE84ZmhvSXBhQmpBcVpKa3l2VnE0VDB1ajByeGJBX1czSUdSMWJsbmwxRTFnT1FqLVp5VzY3eHdna1JUWnYxekRPaVJuTXp5MHBjV0NaVnZ4RzRJeXRaNzN6VHZqU0hBVzQzaFUyWHUzYVZFSmx6Vk1ORHh1OA?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Mauricio Porras, impulsor de iniciativas climáticas, es el nuevo embajador de esencial COSTA RICA Delfino.cr",
+   "date": "2026-12-17T19:31:05+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "ae6214fc06335afc",
+   "first_seen": "2026-12-18T05:15:49+00:00",
+   "topics": [],
+   "score": 4,
+   "highlight": true
   },
   {
    "title": "IBM Lays Off 230 Employees in Costa Rica, Cuts 150 Jobs in Workforce Management",
@@ -103,6 +150,21 @@
    "query": "Costa Rica AI",
    "id": "3bd0cde0c80e382d",
    "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Purdue brings Indiana’s workforce development expertise to Costa Rica’s growing high-tech industries",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjNFM193SjZSM195SGhrbWZjbThoWmlwUFBsUE5zZ1dScGVTcHZENm9GRHpYcVViQmFhUEFFRkU2bmxBeEZySWZVXzNoRi0tZ25YbDRzSFR0T0hKcWtHYk50dklZdVd3S0RKN1pPV0tHZDZHUnNVSkR1RFo2X1hTT3Y0QU9CbXRubFZNa1N0UmhKXzZ1UEpqenk0RjRvWEtpVHdEcnBJYUdtV0dyZUR2Rk91WlFIYjZ4NTlZNkVsOUU2UQ?oc=5",
+   "source": "Purdue Polytechnic",
+   "summary": "Purdue brings Indiana’s workforce development expertise to Costa Rica’s growing high-tech industries Purdue Polytechnic",
+   "date": "2026-12-17T13:33:17+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "246e8d3fcb3548a8",
+   "first_seen": "2026-12-18T05:15:49+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
