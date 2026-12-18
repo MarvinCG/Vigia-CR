@@ -1,16 +1,80 @@
 {
- "updated": "2026-12-18T12:39:02+00:00",
- "count": 135,
+ "updated": "2026-12-18T21:56:17+00:00",
+ "count": 140,
  "by_category": {
-  "felices": 60,
-  "ia": 75
+  "felices": 61,
+  "ia": 79
  },
  "by_lang": {
-  "es": 77,
-  "en": 53,
+  "es": 79,
+  "en": 56,
   "de": 5
  },
  "items": [
+  {
+   "title": "Costa Rica impulsa uso de la inteligencia artificial en salud para mejorar la atención de pacientes",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWV9lMXVlQTVNSHVOd19oSHpnZVFoUHlFZjBZM3NGcXNua0dfUFFqcnNNT2ZLNHpwT2t3dmVWN0xnTTVuRFhyc3BySExyclhEcDNtUEhMekNpNzVJeVNmdE9qTlV1MXJMeER1NWpBZjVRNjh2Mk1MUHdpR2F2UVViZ09jenlzV3RYMVc2ZGdZQXZDMl96ejU0cEh6ZHFWeWZFX3BaMWtkRkplVXNrNHpsM21ZLWRfU1hreG1hLURhZmoyZGs?oc=5",
+   "source": "Revista SUMMA",
+   "summary": "Costa Rica impulsa uso de la inteligencia artificial en salud para mejorar la atención de pacientes Revista SUMMA",
+   "date": "2026-12-18T21:42:49+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "80609a264ec3297c",
+   "first_seen": "2026-12-18T21:56:17+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 5,
+   "highlight": true
+  },
+  {
+   "title": "Empresas de servicios de alta tecnología anticipan más despidos y traslado de operaciones fuera de Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHJ0TWxqN2FVVEFTY00yNHVqZFdPVjhPc205ZDdhcDRSUjlHbkM0YkFFczd1a0JkMERuTE45R2VaUmlUeGlCVVdfMnpKLXEyNC1oaHFXa0w4bnFERFNuNXhWWC1MYkNtekF6QVJIVTdsVlBJM1U1VXc2YW11TmExUEhSWUJSbTh1Q01pMHJEYk9wMnJCZ3JiaHRoQmJhT2I2U0JrWnRIdGd1U3B4NzFzQ09oNndKeWpoN2NaQUhvQ0xubnFLYm03UzV3?oc=5",
+   "source": "DPL News",
+   "summary": "Empresas de servicios de alta tecnología anticipan más despidos y traslado de operaciones fuera de Costa Rica DPL News",
+   "date": "2026-12-18T20:01:13+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "75f649bf09fc048e",
+   "first_seen": "2026-12-18T21:56:17+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "From Ridge to Reef: Shaping Costa Rica’s Wildlife Corridors With Planet Data",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGVrZV93YnpVNmRZWXFTRWJ1YnhaRTZPTlVvSTU2dlh0Q1NZbmZvOVh2aTM1TFNmNWJjTzA0UEVCS2VkMllzVUsxZU54LWIyOVVMelBUYXJlS3NhZk5ySGhERHZfakJtdEJqZnRyN0g4ajVQSjdLSTQ0a05EZVNJaDcxdzR4d2ZVZk8xWmFiR2R6SUlXYlRqVmxXTGN3Vko2T2w3RVREcHA?oc=5",
+   "source": "Planet Labs",
+   "summary": "From Ridge to Reef: Shaping Costa Rica’s Wildlife Corridors With Planet Data Planet Labs",
+   "date": "2026-12-18T17:18:52+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "30b746e082642fd5",
+   "first_seen": "2026-12-18T21:56:17+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "IBM Lays Off 230 Costa Rica Workers in 10-Minute Call as Staff Report India Shift, Some With 15 Years' Service",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0pYRTdLRV9hVVNoMTIyNU1MN01HaDIxZ2lXb0dKbGJDN1VSM09PejdoYTJIa1B3aVlxYUhMWXltN0VhaUctaWd1S3ZzU09oZ3RVbVpvdkIzZDFSbE1ndkZTbE9GTHB4MVdKMTNtb2Q3ejhwV2x6SU5FUDhvc2R0NFpwZnFraU1oSW5feA?oc=5",
+   "source": "www.techtimes.co.uk",
+   "summary": "IBM Lays Off 230 Costa Rica Workers in 10-Minute Call as Staff Report India Shift, Some With 15 Years' Service www.techtimes.co.uk",
+   "date": "2026-12-18T13:05:08+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "c340dea4e384af6c",
+   "first_seen": "2026-12-18T21:56:17+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Costa Rica recibió un 5,9% menos de turistas en noviembre de 2026",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbnRXN0hjN3ZKTjJtS0RaajI1bXpIMHFFZW5UcnVlRUotVjJubVBTU2xGMHdSOU9BY05wTkV1YWR6MkNYT19SMkVrWGxIUjFCSWZPaEhGaDNFamF3TWpQS0toVEF5emNfV0FmVmpNUEpUT1NHalRwbWwydVZKSDlhUnBXSUl2RmtHdWZKLW9YV2c4Vkk0RW5CNzB0TFJlaWVqTVpOeg?oc=5",
@@ -77,6 +141,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "[Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanlNY25tcmwwdnlORjlWWGhTNU4zSEJDOHB4UjNodWhUZG9wT0JKSkY1VUtlY3M3bS1hYWEySjM5NWJ6dnc2bDVGWWRfS3Q0LV9NMlVPdUJkeTVWXzZ4YjhwR2hTTjF1Y2oyMDRLLU15Z1d6VlhOZEpR?oc=5",
+   "source": "Upgraded Points",
+   "summary": "[Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points Upgraded Points",
+   "date": "2026-12-17T19:32:10+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "4b2659d8d2e7bd3b",
+   "first_seen": "2026-12-18T21:56:17+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Mauricio Porras, impulsor de iniciativas climáticas, es el nuevo embajador de esencial COSTA RICA",
