@@ -1,16 +1,31 @@
 {
- "updated": "2026-12-19T11:58:45+00:00",
- "count": 142,
+ "updated": "2026-12-19T16:59:42+00:00",
+ "count": 143,
  "by_category": {
   "felices": 61,
-  "ia": 81
+  "ia": 82
  },
  "by_lang": {
   "es": 80,
   "en": 57,
-  "de": 5
+  "de": 6
  },
  "items": [
+  {
+   "title": "Altstadt von San José zeigt Weihnachtsmarkt bis 20. Dezember",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVNGWXkwakR4cDRNaWpuRkFYNnZaZ1dwR0s5Rkd6d1AyclpzZ2VXU3VfSGpYQWs2clh5RHZ3TGoyZXIyM3hkZV9sTnJGelRmUkRhX1RJaXljV3VfTWJleGZaVmxZNFZ0dWotT29ENHZtV19lUEQ2OTVDUlFFUHd5UzMwZUFpaUx3RzdRSmpqRGhNWFNnNXhjV01LQjdIZHBPRWpac1lXdjBRRVRBNjJERWNEdDc?oc=5",
+   "source": "AD HOC NEWS",
+   "summary": "Altstadt von San José zeigt Weihnachtsmarkt bis 20. Dezember AD HOC NEWS",
+   "date": "2026-12-19T16:16:44+00:00",
+   "category": "ia",
+   "lang": "de",
+   "query": "Costa Rica künstliche Intelligenz",
+   "id": "ddc3d6aece932074",
+   "first_seen": "2026-12-19T16:59:42+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Aeropuerto de Costa Rica estrena experiencia inmersiva",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3lmeTJEbkJxdFpHV1cxS1dKY1VyRG5KbDE1X2VaU3h0YjVGSFNTLThJcC01X1V1dzZ0UXdxVll1M1IwaEVQRFppc1l1RGZlbEhxYnZwem1xcWFrOGlETjNiY2VBM0JqaHJCNmlOZ0FlUld2U21ISmxDdy15MU5HeXhuS2dHSTRG?oc=5",
