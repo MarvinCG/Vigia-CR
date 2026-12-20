@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-20T17:18:00+00:00",
- "count": 147,
+ "updated": "2026-12-20T21:33:15+00:00",
+ "count": 148,
  "by_category": {
   "felices": 62,
-  "ia": 85
+  "ia": 86
  },
  "by_lang": {
-  "es": 82,
+  "es": 83,
   "en": 59,
   "de": 6
  },
  "items": [
+  {
+   "title": "Inteligencia artificial busca reducir listas de espera y mejorar la atención de pacientes en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGYtRHNFTDR0TUllZWlRNFlqc1ZNcHNyZEJ4bFc5QmQ5dkh5OU5FVUlYUlJCUmptdjlrVkI5cDJoQVJSVnZ3VmhDUmhOLU5vT0lYM1h0UUQ4TFgyWFYySnVUa0ZNUnpIa1dDajNaMGdzUEZDRGxiQkdPcEdtSHV4U2ZFYlhnZS1qQkJIeElLTkhIcWV0bFd0T3diNmRRSWpBam9HeWR1WXRHUEFDbEh6NUZZamRYNktCd28yY0I2MWU5eWlCWkFpU3EtcFQ?oc=5",
+   "source": "Periódico La República (Costa Rica)",
+   "summary": "Inteligencia artificial busca reducir listas de espera y mejorar la atención de pacientes en Costa Rica Periódico La República (Costa Rica)",
+   "date": "2026-12-20T17:23:47+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "52103f9a50853158",
+   "first_seen": "2026-12-20T21:33:15+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 3,
+   "highlight": true
+  },
   {
    "title": "Costa Rica Tourism Records Fourth Consecutive Monthly Drop",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TejM3U0xidTd2Uk1QVTJEMXByYVdwbWJVMFBId1BnekIwOE94cEdEeHI1enBWYW5nWW1COHo1bVFrekNpb3pWYnBLejRGRy1Td2hrSFhIc0lVcUpZNDBKdW5PWFdwVnlTZnZlVFloVm93OUZ5dE5DaWtPT2RLX2M?oc=5",
