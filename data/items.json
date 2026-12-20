@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-20T04:54:59+00:00",
- "count": 145,
+ "updated": "2026-12-20T12:07:55+00:00",
+ "count": 147,
  "by_category": {
-  "felices": 61,
-  "ia": 84
+  "felices": 62,
+  "ia": 85
  },
  "by_lang": {
   "es": 82,
-  "en": 57,
+  "en": 59,
   "de": 6
  },
  "items": [
+  {
+   "title": "Costa Rica Tourism Records Fourth Consecutive Monthly Drop",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TejM3U0xidTd2Uk1QVTJEMXByYVdwbWJVMFBId1BnekIwOE94cEdEeHI1enBWYW5nWW1COHo1bVFrekNpb3pWYnBLejRGRy1Td2hrSFhIc0lVcUpZNDBKdW5PWFdwVnlTZnZlVFloVm93OUZ5dE5DaWtPT2RLX2M?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "Costa Rica Tourism Records Fourth Consecutive Monthly Drop The Costa Rica News",
+   "date": "2026-12-20T04:40:20+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "c996d3617665837c",
+   "first_seen": "2026-12-20T12:07:55+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 3,
+   "highlight": true
+  },
   {
    "title": "Inteligencia artificial incrementa el riesgo de estafas durante las compras navideñas: 10 recomendaciones que los costarricenses deben saber para evitar caer en fraudes",
    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUnZGRzlqTXJaLUU0c0RRbUMwZm1NNVg1eW5IaW41OWd3Q1lnZnlUSzNvd1dTOUZXZmZmaVNPZTRGeGc4TEJXSGI5WkdHLTJtSWg4ampxeDN1QzZZV3NtbTZzZGkxZmFxdy04TGdGUWV2OG9zSW11aFY4NzZibVRhZW5kcnFVdmVILURQTFBRRUdlcnREMnRyLWxRQnhJTHpHUU1aR2pRUE5SQ2hudjhvMUxIZEYzSjhDZTV1ejVpakpSSno1ejNnY2dfYkVsbHdVbHJwTmdSV1h5QmtJaUY2ZDU2d3NSazhSQkxKN0FwZVk5RTQycGhxbndkeXNpeFhJU1RGR0o3WjVjSE83SW1ER2RSaEJDQ0dLVWs1VF9oX0hvbW9BOVlGUWJmZE1Icng4YTEtUlZnVVFFd9IB1AJBVV95cUxNVmdpTHBRZmtUb2JtNXNmNVJhcW5VdVpXX3Z6dnJ2dVNUYklJcjFydUkxQVFPR3Ywbzc5Y0h3UWNNdlhpV2hpTGhfQkEybzJjc01BdC0wXzkzQVo2V04wMmJ5WUJ0c1BKWi1lMGtib0hIakotUW1OZVZIYmlYQTJPOGVDWnBweS0yQXRqSUJickZteTlNYXQ4N3h1UW1OdERvRTVVTVdiYUgtYmh3Mzhfd3pmRzJZQ3Frd2JjX1pIdkY4Wm9pM1M3bzBGeUJYMkl6bjN0MUpra3ZwT2RiSmpEWTFUOTBXMUtVMWE4cWFTLUZQa1pSZGE3U1NXVUt4dHJ4cVFFazVpREdOcHM4VnNfYVpEMm9EcnVSXzJGWUpTQTkyeWprYmpBbHZidlhTRUw4RGI4N01MT2lUcTFNQk0zLXhPbzl3Q3dDSXQxMlEtMDlSSGlT?oc=5",
@@ -39,6 +56,21 @@
    "query": "Costa Rica künstliche Intelligenz",
    "id": "ddc3d6aece932074",
    "first_seen": "2026-12-19T16:59:42+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "5 reasons why adventure travel in Costa Rica is a bucket list experience",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW5XaVBSUV9oSGtKMUJVUTctVFdkbDRzTzJQR0VpejUxVTgyaU03YTVkV2IzbWZHVm5DWXpOZjlBYjFnOUtmU2NRMk80QlZuUXlaX0tiREtESzhVSURERnU1ZGcxRzNxYkp0TElZR2FScUVXYzhSU0xKY1EwYkhsdmNtdV9pRXY4Z2l2ajJuU0UxQVVUcjA4WlZRS1FQckR5emJ5eVI4VEViazFPTnpqUHBEclpHcDVxWWhn?oc=5",
+   "source": "Arizona Daily Star",
+   "summary": "5 reasons why adventure travel in Costa Rica is a bucket list experience Arizona Daily Star",
+   "date": "2026-12-19T07:14:05+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "d707b8faabd1eec6",
+   "first_seen": "2026-12-20T12:07:55+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
