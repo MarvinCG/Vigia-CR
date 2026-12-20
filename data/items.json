@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-19T21:14:09+00:00",
- "count": 144,
+ "updated": "2026-12-20T04:54:59+00:00",
+ "count": 145,
  "by_category": {
   "felices": 61,
-  "ia": 83
+  "ia": 84
  },
  "by_lang": {
-  "es": 81,
+  "es": 82,
   "en": 57,
   "de": 6
  },
@@ -405,6 +405,24 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "La Universidad de Costa Rica revela radiografía sobre el uso de inteligencia artificial en estudiantes de último año",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNTkozYXlFU0lfVjhmRUYwTVdOT2sydkIwT1pPV3FnTHJyLVhtQjZvNmhiSDdFeFg1a0xjelJ1ZmhENkV5NUgzN1I3NkZwZjhTVUY1VmZLS1FFZ2lrR1dhNHdUaXVDTWpoNkMwSk9vUDhLNUhzOHJsQzc0LTMwVzNPTzFMSUZwYTkydDlxWWJxVDM1QmFPcFowQTk0eDd0bkhISUdtelBQYXBVczNFOG9rR3hVVF9lZGlXX3RibTl4NjFCVDQ5eFBmVWtob2h5OUZybzdmMjRXbFhSNnRXVmtqeThidDhxOEZGVjhrRU91dVAxRE5HdWc?oc=5",
+   "source": "Universidad de Costa Rica",
+   "summary": "La Universidad de Costa Rica revela radiografía sobre el uso de inteligencia artificial en estudiantes de último año Universidad de Costa Rica",
+   "date": "2026-12-16T18:04:38+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "2f287d0f2d3cad3d",
+   "first_seen": "2026-12-20T04:54:59+00:00",
+   "topics": [
+    "Educación",
+    "IA"
+   ],
+   "score": 2,
+   "highlight": false
   },
   {
    "title": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas",
