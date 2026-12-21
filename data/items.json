@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21T05:32:57+00:00",
- "count": 149,
+ "updated": "2026-12-21T15:07:42+00:00",
+ "count": 150,
  "by_category": {
   "felices": 62,
-  "ia": 87
+  "ia": 88
  },
  "by_lang": {
   "es": 83,
-  "en": 60,
+  "en": 61,
   "de": 6
  },
  "items": [
@@ -75,6 +75,23 @@
    "first_seen": "2026-12-19T16:59:42+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "IBM Costa Rica job cuts raise questions about AI, India transfers and its global workforce strategy",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMzVOSnNSS1BUUEtQMDBCeWhKTHZxc3U0RHdHVTV5UTRRc0ZrSXp3Sk81cS1ORTdHNTBpdDc1dnRTb1Yzd2NpZU9Zd2FEemFzX0xialJrQjljTlJmUVNOR0hZN2V6Z1phMmg4X19lMFdDRVBEb25mNFd5dTJkek42OXVQVjB2MWZlQ1NPcmF4a2U2Z0QtZmpHR3RrVGxXbzhHN2fSAaIBQVVfeXFMUDM1TkpzUktQVFBLUDAwQnloSkx2cXN1NER3R1U1eVE0UXNGa0l6d0pPNXEtTkU3RzUwaXQ3NXZ0U29WM3djaWVPWXdhRHphc19MYmpSa0I5Y05SZlFTTkdIWTdlemdaYTJoOF9fZTBXQ0VQRG9uZjRXeXUyZHpONjl1UFYwdjFmZUNTT3JheGtlNmdELWZqR0d0a1RsV284Rzdn?oc=5",
+   "source": "DQ",
+   "summary": "IBM Costa Rica job cuts raise questions about AI, India transfers and its global workforce strategy DQ",
+   "date": "2026-12-19T09:09:34+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "33b02e3167a1babe",
+   "first_seen": "2026-12-21T15:07:42+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
