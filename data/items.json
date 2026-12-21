@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T21:33:15+00:00",
- "count": 148,
+ "updated": "2026-12-21T05:32:57+00:00",
+ "count": 149,
  "by_category": {
   "felices": 62,
-  "ia": 86
+  "ia": 87
  },
  "by_lang": {
   "es": 83,
-  "en": 59,
+  "en": 60,
   "de": 6
  },
  "items": [
@@ -418,6 +418,21 @@
    "query": "Costa Rica artificial intelligence",
    "id": "915306e7b3fa68e2",
    "first_seen": "2026-12-17T12:57:19+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood’s Next Hot Spot",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNekg3Znh3cTJIVGhSUnJ5QnZwaXNLZFN2c2V6bVVqaUZDVkJoZS0zYUtzQ0xITGllQkpqSUlicFBQTmlPU1lJbDBVajlIamROUTNTaE1YTWJDa19jN29FN1ptVFNJSC11SlJjRzRxVnQ0cnFLOUNmWDZzZm45VVUwX2VOMDEydndOTml4bkw0VzM5UzNfazdfLVQyY0pFZXgtaWo5V1l4bllLajVSXzQ1REo0MWMxdFB0NjZQckhndGtTUQ?oc=5",
+   "source": "The Hollywood Reporter",
+   "summary": "This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood’s Next Hot Spot The Hollywood Reporter",
+   "date": "2026-12-17T05:59:46+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "e76eabe6e9280ce9",
+   "first_seen": "2026-12-21T05:32:57+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
