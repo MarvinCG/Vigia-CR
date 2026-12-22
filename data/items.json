@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-22T00:30:02+00:00",
- "count": 151,
+ "updated": "2026-12-22T13:55:54+00:00",
+ "count": 157,
  "by_category": {
-  "felices": 63,
-  "ia": 88
+  "felices": 65,
+  "ia": 92
  },
  "by_lang": {
-  "es": 84,
-  "en": 61,
+  "es": 87,
+  "en": 64,
   "de": 6
  },
  "items": [
+  {
+   "title": "Costa Rica integrates sustainability into its meetings tourism proposal",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDlKZnhXbEdqa1RsQk1Gc2JVTjYydEgyMzRLaWEyd2V1d2NxTk1MSkVBV1hDQ1VEYlpLdTN0clVyTFJHWW5Ta1FJTUVVNDkya2hNdGduWk5iOVdKUEw2ZWRrcXk0eThtR2gzemFIVmtlUlFWQzZYdGFhbVl0MFN3LUtZVEIyYVJRV084QWZGdnBTaUpablpvcWxqQ0hiaWRyMG1UdXVKRkUzUm9WcWc3Sm56MDNhVjQ?oc=5",
+   "source": "Travel2Latam",
+   "summary": "Costa Rica integrates sustainability into its meetings tourism proposal Travel2Latam",
+   "date": "2026-12-22T13:15:38+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "c2cc3bd3d81a37a1",
+   "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 1,
+   "highlight": false
+  },
   {
    "title": "Gordo Navideño 2026 en Costa Rica: estos son los números ganadores y las comunidades donde se repartieron los premios millonarios",
    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQzQ3eVU2LTNBa0NhUWVSa0hTMlp3ZHgxTHR2WDByZGoxZXd6eEI2LWZpQTBwNkZJTVdKSjZWN2V4V0hDdHpERUV4U2ltQVdPYXZCY0hlUlZrdnFHVEREM3VZX0xDNGl5bm1sMi1BTk1VZXhsb080ci1hN19UOTFmT0drdjNNdUpVRlRhUndzM29VcHI4MnNWWHVHaGpqODF3ekZVellPM3Q5ei0zZEJPcWxmemxWc0xOdVIyaWozTW9wVVU0NnF2VE9QQ19LMnc3ZFRCN3dtS29JT21sWXppMFM2SGt3eDRRSVowLVk1eVJkZkVVQmo1X2lMc1lTaWtPaEQ4UUV30gGgAkFVX3lxTE9ic2ZCZDdVeTc5bnVUbHNpaWxLMVdCaWZXQjVsWHNNMVgwb09DSGtzcjI1YzByUV8tTmdTTmx4Zm83Q2JoWk05c3paZXoyYXVyZncwZDBGY3FqTkp0LTBJOFNaYVZBbnh2eUpmY3BYWGNyOUhMUzE3WUxDYk1reV8yN2ttYmpEYW13Z21VUllQckJPLWJ4VEdIaVFLb0hFTzBCMjJvS0lITE5nMlU0SlRnNEJfRi1GVXF2SmpQVmZSS1lsTm5YUVhZNk51WjNCdk45dHBtbmJHcjc0OERIZEU0Rm5HUHRFV0JVQzlWLUlWUnV1Q2tXZlAyTVlkQnBOa1JKQklFX1ZGenBSVS15b2xSU3F6MDlFYnhIR3EwS3Y4Wg?oc=5",
@@ -42,6 +59,23 @@
    ],
    "score": 3,
    "highlight": true
+  },
+  {
+   "title": "China amenaza con ‘medidas contundentes’ en respuesta a restricciones de Estados Unidos sobre chips",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSklINXVCUUJQRHVYQTk0SHQ0WWxLR2lOSXNDQjYyVEFjYkdPc0c5bkhjSGdmenA0WXdpX0M5MkNicnNNaWNhZlVOY3lwQlEzQ2FkSjk0Y25KaUVPVmltMWdtQjgxNjNiQ2JpT1NJWVJyS3FLc3F0cHhTbmJJRVZFd2h5eEMxbGtYU1dneDFfOHZrSjZMRVNZTThNeFl5NEVCeHE2VmpJcHRabzA?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "China amenaza con ‘medidas contundentes’ en respuesta a restricciones de Estados Unidos sobre chips La Nación Costa Rica",
+   "date": "2026-12-20T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "3693a05896762866",
+   "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [
+    "Semiconductores"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Costa Rica Tourism Records Fourth Consecutive Monthly Drop",
@@ -187,6 +221,21 @@
    "highlight": false
   },
   {
+   "title": "CAF aprueba 220 millones de dólares para inversión vial y eléctrica en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOTZ3VTBGaUhVbWEtQ3l0QUE3aFZyZEJnVk9QQ0hyX1JSNUhxYjVsMnplYnh6UDdmV0JqcldoNU8wMGpQd3dpbWRWT3ptcTFGZVhsYWlvUWhST3NIYnA1YUxLMnVObVVjaUo1dW4zM19MVzlIUnJmajc4SE1WTjdTekZ0cGttVGZISG1MZXVhSjlSNmNMQ1RUdTdlSFJGQlpoUjVUUHNBWGxNOHJITlpKR3dNUXFMSG1oZHJlc0x1R0FMd2RDYXNiZTFiQjFia1XSAeoBQVVfeXFMUGlfWUE3WWh2TXY1MzNYRkl2T21jdDdER2VIY0NCVjZmTzhWOGM5czl3M1g0a2JubTEtV2VrbnZEbGRXdEE3eTBHYWNBeVIzMFNwejVVMHJzOGI4b2ZSc0lkZHA1Z2ZJS0l6SUlyc2ZnQmlyZkhWeVpMWlRMS1dIc1I4VjVScnF5V2g4dERlZkZrbXVwdVplZWh4eWNuVmU1LVJUaGpoYzZydlNoZlpTVUZ3dVF6Zkh0QzI1cGJoenNYdUFqd3hTSFNLNTVPQjV1Z3NuLTdaTHBEUXhkdVhBSVE4eVFfOG1jQ0RB?oc=5",
+   "source": "Infobae",
+   "summary": "CAF aprueba 220 millones de dólares para inversión vial y eléctrica en Costa Rica Infobae",
+   "date": "2026-12-18T19:17:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "ac90643dbb97980a",
+   "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
    "title": "From Ridge to Reef: Shaping Costa Rica’s Wildlife Corridors With Planet Data",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdGVrZV93YnpVNmRZWXFTRWJ1YnhaRTZPTlVvSTU2dlh0Q1NZbmZvOVh2aTM1TFNmNWJjTzA0UEVCS2VkMllzVUsxZU54LWIyOVVMelBUYXJlS3NhZk5ySGhERHZfakJtdEJqZnRyN0g4ajVQSjdLSTQ0a05EZVNJaDcxdzR4d2ZVZk8xWmFiR2R6SUlXYlRqVmxXTGN3Vko2T2w3RVREcHA?oc=5",
    "source": "Planet Labs",
@@ -249,6 +298,23 @@
    "first_seen": "2026-12-18T05:15:49+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Rangers Seize Sea Turtle Eggs Inside Manuel Antonio National Park",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xeFlJMGlGUHc5R3lYdHQwRnpHLW5OcUhNUHRpU1ZBOEFtdTY2b0l0ZnRqS3NySVlXb014UE04dGVwZ3hCNVZTY2U1SmphQ3FET2d6RU9sNVpUYUxQNXNBcFRlTjJaSjNzbnl2NDRRQmtyU1pkRlFqU2VB?oc=5",
+   "source": "The Tico Times",
+   "summary": "Rangers Seize Sea Turtle Eggs Inside Manuel Antonio National Park The Tico Times",
+   "date": "2026-12-18T01:03:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "c6d85dd7e6cbad9e",
+   "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -625,6 +691,21 @@
    "query": "Costa Rica AI",
    "id": "15cebbe53c983f8b",
    "first_seen": "2026-12-16T17:10:20+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica - Independence, Democracy, Nature",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SX0tEMXZ3MC1fakNySUVBWEgxME9aaGZxaGh2TGNmOTR4NmN5WENOSDN0WVp0NXFJMmlpYVRuLUdfZ3AxMnlpck5rLWpMalBQNVZFbG1uZUpXcnBXN0NMOWllNmlQME0?oc=5",
+   "source": "Britannica",
+   "summary": "Costa Rica - Independence, Democracy, Nature Britannica",
+   "date": "2026-12-15T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "5b51302cee6ed415",
+   "first_seen": "2026-12-22T13:55:54+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
@@ -1106,6 +1187,21 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "Indígena costarricense recibe importante reconocimiento de Cruz Roja Internacional",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVWVKM2Y1bnlqWVBsdmp5QnlJTTRvb0wxOHZVbk1pZ0xfd2d1WHNpSUJPVkVvMDJrS2lvQjQtWEhDTXJCbGl5c181UGZFSGxtNGFremVDa1o3MVNBdmNTTlJzZExERVBFVlJQYkxpeGtIMWdjNFFsYmJHamFGZ0dDVkZZdk1yUnMtUmhhdS1IS29CdUtMNTFSTW1jY1ZIelU2OVkyaW14bWpWSEdWZWFoRGxhemJDN1lFN3gtSkFUQlU?oc=5",
+   "source": "Teletica",
+   "summary": "Indígena costarricense recibe importante reconocimiento de Cruz Roja Internacional Teletica",
+   "date": "2026-12-10T13:46:55+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "c946c43f57eda055",
+   "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
