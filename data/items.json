@@ -1,16 +1,80 @@
 {
- "updated": "2026-12-22T13:55:54+00:00",
- "count": 157,
+ "updated": "2026-12-22T23:01:37+00:00",
+ "count": 163,
  "by_category": {
-  "felices": 65,
-  "ia": 92
+  "felices": 69,
+  "ia": 94
  },
  "by_lang": {
-  "es": 87,
-  "en": 64,
+  "es": 92,
+  "en": 65,
   "de": 6
  },
  "items": [
+  {
+   "title": "OCDE reconoce avances de Costa Rica en la lucha contra el soborno internacional, pero advierte sobre la falta de acusaciones",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbDlRRmZ1b0N0VmpzN05TVGF1WTlwMlNJelh4SzhCVm10b25zN0ZaTTlYSlFDeVVFSGpNckJ2ckRVLWxzUkVmblYxSmFQa2FSaHMwcS1pak9lOVBvLTlhTDNGdTltZVhwN1lPMElyV0NEeTM5dXh3U25lemtWcWRVWVBEcWlVdWtzWTNvYXpPT1l1aTl2d01IT1JwX21NMmJaeGg5c0ZveUMycUVGNUlYQUlzUkFrT0Zwa1B6dkJCTGRvQ19wbDlrdnpFaW1NYVZmZTRTaV84aGlJTDNUV042NWktN1N2TjFpSnBiMVVkcG1qaXpUZTdXWTZlV2tucFHSAZoCQVVfeXFMTlRnTkFOejNNNjdabl9PZWU5X3NBcHdnTVliMUZXTmF3RmptN3hvUGJPNHdrMm8xdGYxakRPd2FhMGhhdXIxQVlyTnBPaUZzM2RPLXoydjV5OFR4dmJDS2xGM2duRmozQzBJZTRNS0NBX2ZWOVZ6emI5bktsUE5sVTBCT1BKNk94RjNsdDU2TVBsM2kyMktFMFRCQnNtSHRUVjNxeDJKMFViZXpOakw0M3A1YjNJYlZDaVdxYU5FZW53WlR6TGZ3LUQyaTJfekVYQjdOcFVSMkE0NzlJbEg0WTQ1YWphY1ByNjBwdVFLeGlwN0JLX2k1VHprRzdWNHEyZGNpQU1BUkRjUmI5N1dTMzF2bmJscFNWa2JR?oc=5",
+   "source": "Infobae",
+   "summary": "OCDE reconoce avances de Costa Rica en la lucha contra el soborno internacional, pero advierte sobre la falta de acusaciones Infobae",
+   "date": "2026-12-22T22:21:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "eab991aac59614f0",
+   "first_seen": "2026-12-22T23:01:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Newlink Spain consolida su área de Turismo con nuevas cuentas internacionales en Uruguay, Accor y Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMDR1ZW9zOGRXcndVbDVPZFRFYkJlTnlGZFBoNG93a0J6UHl1Q2RrYWNnNUs1T3Z2ckNkeWt5T2paZWllY0JYT0xTU3dBdnRNc2ZDU25TamhGNGV0MUZwWXFNc01IbmE0REY4bEk1elk5MlZEdlNXVC1HeS1PaFJIUHpISXRUZDNPT0hLZkVoaW8?oc=5",
+   "source": "Merca2.es",
+   "summary": "Newlink Spain consolida su área de Turismo con nuevas cuentas internacionales en Uruguay, Accor y Costa Rica Merca2.es",
+   "date": "2026-12-22T20:01:48+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica récord turismo",
+   "id": "7bcb4a05b42e2294",
+   "first_seen": "2026-12-22T23:01:37+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 3,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica gana oro y tres platas en Olimpiada Centroamericana y del Caribe de Física",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVXB5WktLQWpPdnNRX0NycERvcmtVdFRIYXAtQk5tRk1YR0tCSjEta1BlRXBsR1NfeFhUbUZqQTB1cThleXF6RHNHS1E5VzJCbFo5X2plcFBtSDl5cHVZY2k4SFk1ZXpjVWVzRnZ3cWc0aE12MmtIOHlTclZMY0laZFZ1ajdLUFlsSThCV0xfNmYtdE9vT1d5RmNYRXVTMl9aSnhTOF9XeGxOLVpvYTQ5cjNB?oc=5",
+   "source": "Delfino.cr",
+   "summary": "Costa Rica gana oro y tres platas en Olimpiada Centroamericana y del Caribe de Física Delfino.cr",
+   "date": "2026-12-22T16:38:01+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "estudiantes costarricenses ganan",
+   "id": "de405701837ac54b",
+   "first_seen": "2026-12-22T23:01:37+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica y la inteligencia artificial: del uso extendido a la adopción productiva",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2N1WkEyX0xfY05TTGZVbXBoMU5aVmJuSlBheUJmaEJsZVlGNFlKTVNYZE5rcGZ4TVotTnQzUGszd2dWS202VkhROEo1QnM4SHo3S3JQQzZXODNGMHpRMUdQUm9HLTFtenV1a29pbnlqTHZpR3hNem96SlVjVWdvM20yWkN6UUM2ODRVSWpOblVMSVgtajVtNmhYODEtNktoZ3FyaWpUaXhzNTRPd1FjUg?oc=5",
+   "source": "www.larepublica.net",
+   "summary": "Costa Rica y la inteligencia artificial: del uso extendido a la adopción productiva www.larepublica.net",
+   "date": "2026-12-22T14:22:20+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "dbb89a0c86b66bda",
+   "first_seen": "2026-12-22T23:01:37+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
   {
    "title": "Costa Rica integrates sustainability into its meetings tourism proposal",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDlKZnhXbEdqa1RsQk1Gc2JVTjYydEgyMzRLaWEyd2V1d2NxTk1MSkVBV1hDQ1VEYlpLdTN0clVyTFJHWW5Ta1FJTUVVNDkya2hNdGduWk5iOVdKUEw2ZWRrcXk0eThtR2gzemFIVmtlUlFWQzZYdGFhbVl0MFN3LUtZVEIyYVJRV084QWZGdnBTaUpablpvcWxqQ0hiaWRyMG1UdXVKRkUzUm9WcWc3Sm56MDNhVjQ?oc=5",
@@ -41,6 +105,21 @@
    "first_seen": "2026-12-22T00:30:02+00:00",
    "topics": [],
    "score": 4,
+   "highlight": true
+  },
+  {
+   "title": "Un banco que impulsa a Costa Rica: los grandes hitos del BN durante el 2026",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjU4XzAwNW81V1B4Z0xTTUdWQkFJa1NmSU1HeDdka0RDZUlna0IxNXJKS0szYU51V0w0Yi1CT0ZNdWI4SUo0RWY1Qk82YXR3VDdhMW05M2ZmNkJfLVhfbzNRbXZVMGJOMFdKblBTQnZxRUNNRWU3Yl9oZmxxakZsc1F5dl9EbXg5UjNKNDVSaUVkZHhlbk15N3dZSnBkMWxQZFlQZ1hR?oc=5",
+   "source": "Periódico La República (Costa Rica)",
+   "summary": "Un banco que impulsa a Costa Rica: los grandes hitos del BN durante el 2026 Periódico La República (Costa Rica)",
+   "date": "2026-12-21T12:39:32+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "8b6681c11172e849",
+   "first_seen": "2026-12-22T23:01:37+00:00",
+   "topics": [],
+   "score": 2,
    "highlight": true
   },
   {
@@ -706,6 +785,21 @@
    "query": "Costa Rica AI",
    "id": "5b51302cee6ed415",
    "first_seen": "2026-12-22T13:55:54+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica - Nature, Economy, Politics",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBma0ZpczNxYUFLSUlJYkRSRFE5SGh4SDVQM3ozeXNrd2t6eEx1S3g0eDNkaUdmTXhra0JIUG9fUXBIdUtGSGRsYmZZUnlDbjdka1RXQmJqa3VsUVVFVklhS0RuZ1dZTzJtaTNKTHdTQzlyNnRQLU8tYWVoM1F3U00?oc=5",
+   "source": "Britannica",
+   "summary": "Costa Rica - Nature, Economy, Politics Britannica",
+   "date": "2026-12-15T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "6e7e3d7cc2f643f8",
+   "first_seen": "2026-12-22T23:01:37+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
