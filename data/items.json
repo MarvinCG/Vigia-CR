@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23T13:42:22+00:00",
- "count": 168,
+ "updated": "2026-12-23T22:53:17+00:00",
+ "count": 172,
  "by_category": {
-  "felices": 70,
-  "ia": 98
+  "felices": 71,
+  "ia": 101
  },
  "by_lang": {
-  "es": 96,
-  "en": 66,
+  "es": 99,
+  "en": 67,
   "de": 6
  },
  "items": [
@@ -108,6 +108,23 @@
    "highlight": true
   },
   {
+   "title": "Los modelos de IA son de todos; el valor lo da el conocimiento de su organización",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdvTThsM1ZWMnFiR0RHN0lWR0N5SDh5Tldrdm1LVEo2QUpQbGpyVF9STjRDYm1pOUF4VGx1blEyQVk0bUhLamVCMlRGQ2RUR1FiSjlwN1AzNzFpb0ZRU3VILUFkWW9vdzZYWURVTzR3WmVPNlFndU9jWTFnZWZFX0hOcnZaXzhlZml0OV9adjRaYjBkbUxjVDNrazVpcnYxQlIyOVExSTBuU0dXS3p1cjB0b3lKbWRnY3VCU0dB?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "Los modelos de IA son de todos; el valor lo da el conocimiento de su organización El Financiero Costa Rica",
+   "date": "2026-12-22T15:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "b3f3577f248041f0",
+   "first_seen": "2026-12-23T22:53:17+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
    "title": "Costa Rica y la inteligencia artificial: del uso extendido a la adopción productiva",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd2N1WkEyX0xfY05TTGZVbXBoMU5aVmJuSlBheUJmaEJsZVlGNFlKTVNYZE5rcGZ4TVotTnQzUGszd2dWS202VkhROEo1QnM4SHo3S3JQQzZXODNGMHpRMUdQUm9HLTFtenV1a29pbnlqTHZpR3hNem96SlVjVWdvM20yWkN6UUM2ODRVSWpOblVMSVgtajVtNmhYODEtNktoZ3FyaWpUaXhzNTRPd1FjUg?oc=5",
    "source": "www.larepublica.net",
@@ -155,6 +172,23 @@
    "topics": [],
    "score": 4,
    "highlight": true
+  },
+  {
+   "title": "Costa Rica Steps Up Wildlife and Environmental Protection During Holiday Season",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORVpyTGlIZXlMU1l4NGUyX2R0MmVWX0w4NEVDZ1BQZzlaZm5MWlRXZkFiLU8xd1pHOE5vTHluLUl1N1REaVVGNl9wbEw1RDFhZjliOTE5dHBuSlZ4TFdidDhCSU1RdUdXdU5nZ2NmNzNsX29oREQzQzVXa1JlRE1aWjdjeUtVdw?oc=5",
+   "source": "The Tico Times",
+   "summary": "Costa Rica Steps Up Wildlife and Environmental Protection During Holiday Season The Tico Times",
+   "date": "2026-12-21T18:50:50+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "fd201fbc8bda70e1",
+   "first_seen": "2026-12-23T22:53:17+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Un banco que impulsa a Costa Rica: los grandes hitos del BN durante el 2026",
@@ -991,6 +1025,24 @@
    "highlight": true
   },
   {
+   "title": "¿Ahorra más energía de la que gasta? La inteligencia artificial en la energía y el reto para Costa Rica -",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSajN2em9UcU9TYlcta2tCbHFqY3JURHZzbVlncFQ3WE1ucTFfSHRRUXdCUDEtT29mak9MdlotaXdRQ0poY0xqZmdqRndoZ1o1RkswWm5iZlZnQWNaVVVpcXg3SzVmb3VjY0IybtIBckFVX3lxTFBHYmR3akpHX21JYUlnTHhXNS1tVzQzU01tOUdHUkIxSC1pWTBQbHdkTmQ3TUhPaHVNWDNWR0Z6RDAwREdlbWp1WlhnRHgwTDZURGtRT09tNXFtR2lKTWppWlppQWIyQzdYdFcwbEJrcUw1Zw?oc=5",
+   "source": "Culturacr.net",
+   "summary": "¿Ahorra más energía de la que gasta? La inteligencia artificial en la energía y el reto para Costa Rica - Culturacr.net",
+   "date": "2026-12-14T19:51:03+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "93f8bfcc8c90b2a5",
+   "first_seen": "2026-12-23T22:53:17+00:00",
+   "topics": [
+    "Cultura",
+    "IA"
+   ],
+   "score": 2,
+   "highlight": false
+  },
+  {
    "title": "Costa Rica conquista cuatro medallas en la Olimpiada Internacional de Matemática para Primaria",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQkxQalFYcjVWVEpqamhya21SZlJuSkpnTTNBT1U5MXBnN2lGY1pBUmFwQ2ZSSU9DUkNxX1E1NjFLb1IxYUtOaDlxTENHR2liSkFvWEdyX09oVjBkYXhxT2MtR1JGdHRDREZhdDJSUVNzOERxU2lWaWtjclhqQ0dWWWhKMUx5MW1VNlNMXzQwUWg2b0JoZVprTl93eTFfdEw3R3JGN3MtRjltZW1wMGFrY0Qxdk1ZU0dLRkVJSm5B?oc=5",
    "source": "Delfino.cr",
@@ -1053,6 +1105,23 @@
    ],
    "score": 3,
    "highlight": true
+  },
+  {
+   "title": "Turistas en Costa Rica buscan más experiencias de naturaleza y gastronomía, según estudio",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU2NSV1JlTE9lVFczQjlZSVlVWklxV3RoLUdDbVEzTjRmTEFnamJ3U3JyNHpCTmhiOGZibjVlVV9tMmE1RkVvcFUxaGVvSHZCSENYT2lDYWpjVVVmd1RxbUczR2dwR2UwbTN0XzdjZjFqVzJteDBwd1pUUnIxRGY4cWtaSUtNSmRuamJJY2FtRGRpS2dQaG56dk8tZlp3dGw5elJPX1hITHotQWs3YW9zMjFOaW54NjZubDVQSUttOHIzdmF5NmVqN1dlcjdZLU5fVmlIa1RuN0zSAfMBQVVfeXFMT3UwRXVwNkdXMWhiaTlYLXhLdVVYbDAxSVZ2WlU0RW5DWVYxS29lVmxZamFlUFhMckZGQzl4Qk9ackJONC12YlQySE9pb2YwYkpSYkRGYnR4MlZsamZrMnR3Q2FmOE5KQjA3NW1fc2labTBPVlVZOTFVYmExSklNM0ZJOUtRVm9nWXhaeVdBMU1tVE9TUFJHc2htRVVBZGVmVEU3cXVZUnhOQkNOTWhSeVVDYmphNGduTkszUFliQUVmSmlsLUgxZHJOZ2Vmc0lhVmVpT2RjcHVwVGtqUGRDNldzV3UwX0RxSlYxNXltZk5ZNnVZ?oc=5",
+   "source": "Infobae",
+   "summary": "Turistas en Costa Rica buscan más experiencias de naturaleza y gastronomía, según estudio Infobae",
+   "date": "2026-12-14T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "7d6718e675e36c22",
+   "first_seen": "2026-12-23T22:53:17+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Costa Rica figura entre las economías más expuestas a la transformación laboral por la IA",
