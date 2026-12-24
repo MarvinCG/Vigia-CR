@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-24T05:58:55+00:00",
- "count": 174,
+ "updated": "2026-12-24T13:47:05+00:00",
+ "count": 175,
  "by_category": {
   "felices": 71,
-  "ia": 103
+  "ia": 104
  },
  "by_lang": {
-  "es": 101,
+  "es": 102,
   "en": 67,
   "de": 6
  },
@@ -106,6 +106,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "Reforma fiscal y centros de datos: qué está en juego en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbWpPUTNtSXVrYVNVTjh4RGVnUDl4cTdGUTZyaENEUjh4ektHXzA2WkhpdXVsWkNTQUJkMVkyTUFKU0tqM1Z6dklEY1IxU2dialB1ekZaeUlrRWE5a0JFbVRNeG5fYWF2bGRickYydndYTlQ5a2VOVGo5WHRnbGVJQWN5V3JVdGZkdjIwTHVDeXlndUxvY1JVZ2gwbmlUU0JvZnhUUmRwZHg3UQ?oc=5",
+   "source": "BNamericas",
+   "summary": "Reforma fiscal y centros de datos: qué está en juego en Costa Rica BNamericas",
+   "date": "2026-12-22T15:42:37+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "9cfdbf93f00fef01",
+   "first_seen": "2026-12-24T13:47:05+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Los modelos de IA son de todos; el valor lo da el conocimiento de su organización",
