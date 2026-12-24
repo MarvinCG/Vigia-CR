@@ -1,16 +1,31 @@
 {
- "updated": "2026-12-24T13:47:05+00:00",
- "count": 175,
+ "updated": "2026-12-24T22:50:10+00:00",
+ "count": 178,
  "by_category": {
-  "felices": 71,
-  "ia": 104
+  "felices": 72,
+  "ia": 106
  },
  "by_lang": {
-  "es": 102,
-  "en": 67,
+  "es": 104,
+  "en": 68,
   "de": 6
  },
  "items": [
+  {
+   "title": "Resplendent connections in Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPM19Ua05Nb0k4aGszZ2NOSEo0QXBPZ2pVSFRkU3ZjdUs3cHFlTmpNQ09HMzU3MkxHNnVOc0x3eHZmdlEwcHg0TkU5NDByODZ4WU85RGkyV2NxdTBFaE9rTTNmQW5Ia2c4NGJINXNoTWNGcnZsbXFTTVZfekNuOG1hRnZVbnp6TlFhVTlaQ2hRcDRaUlNHaF9nTWYwakx2Y29HTDJoSmt4XzNQSEJLNC15VVB2Wm1tOXU0XzJaZ0FYZnlzMUJFa29HQjhn?oc=5",
+   "source": "apg-wi.com",
+   "summary": "Resplendent connections in Costa Rica apg-wi.com",
+   "date": "2026-12-24T09:30:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "b5fbb300869b0d68",
+   "first_seen": "2026-12-24T22:50:10+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Costa Rica FMCG Trends for 2027: Premium Growth, Healthy Choices, and AI Shopping",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sZXNDeU9FOE5BaUhITm1TVF9zZGZQSWFEdUphbWJ0dUNYR2h2VjJMcnJzMVp5SXA2V1ZzZ19xTTEwTXl4SnFoUmY0Y2I4Q0x2QmJteGd4NWNGTzNaa2paVnFYbUJFZDNxcjNZRE0waHlsZEF2R3RlZg?oc=5",
@@ -463,6 +478,23 @@
    "highlight": false
   },
   {
+   "title": "Costa Rica fortalece proyección del país como destino para estudiar ciencias de la salud",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTJpWXV3Rlc3V2FobHFjWjVxN2ZyelA1TDN3bjAyLXF1ZGtvN3NNQlRtYWtXNFBvRi1oclNpVmY5cjdTTkNnWkxMZU1jQ3doT3VNTmVtQzFQbFVMbnBwZFc4YWpYNlJlRy1kNC1QcmxwZHlVSHJlUTBWQjhnRF9wMVBSUnRUNF8tbV9Wb3pXaDBtT3BMLW5QUnNoSEZ5RzlZbEVyMEo5SzJuUDNmekprdTlCRlo?oc=5",
+   "source": "Revista SUMMA",
+   "summary": "Costa Rica fortalece proyección del país como destino para estudiar ciencias de la salud Revista SUMMA",
+   "date": "2026-12-18T09:43:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "79f34464fd1e44e5",
+   "first_seen": "2026-12-24T22:50:10+00:00",
+   "topics": [
+    "Ciencia"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
    "title": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
    "source": "BigGo Finance",
@@ -633,6 +665,21 @@
    "query": "Costa Rica künstliche Intelligenz",
    "id": "6288927a688d3da0",
    "first_seen": "2026-12-17T22:01:22+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "La OCDE insta a Costa Rica a mejorar la normativa de lucha contra el cohecho internacional",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTF9wcUVaNUpqX3ZBMmdiTWJYNjZOVTljUS0ydXZNVEFGdktfSUVmNDJtRi1MV2o5b0R6UVlHaXRTZXZielRUSnhRQXV2Y3RtVzVkN3J3OS1UZFRXRl9hbVlDWTg3OUpjUUxPVnlETl9fMnpLcGtjeWs1RDItRUxVVnEtY1dGTXJkM0pLN3V6c3RLU1pZQXFPdGt2MlFqbnhYWUtyenJmc29zQU9ER3B5YmxyZ0lBa1Q5U1BGMlZPYlBmeVViX0p4Rzdsbk5tLUZtellkQjAwUUFXRTTSAfYBQVVfeXFMUHVNMlZ5Ym0xY3JpcGd6aXpCY1dTcVBTbFBTU3g4UG9FT243Nm56TkVRU1J5bmRCbE44MExYTlJYXzZkaFBTWlVfXzI2TFZvU1BTN01BUG5NNFF1MFJsUEF1OTFsWnpHVFMxOTI0YzlmQVlmN2h1WDJHMm9RMHZPZ2hhLXpLZWllUHVhbmF3OFFEY1lQQ2ZlYlZ5UHdLYUtkMnFfaHlKT3k4OTh5RUdpeFBGSmZWQ19OeWtpQndRWDdiQWdZNi02YWRBTjZMYjBKejVzOExYWE1mNUFWbS1iRzdKQmw2NFdFOGhsQTVkUzBjZEdaVHZ3?oc=5",
+   "source": "Infobae",
+   "summary": "La OCDE insta a Costa Rica a mejorar la normativa de lucha contra el cohecho internacional Infobae",
+   "date": "2026-12-17T16:02:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "b153ebe97559afbd",
+   "first_seen": "2026-12-24T22:50:10+00:00",
    "topics": [],
    "score": 2,
    "highlight": true
