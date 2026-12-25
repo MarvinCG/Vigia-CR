@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T05:55:37+00:00",
- "count": 179,
+ "updated": "2026-12-25T13:40:38+00:00",
+ "count": 182,
  "by_category": {
-  "felices": 72,
-  "ia": 107
+  "felices": 73,
+  "ia": 109
  },
  "by_lang": {
-  "es": 104,
-  "en": 69,
+  "es": 106,
+  "en": 70,
   "de": 6
  },
  "items": [
@@ -27,6 +27,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "[Expired] [Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XanlNY25tcmwwdnlORjlWWGhTNU4zSEJDOHB4UjNodWhUZG9wT0JKSkY1VUtlY3M3bS1hYWEySjM5NWJ6dnc2bDVGWWRfS3Q0LV9NMlVPdUJkeTVWXzZ4YjhwR2hTTjF1Y2oyMDRLLU15Z1d6VlhOZEpR?oc=5",
+   "source": "Upgraded Points",
+   "summary": "[Expired] [Award Alert] Great Availability at Andaz Peninsula Papagayo in Costa Rica From 35K Points Upgraded Points",
+   "date": "2026-12-24T13:36:30+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "0912017151264d1c",
+   "first_seen": "2026-12-25T13:40:38+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Resplendent connections in Costa Rica",
@@ -251,6 +266,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "Costa Rica | Ministerio de Hacienda anuncia horarios especiales de atención durante las festividades de fin de año 2026",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWjgyVUxoU1JCOGx0d1pEcHE5aVhjeS1RTS1sWlBoNTgzNGxhUW5FYmRhckZ3TGtOLUw3RDQxNnhTa2I5Rlp3V2xXeHhySXJfWjhEVnU2dmVxZ3EwRTNpWHlFbTJDVDlxSndQUjVieTdGdFZ4aWs5SVdNdHZZc0xwNlhmNmRXVmIydHFmbjB1QjFvNW5MU2I0emotc1hIcjhvWTRtQ0preFJFLS12ZHVzUThKVTdLYUdFY2NBMHpGOW1BNWpYSTk0TVAyckNobjZqaU14LVllUU9RZF9TUU9PUHNWcUZHcVVmZ2N5Qm1tdk1Ra0NXc0hmLVM2TQ?oc=5",
+   "source": "EY",
+   "summary": "Costa Rica | Ministerio de Hacienda anuncia horarios especiales de atención durante las festividades de fin de año 2026 EY",
+   "date": "2026-12-21T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "00413e41c9ad5cf8",
+   "first_seen": "2026-12-25T13:40:38+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Inteligencia artificial busca reducir listas de espera y mejorar la atención de pacientes en Costa Rica",
@@ -888,6 +918,23 @@
    "topics": [],
    "score": 4,
    "highlight": true
+  },
+  {
+   "title": "Encuesta: Menos de la mitad de ticos confía en recomendaciones de IA",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSy13YlYyazBwdlotVzd1T0UybG9DLWZyMGhFTTdXQndONVQtZ3lxRndnSGpGTGFEZkREZGQ4TjdwSElONERaeDZ2cFNDcEZ0YkZPeEIxb0gtUnNadUVpX2VqdE1SekxURUQtc2VPZVJTMmEtalo3cEY4OWFhQUFGR3dnYUN0T2pFbmo3UW9tbFhHb3Vzb2ZGQWt5OXZYdw?oc=5",
+   "source": "CR Hoy",
+   "summary": "Encuesta: Menos de la mitad de ticos confía en recomendaciones de IA CR Hoy",
+   "date": "2026-12-16T03:39:01+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "923426c494d93d40",
+   "first_seen": "2026-12-25T13:40:38+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
   },
   {
    "title": "Zapote Culture in Costa Rica: Beyond the Bullring & Year-End Festivities",
