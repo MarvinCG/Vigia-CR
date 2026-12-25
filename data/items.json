@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T13:40:38+00:00",
- "count": 182,
+ "updated": "2026-12-25T22:50:46+00:00",
+ "count": 185,
  "by_category": {
-  "felices": 73,
-  "ia": 109
+  "felices": 75,
+  "ia": 110
  },
  "by_lang": {
   "es": 106,
-  "en": 70,
+  "en": 73,
   "de": 6
  },
  "items": [
@@ -56,6 +56,23 @@
    "first_seen": "2026-12-24T22:50:10+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Clint Eastwood Dies at 96, Leaving a Film Legacy With Deep Ties to Mexico",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONXR5Tm05SVFrenpGQW5qX3poV3pGWTk5LWY3Nmx6ZDEyV3ZjLUY3NkFseVJxWW51ZVk2dzdxTXYxamxfUHpVMXliakJhMXd5SnpDZUU1blpKZmtxZDlmTkJIYlZJc3FRT2hBRnl1M0FKWEp1V3lRS3J6UzV2VE1pT1ZR?oc=5",
+   "source": "The Tico Times",
+   "summary": "Clint Eastwood Dies at 96, Leaving a Film Legacy With Deep Ties to Mexico The Tico Times",
+   "date": "2026-12-23T03:54:58+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "7f49bec1a472a768",
+   "first_seen": "2026-12-25T22:50:46+00:00",
+   "topics": [
+    "Cultura"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -153,6 +170,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "43% of Costa Rica corporate services firms expect staff cuts",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UTGxpQTkxT2NNQlJiU2JnektSZEE4eExpamg4ZjZPTnZYS0t2NFJQWHgyZ2NLMU9ON3dWc2VxNG1GS3d6ODU4SDRITUJraEEwTWFtWXVkd2xtNElWc3NlaTBOa1lNVWs2TTQzbnZFVTZZYlpaZThDTQ?oc=5",
+   "source": "Outsource Accelerator",
+   "summary": "43% of Costa Rica corporate services firms expect staff cuts Outsource Accelerator",
+   "date": "2026-12-22T16:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "9759135d2309c360",
+   "first_seen": "2026-12-25T22:50:46+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Reforma fiscal y centros de datos: qué está en juego en Costa Rica",
@@ -903,6 +935,23 @@
    ],
    "score": 2,
    "highlight": false
+  },
+  {
+   "title": "Too Much Success? Tourism Concentration in Costa Rica’s Protected Area System",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hcFlJcnA5M0hxSGNXblV4S2JQaEMzdUF0cS1LSVhxTXp3WDBWYU5ENjViLVNuZEFtN05NMjRiV1ktdlU5Zzkxa0Y4YS1FanVjMXlyRURUaUpmSXVBdEhjZlpkeVNiOFVZcllpaU0zMHlNQQ?oc=5",
+   "source": "CABI Digital Library",
+   "summary": "Too Much Success? Tourism Concentration in Costa Rica’s Protected Area System CABI Digital Library",
+   "date": "2026-12-16T14:42:48+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica conservation success",
+   "id": "1734f4ac7549cd29",
+   "first_seen": "2026-12-25T22:50:46+00:00",
+   "topics": [
+    "Turismo"
+   ],
+   "score": 3,
+   "highlight": true
   },
   {
    "title": "La nueva geografía del patrimonio global: oportunidades y desafíos para las familias latinoamericanas",
