@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-26T12:57:03+00:00",
- "count": 188,
+ "updated": "2026-12-26T21:46:08+00:00",
+ "count": 189,
  "by_category": {
-  "felices": 75,
+  "felices": 76,
   "ia": 113
  },
  "by_lang": {
   "es": 108,
-  "en": 74,
+  "en": 75,
   "de": 6
  },
  "items": [
+  {
+   "title": "Cameras catch wildlife at rain-fed stations in Costa Rica as sensors track how much they drink",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT05XLUx5bE9HRXlnanQta2xrNV8wNm5Zc1B1bm92ZTA5djFQYlZJN05TTGtOdTBOTUdjVGhrM1Z4X2c5Y3dZZ0x1OVhUNHhGT2lIZVh0VU5tbFQxNVYzOHRPTDJxUGE3ak8xaWZ0UXViT29hcnlFOERVNm4wZ0hPVEE2SUM4QVRyRXg4QzRtQjF6OW9H?oc=5",
+   "source": "Yahoo",
+   "summary": "Cameras catch wildlife at rain-fed stations in Costa Rica as sensors track how much they drink Yahoo",
+   "date": "2026-12-26T06:05:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "395c87cd0a487e7e",
+   "first_seen": "2026-12-26T21:46:08+00:00",
+   "topics": [
+    "Naturaleza"
+   ],
+   "score": 1,
+   "highlight": false
+  },
   {
    "title": "Costa Rica otro cipayo de Trump",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRzFNYmR1VnhERUQydzU0eWNYRlg0Um10ZVVCaFM4Mm1CX3BOZjZER25aUmZuLVRxVUh3SWI4ZFFOMEl4QmN0OV8yb0VGODFfbkg2WTlUVjJsajJoUFpkTnF2UQ?oc=5",
