@@ -1,16 +1,31 @@
 {
- "updated": "2026-12-26T05:48:33+00:00",
- "count": 185,
+ "updated": "2026-12-26T12:57:03+00:00",
+ "count": 188,
  "by_category": {
   "felices": 75,
-  "ia": 110
+  "ia": 113
  },
  "by_lang": {
-  "es": 106,
-  "en": 73,
+  "es": 108,
+  "en": 74,
   "de": 6
  },
  "items": [
+  {
+   "title": "Costa Rica otro cipayo de Trump",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9TRzFNYmR1VnhERUQydzU0eWNYRlg0Um10ZVVCaFM4Mm1CX3BOZjZER25aUmZuLVRxVUh3SWI4ZFFOMEl4QmN0OV8yb0VGODFfbkg2WTlUVjJsajJoUFpkTnF2UQ?oc=5",
+   "source": "Rebelión",
+   "summary": "Costa Rica otro cipayo de Trump Rebelión",
+   "date": "2026-12-26T05:35:07+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "67cbc205fdd8254b",
+   "first_seen": "2026-12-26T12:57:03+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Artificial Intelligence in Healthcare in Costa Rica: New 2025–2030 Roadmap Launches",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tZXdBNGJJcWI4TXVJZU1RUHR4ZTdoWUhGZXBMUGNMY3B6WjBnM2JyUGlvMTdUT1dMOWtOLUhoT0JkU0RLXzR0Qm1wTHZTVHFWUDZDbjhSaTRnWEJoZTNOZGpqNzBBdjVTMEpuQUNMZ2J4MTF6Q0E?oc=5",
@@ -54,6 +69,21 @@
    "query": "Costa Rica AI",
    "id": "b5fbb300869b0d68",
    "first_seen": "2026-12-24T22:50:10+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica - Indigenous, Mestizo, Immigrants",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrakEyU0xKZk8tR1RVbmpNVkJwN1dzMF9iYnVIbjYyQUxfYnYyb0dXQ2ZRb1hxdlhzOVBITmMxaVVhZzdtUHdJR3d2cW5GOHFoVXp1YnBRbDg4Q00xNnNr?oc=5",
+   "source": "Britannica",
+   "summary": "Costa Rica - Indigenous, Mestizo, Immigrants Britannica",
+   "date": "2026-12-24T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "cc2af4b9c83200e9",
+   "first_seen": "2026-12-26T12:57:03+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
@@ -298,6 +328,21 @@
    "topics": [],
    "score": 2,
    "highlight": true
+  },
+  {
+   "title": "Resumen semanal: Del Monte nombra a Abbas CEO y cierra 11 fincas en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hU2UyN3ZOd0Q2ZlB4eWFTSl9FQ1JidGJyemMzLUNWdy00QUJLcFlZcjBUakVkTDdVVHZCQ3QzR3d6M00yNV9LS2FlUzNMcUEzR3cyYURBQXdEYzNnVkYwUjliS1dMTnVqV2FYc2ZR?oc=5",
+   "source": "TradingView",
+   "summary": "Resumen semanal: Del Monte nombra a Abbas CEO y cierra 11 fincas en Costa Rica TradingView",
+   "date": "2026-12-21T11:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "5fcd4653be424d92",
+   "first_seen": "2026-12-26T12:57:03+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
   },
   {
    "title": "Costa Rica | Ministerio de Hacienda anuncia horarios especiales de atención durante las festividades de fin de año 2026",
