@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T05:39:20+00:00",
- "count": 190,
+ "updated": "2026-12-27T13:09:54+00:00",
+ "count": 191,
  "by_category": {
   "felices": 77,
-  "ia": 113
+  "ia": 114
  },
  "by_lang": {
   "es": 109,
-  "en": 75,
+  "en": 76,
   "de": 6
  },
  "items": [
@@ -116,6 +116,21 @@
    "query": "Costa Rica AI",
    "id": "cc2af4b9c83200e9",
    "first_seen": "2026-12-26T12:57:03+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica - Health, Welfare, Ecology",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QMVphcjV2N0JoWFRpVWE3NzZfMkZSU29PblBYeHJoTlZRdVphdTNxWkZQX1VFWDk2ZV9sVU5LZmQyRHNOcTloNGdrV1RkTTJuN3RMWVpkWnlETHZ3T0JfOWNYMHRYS25rNGxMNUo3NA?oc=5",
+   "source": "Britannica",
+   "summary": "Costa Rica - Health, Welfare, Ecology Britannica",
+   "date": "2026-12-24T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "e9131562987e7670",
+   "first_seen": "2026-12-27T13:09:54+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
