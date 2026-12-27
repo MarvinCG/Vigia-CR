@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-26T21:46:08+00:00",
- "count": 189,
+ "updated": "2026-12-27T05:39:20+00:00",
+ "count": 190,
  "by_category": {
-  "felices": 76,
+  "felices": 77,
   "ia": 113
  },
  "by_lang": {
-  "es": 108,
+  "es": 109,
   "en": 75,
   "de": 6
  },
@@ -42,6 +42,21 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "El expresidente costarricense Miguel Ángel Rodríguez, entre los galardonados de los Premios Interamericanos a la Libertad y Democracia 2026",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObXJzaUd2QWl4UGN4WjJWQ3VqUGY3cVl5U1pBaTd6TXE0aG5ELVNJNjZ5XzVUNDhaUTFMbkFwaEZMbkladDg5dUVMY1JNcUN6bl9tX3loQUpiVXBzZ1Z1aDhyWGV2Zmk5U19aM25QdVl2SFl6NWNpanhvVjRPSDBwWFZwSUNEZG1UMWJsTlhXVUdHS2RiY3ZFNFVuMGVHcWRDa1FOZ2FTeGgxaTRTQm10M2o5MzlUajZXYy1NY0hIcGtMSkpaOUlmT0gzWVVkdjZoUHg1ZG51bFc0NEhFNDJRaTNDcGZYQ0tOTndZNjVWQk5WcFU3TnVxblktYWJtUEpCM19oUmpGUHZKMTE1cVpTNU5oNNIBrgJBVV95cUxNdEQ1X3dTejNEVTFCUEt2T1JMWWxJc2ZxbXdxeWZMOWJKUzd1LS1aM2l5b0ZKVF85QnJPUmpPLXJpX2ZSWGNjYS1HcTBaLVBLcU5wZTRiRjBsblhnRWdFYWY4Y20wZGFnZS1scVBYNHJNd1dERW8zY2tZb0luencwRDN5emFtYlZDOXgyYVM3N0xwYTF6ampXTGVyTzM3bk9XNVcwb3BWbldUc2c3Nm5CcGhOVHdJRkRKVTlsOTY4UjNjM2VLMk5wcmZ0YjJUZ0RkSlBHTlJKMmFYbnJYbnlvd0dkNGllc01XWHhTWjU5cjROWWp0V2syZXZYU2MtYVFMdnZJY3hmYVlubjdQQ3Q1c3RMUjBnQVpKM3UtVklwejlBS1dhblBhUmkzbGdYZw?oc=5",
+   "source": "Infobae",
+   "summary": "El expresidente costarricense Miguel Ángel Rodríguez, entre los galardonados de los Premios Interamericanos a la Libertad y Democracia 2026 Infobae",
+   "date": "2026-12-25T00:48:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "costarricense logra premio",
+   "id": "b5003032ef995350",
+   "first_seen": "2026-12-27T05:39:20+00:00",
+   "topics": [],
+   "score": 4,
+   "highlight": true
   },
   {
    "title": "Artificial Intelligence in Healthcare in Costa Rica: New 2025–2030 Roadmap Launches",
