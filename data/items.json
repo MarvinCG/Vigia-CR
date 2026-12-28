@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-28T06:19:09+00:00",
- "count": 192,
+ "updated": "2026-12-28T22:23:49+00:00",
+ "count": 197,
  "by_category": {
   "felices": 77,
-  "ia": 115
+  "ia": 120
  },
  "by_lang": {
-  "es": 109,
-  "en": 77,
+  "es": 110,
+  "en": 81,
   "de": 6
  },
  "items": [
+  {
+   "title": "Costa Rica's troubled Hacienda Digital project gets two more years to deliver tax, customs and public finance systems",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOakZKYUk5c1ZQdDEzUFgyUFVlaVNPVHdLMnBQaFdPMm1WTldybVI5X1dFVmh1b1JBeHRqZ3poa3RHNXNscGpaVGRXWUpWYXVXRE92ZWR0V0R4N2JjeUFyRFA1VGFyS3FLSExRb1FGbU56NUpfZTlMdm01Sy16cHBiekx1c0gyTk5UU1pGdlM3ODA3UQ?oc=5",
+   "source": "Latin Times",
+   "summary": "Costa Rica's troubled Hacienda Digital project gets two more years to deliver tax, customs and public finance systems Latin Times",
+   "date": "2026-12-28T16:26:47+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "533b2cdc80207cd6",
+   "first_seen": "2026-12-28T22:23:49+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "The U.S. and Costa Rica Intercepted Two Boats in the Pacific Carrying 14 Metric Tons of Marijuana and More Than Half a Metric Ton of Cocaine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkbmZhMFpvVmJZX29sUUZ0ZWVJQnV1LVlGNlRWQnVfeXdUU09jX1R2OHNuaDNSdnJwclZWQWNncVFKUkFGdWdEcTNFbVdVb1ExM0xXYjhjLVNWcWU0Wk5ZMWkxMDE5anZlV2sxZUxFWmppZEZZWWhlNXJ0WW9rUQ?oc=5",
+   "source": "SFG Media",
+   "summary": "The U.S. and Costa Rica Intercepted Two Boats in the Pacific Carrying 14 Metric Tons of Marijuana and More Than Half a Metric Ton of Cocaine SFG Media",
+   "date": "2026-12-28T15:29:12+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "9d6da37ccc6c6375",
+   "first_seen": "2026-12-28T22:23:49+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Costa Rica Reauthorizes Chlorothalonil for Bananas",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHZYczh5dUhsSTBieXJ0M1ZoTmd0cVotamd0OXBobWFvSWVFWEcya0Z4ZVFRamhLTF9pb1FnTEkyOFNVaG56RG9XUHBHTF9hcmszTGtZUnhwNjlvTlBBTkg5Vm9KQXFXY09Uc3hPZUt1TnMwblQ0MFNUZWVfX1Z6Y1BCaGRaYm9uU284MjZaMkN3bWVFai1sTjVqQ2x3ejBuNzRPbw?oc=5",
@@ -24,6 +54,23 @@
    "first_seen": "2026-12-28T06:19:09+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Donald Trump dice que no firmará la ley sobre control de exportaciones de chips, pero dejará que entre en vigor",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSmJ3RFVBRTlfUEhzaXpId0lTWTRsaGlaRUhnZDFabXpLX2hJbVdmVS1YcUxKdjVRYWNnazFIRXdqVlJaYVZlemRLQk41SFdqbzE2X1ZUZXlzUVRPYXVwVy01d3JjcEhNQ1ctOVhTY0pNeXJ0YVM1S3A5QjBNXzFxVGE5bXU2WldzTlhBVE9ONVhnMWJUV1Z1MnM0YmpYeXFVdzJCME1abmV2ZElPS0ZvdWZyOXJGV3hWdndacmRsSmxZYW9E?oc=5",
+   "source": "El Financiero Costa Rica",
+   "summary": "Donald Trump dice que no firmará la ley sobre control de exportaciones de chips, pero dejará que entre en vigor El Financiero Costa Rica",
+   "date": "2026-12-27T23:46:25+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "498bc70b3396b612",
+   "first_seen": "2026-12-28T22:23:49+00:00",
+   "topics": [
+    "Semiconductores"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -86,6 +133,23 @@
    "first_seen": "2026-12-25T05:55:37+00:00",
    "topics": [
     "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Dual Education in Costa Rica Hits New Milestone as 59 Students Graduate in Guanacaste",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwaGtMOElHRUdkUk83YmVoOHNUa1hDYTFUQUMzSEJSZW0zUDExZU5aeXEzWWg0V0lCSl95VTNkT0tYOUpJQ3pXNDItZzV2MG5COXZfSE5pMG9JTXdaeWJVNFpjVThsZUxtMTh4M2hUTjlfNDRyUmc?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "Dual Education in Costa Rica Hits New Milestone as 59 Students Graduate in Guanacaste The Costa Rica News",
+   "date": "2026-12-24T22:33:07+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "39a42b18cef2cbe5",
+   "first_seen": "2026-12-28T22:23:49+00:00",
+   "topics": [
+    "Educación"
    ],
    "score": 1,
    "highlight": false
@@ -1122,6 +1186,21 @@
     "IA"
    ],
    "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Del Monte Corporation (FDP) to Close 11 Costa Rica Farms, Expect $55M–$60M in Charges",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR1N2M0tuWnFKVTF2Ulo0R2xUZm5hZFZfZ3l4Wk5PUDZieUlkcnQtM3RYemd1Nzh0V184NC1lTVI3dVV4bnRnZ0ZEeHNCd3ZPX09Yd1N5MVVGRjJnRGxTaWgxcHBNVzRDUVdOb1ZONms4Z3NreVV5ZnVjM05sV1ItZU9ES0hZWUZIbTNxUWRDamxDcUlGR3RhTWZDc1F5TXRBUzFZVU9reEwxOFU0cndWQ1NGLWZxTmJOSFlBMWxmdTQxU3NZVFRST1ZjbmYwcTVfUE9qSlhSb3VWZw?oc=5",
+   "source": "TradingView",
+   "summary": "Del Monte Corporation (FDP) to Close 11 Costa Rica Farms, Expect $55M–$60M in Charges TradingView",
+   "date": "2026-12-15T21:30:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "15c4ef950c36db3f",
+   "first_seen": "2026-12-28T22:23:49+00:00",
+   "topics": [],
+   "score": 0,
    "highlight": false
   },
   {
