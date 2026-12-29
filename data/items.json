@@ -1,16 +1,78 @@
 {
- "updated": "2026-12-29T07:02:30+00:00",
- "count": 197,
+ "updated": "2026-12-29T19:54:57+00:00",
+ "count": 203,
  "by_category": {
-  "felices": 77,
-  "ia": 120
+  "felices": 78,
+  "ia": 125
  },
  "by_lang": {
-  "es": 110,
-  "en": 81,
+  "es": 114,
+  "en": 83,
   "de": 6
  },
  "items": [
+  {
+   "title": "Story tip | Costa Rica lidera el ILIA y el reto de escalar IA",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWNvUHhVTldtcEk3WlhabHgwbEE2ZVo2SEVwNVVUcGV2UUFSSTNxeUpDN2lTVms5MzZheVpUTHdGTFNVVGJsN1ozVXkwekNnclQzRWtENk1qUktMZGlabmJxNnR4YlJVWDFtRXlCZ3FmNWE3ZFMxMXVlcHEwdnBXUE5YY09SYnd6VllOWEJEdnEzVUo1?oc=5",
+   "source": "El Mundo CR",
+   "summary": "Story tip | Costa Rica lidera el ILIA y el reto de escalar IA El Mundo CR",
+   "date": "2026-12-29T16:09:27+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "IA Costa Rica empresa",
+   "id": "10aea5d849538c67",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Proveedores de McDonald’s Costa Rica impulsan exportaciones regionales",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNjdocFpOaHF0ZE5Qb0ZjNl9hbi1UcjFtRUZlMXVnbWFPSEl1ZW02azFKS0MtX0tibjhHYkV6b3hnaktaME4xNVhZTVd3b2NyR0xMbF9JZXdXVEN2UzU4UEFJUHlVTnhyOEpxQjNKTEFycW1rSVdVUHppQ1k0Z2RnaUhKMXEzbEdEYjRObkZhZjdQT2xNMXgwUExqSGo?oc=5",
+   "source": "FoodNewsLatam.com",
+   "summary": "Proveedores de McDonald’s Costa Rica impulsan exportaciones regionales FoodNewsLatam.com",
+   "date": "2026-12-29T14:56:16+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "7d42b359eadd133c",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Desde Costa Rica a Silicon Valley, Maricel Sáenz lidera innovación con ingredientes alternativos en la industria alimentaria",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdDQ1cE1JYVNkTnRXc0ZGbWRfbTJxVHYxcDN0dzhCSWdDSk5rS2JWQmgwVkl1SDZ1TFpOdnVEZWNVU3NpQ3kxc1drRExtdS1GVHVpNU5hTWItTmZRQ2taNTBrWFVJMlM2SzRXNmdQcEJzNDZTWTJUMThxRWx5S0t2VUJDOEFGU3J4ZWYxZkFGTERkYWFkV3ZSZGsyRGo0cDhpRFEtN3pSdnJ2VHM0SVBjTk9NUmdWcDZBMlNyNHdnLURyTWhBTlg5WkxmNVYwSEUyWGluY0xzRU9WclBsd2IyMzRueEk?oc=5",
+   "source": "Food News Latam",
+   "summary": "Desde Costa Rica a Silicon Valley, Maricel Sáenz lidera innovación con ingredientes alternativos en la industria alimentaria Food News Latam",
+   "date": "2026-12-29T14:56:16+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica tecnología innovación startup",
+   "id": "182213f2539dd6ec",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica ante el ataque a Cuba: no condena a EE.UU.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lYTZiVWlWYndPUHlpT21FbGYwS2E1eGFTLWkyQ1d3OG5TTjFqU3UtSGdYYlU1aUw0T2thR3lUVlUxY0J3UDROTUwyWmc2TF85bkh0NFgtblRQNGxNR1d1cXY4QXNMc2FNbGZtX01XeU8?oc=5",
+   "source": "Cubanos por el Mundo",
+   "summary": "Costa Rica ante el ataque a Cuba: no condena a EE.UU. Cubanos por el Mundo",
+   "date": "2026-12-28T21:02:59+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "19ebb15087315034",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Costa Rica's troubled Hacienda Digital project gets two more years to deliver tax, customs and public finance systems",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOakZKYUk5c1ZQdDEzUFgyUFVlaVNPVHdLMnBQaFdPMm1WTldybVI5X1dFVmh1b1JBeHRqZ3poa3RHNXNscGpaVGRXWUpWYXVXRE92ZWR0V0R4N2JjeUFyRFA1VGFyS3FLSExRb1FGbU56NUpfZTlMdm01Sy16cHBiekx1c0gyTk5UU1pGdlM3ODA3UQ?oc=5",
@@ -71,6 +133,21 @@
     "Semiconductores"
    ],
    "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica Bars UN Rapporteur Albanese Over Alleged Terrorist Links",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSURtM0d2Ym14cGdrQkFXSEN1SjdtTmY1OXExQXRvTkt5U2NIWkNsSkpIa0g2OWdONzJrSjNfczhNMjJDUTZGRlJjUFgxQUx1czAyQkVpbXBUNHVFdkVFYWNNYjNQbmNWcjRuX0oxOW9PTjhhN0UyOXZkelNHZGFWemJsendhOFhPdUZoNFpxdU9wUVprOGtUcHNRRk5jQ3FPVG8tZUh3?oc=5",
+   "source": "The Media Line",
+   "summary": "Costa Rica Bars UN Rapporteur Albanese Over Alleged Terrorist Links The Media Line",
+   "date": "2026-12-27T12:59:11+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "8c9e23f2f9591467",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
    "highlight": false
   },
   {
@@ -583,6 +660,21 @@
     "IA"
    ],
    "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Suspected drug trafficking ringleader extradited to US from Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1ODgyQ3ZocURKSDBsYnNjcUtQSC1Scm9vUGZaXzBCT2NXVGNacTNvLU9lRWp4ZnFEMVZsZzEwbUVhb21PWkdtY3d4dVI1aUNNSEV0cEpfejhoQkZnLU44LXNLcm8tM28?oc=5",
+   "source": "Reuters",
+   "summary": "Suspected drug trafficking ringleader extradited to US from Costa Rica Reuters",
+   "date": "2026-12-19T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "d4f31e02d27ec78c",
+   "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
    "highlight": false
   },
   {
