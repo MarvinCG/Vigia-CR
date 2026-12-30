@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-29T19:54:57+00:00",
- "count": 203,
+ "updated": "2026-12-30T06:14:52+00:00",
+ "count": 207,
  "by_category": {
-  "felices": 78,
-  "ia": 125
+  "felices": 81,
+  "ia": 126
  },
  "by_lang": {
-  "es": 114,
-  "en": 83,
+  "es": 117,
+  "en": 84,
   "de": 6
  },
  "items": [
+  {
+   "title": "Baby Manatee Rescued in Costa Rica Nearly Doubles Her Weight",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KcU9xMVUtbEo0R3dqNmU0LV9iQVU1X3NXenJsdnE2dzQwNC1BSmtSMmRSR2RlT3Rpdmp3LTlzSmhiaGE5dV9BMkNNbmlQSy1Wd2pUWTZGeEktaktnY19wdmEwNlJ4UEN4ZWZtU0lSZ1hTOGNJc25TMVNqMA?oc=5",
+   "source": "The Tico Times",
+   "summary": "Baby Manatee Rescued in Costa Rica Nearly Doubles Her Weight The Tico Times",
+   "date": "2026-12-30T00:00:00+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica wildlife rescue",
+   "id": "4522b9b3195af708",
+   "first_seen": "2026-12-30T06:14:52+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica celebra en el diamante a quienes hicieron historia en el béisbol",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOTZVa3ZxcjBUX0VDSHNHUVNzLVAyVTg2RTZTaXdLVWJSU1prcFp2Tl9DSnNVcWZLRjFIYW9zbWJkN3p6V1VyejNfUDdIWjdVeENYZjl6SE15SE1rZldqVUU2bUJvNE5DaW94cGRJc3lZSEI4RUY1azhJdmdybWJtU0NmYTdKdXJIQW1rVmFuMEYtY1ZPTEVtTFRFcnRPaF93c3YzR19objdjZ0ptZkl2S01qNkRtWC1uWVJPdk02a3prZFpsVnRYQ0h4NUNfd9IB0wFBVV95cUxPRGVONWFfMHlwM3pxY1dQWUZtSm0yZ0JDWXZzeGJybW90R2RTWHlUVXFVOUplbFVzdWhCd0ExeTlkUm9JZzY0TXBqSzBYWXhkcDNyU1NRa2ozeEFPRldyWS00U2dEY25oQmRDQkZ6WGl2bmVBbVVOenBDbWJkWDFGZnphZzNjSUZRdnFRUmFXbmplLVlSbGdfYS1ld1ZIM2w1bFRSb3hZX2M3VW5sNFdON3A0dGdvZDN3TDNTMlFkeVBhcXlUalgzOThPWjNCWklyZWp3?oc=5",
+   "source": "Tus Buenas Noticias",
+   "summary": "Costa Rica celebra en el diamante a quienes hicieron historia en el béisbol Tus Buenas Noticias",
+   "date": "2026-12-29T20:22:00+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica buenas noticias",
+   "id": "9d593d067897faeb",
+   "first_seen": "2026-12-30T06:14:52+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
   {
    "title": "Story tip | Costa Rica lidera el ILIA y el reto de escalar IA",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWNvUHhVTldtcEk3WlhabHgwbEE2ZVo2SEVwNVVUcGV2UUFSSTNxeUpDN2lTVms5MzZheVpUTHdGTFNVVGJsN1ozVXkwekNnclQzRWtENk1qUktMZGlabmJxNnR4YlJVWDFtRXlCZ3FmNWE3ZFMxMXVlcHEwdnBXUE5YY09SYnd6VllOWEJEdnEzVUo1?oc=5",
@@ -27,6 +57,21 @@
    ],
    "score": 1,
    "highlight": false
+  },
+  {
+   "title": "Costa Rica impulsa gastronomía inteligente con innovación y sostenibilidad",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjJJZ3Fmb3A0VmpLc3REVnBtTHN3MEFnbm44QldKM0NaQTZxZG1Wck5waWRhZGMyQ0JxWXRjVHE2VGFMeFRucUZLYlV2ZnRJaFFzRUk3bk0zdnZaZFNFOE1VMVVzeFhfMldHa1BWbV9Xc2c3QXN0MkNXMHBTd2NuN3NYS2VxdW8ySW9OX2p2YnE4ZndESElqWmd0VkxrSnJHcnpZ?oc=5",
+   "source": "Food News Latam",
+   "summary": "Costa Rica impulsa gastronomía inteligente con innovación y sostenibilidad Food News Latam",
+   "date": "2026-12-29T14:58:52+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "4ffbf7a5f9802726",
+   "first_seen": "2026-12-30T06:14:52+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
   },
   {
    "title": "Proveedores de McDonald’s Costa Rica impulsan exportaciones regionales",
@@ -849,6 +894,23 @@
    "first_seen": "2026-12-18T05:15:49+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "La UCR obtiene una calificación de 100 en gestión ambiental",
+   "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPVWlvSGo0VjE5cE5kOEJjOXpnQ21IeHRqTU5EN0JlVTZjcFVBWjZmNnR3enVOdnNaaFBNX0VzYTRfYTdGRnhsLVJuTG9QY25vcHZrQXZ5TmNDYzB4Qmo4ZTdPZm1RNnV0cjlKaE16WjBHdERUcUVXUjlqUmVqUkEyd3BSX1FrVExFVHpiU2tZd3FicHRUQjdJMUMxNVhaV1psQjlCN2VVYzduYXR5VEpBQjhXbDZqYkp4Q1pDaE9lSVIwajMteVBkcEYwYmtlWVdEV1pjeWFnVTVFSTdCVEFKSTJpeVhfUlpIeTJmbURPT0VUTV8zYVN3TXhWWTNHdWFJZVpYNUU1SW9ZNld5R011aUZZYk1IU2xXU0RnMkZGUFpLVGpHLUFwd3JVWnBCM3I5ajdFMGFoSm4wdmxUOE40NlRCakhZRVN2aTEyRmJXUzlPV3V6SFdkNV9UTWR6OVlDc0JxQ0NWVE9tS216a0g5R05Scw?oc=5",
+   "source": "Universidad de Costa Rica",
+   "summary": "La UCR obtiene una calificación de 100 en gestión ambiental Universidad de Costa Rica",
+   "date": "2026-12-18T02:37:30+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "064fa2684d4a12cd",
+   "first_seen": "2026-12-30T06:14:52+00:00",
+   "topics": [
+    "Educación"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
