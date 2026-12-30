@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30T14:20:52+00:00",
- "count": 210,
+ "updated": "2026-12-30T23:36:12+00:00",
+ "count": 216,
  "by_category": {
   "felices": 81,
-  "ia": 129
+  "ia": 135
  },
  "by_lang": {
-  "es": 119,
-  "en": 85,
+  "es": 122,
+  "en": 88,
   "de": 6
  },
  "items": [
@@ -22,6 +22,21 @@
    "query": "Costa Rica tech startup",
    "id": "c220e813723d738f",
    "first_seen": "2026-12-30T14:20:52+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Best Time to Visit Costa Rica in 2027, Month by Month",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DREUzNWpGencwQXBpOEd1WDctZDFESTJGUVVkZm81c2R0V2FvTUU3dE9IaVRxZlpBd1VoR1hidWQzdEFkZUNkakVnRVRWVlh4TFZQVUZvQnRhQmpMV0tIRnpWb1JoZE5ZajZoNkhpNA?oc=5",
+   "source": "Digital Boom",
+   "summary": "Best Time to Visit Costa Rica in 2027, Month by Month Digital Boom",
+   "date": "2026-12-30T07:33:10+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica tech startup",
+   "id": "6e359769c2e35f21",
+   "first_seen": "2026-12-30T23:36:12+00:00",
    "topics": [],
    "score": 2,
    "highlight": true
@@ -116,6 +131,38 @@
    "first_seen": "2026-12-29T19:54:57+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica prepara 400 MW adicionales ante El Niño y recurre a contratos de respaldo de hasta tres años",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVzNnWlVVaWhpT0JaRlh6REdxckFLVWdjaUJmNkNBcHZpSEs3cTc5RUp1cG9JS1BmNTdraG1BRndfWjloWkZrS2N4NDNrd2JIVlRSTjg1VVJBMTZDTnNGMmZJa1pURGNUOFRmMEdudjMxUVJXQVVBOUI2LWg1dG4xdVViSU9Db1hqR1FGa0ctWGlPSkxjelZzREdLcWFZU1pZYmMtX2NIR2VzRW1FTFZGZzYtMS12d19lM09xNWt4aUhoMzVaS0laYlRReWt2RGVjWUtNY1JqZjF6ak1NcWVRdDFNRlFybGt2WXc3MkcwVDJwQQ?oc=5",
+   "source": "Energía Estratégica",
+   "summary": "Costa Rica prepara 400 MW adicionales ante El Niño y recurre a contratos de respaldo de hasta tres años Energía Estratégica",
+   "date": "2026-12-29T12:57:55+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "f142506bbcbcccb2",
+   "first_seen": "2026-12-30T23:36:12+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "La ciencia y la tecnología frente al oro ilegal en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLVgyVmY0NFRwRktNaUJjc21SMngyZUhSdWp2NVRFYkNVWjF3M2IxWkF2cF9xV3VBSDhEaGpVMFhlbXYwOWs0Ul90R3k3NUdWd19pZGwwQnpEWGlxeTBwUWU2VzBDcmx3WTVfTTl2elNKTVZBOXlBQ0I5SXlUSkhkZUVyWUhrcHN2a2ttdHZRcnViZw?oc=5",
+   "source": "Delfino.cr",
+   "summary": "La ciencia y la tecnología frente al oro ilegal en Costa Rica Delfino.cr",
+   "date": "2026-12-29T03:14:38+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "ef1e325d7304a3fe",
+   "first_seen": "2026-12-30T23:36:12+00:00",
+   "topics": [
+    "Ciencia"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
@@ -687,6 +734,23 @@
    "highlight": false
   },
   {
+   "title": "Senado de Estados Unidos aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQUpPSFdRUnV4NmZhdi1OaW9Ea1VKWGFaSkFpR3J1M0ZNNENJZjBYMlBTY0Q4X1NJNjlXOHpISnNjOUNjZ3g4LXp5M1I2endqemNkYW9wYlZXWjE5RzJfc1h1NjdnR0VaUHJYMzl1WktFN2ZqNy1UQ3VaUEl5NzNMb2RFQm5XMi1ud1gwamJ2Rlg3OVI2bVpyVnRiWXZJMF85cGU0dkpSQ2tuZ0NSM3NHNi1yUnh5T3c?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Senado de Estados Unidos aprueba más restricciones a exportaciones de chips tras escándalo de Nvidia La Nación Costa Rica",
+   "date": "2026-12-20T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "540b94ca714b763c",
+   "first_seen": "2026-12-30T23:36:12+00:00",
+   "topics": [
+    "Semiconductores"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
    "title": "Costa Rica Tourism Records Fourth Consecutive Monthly Drop",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TejM3U0xidTd2Uk1QVTJEMXByYVdwbWJVMFBId1BnekIwOE94cEdEeHI1enBWYW5nWW1COHo1bVFrekNpb3pWYnBLejRGRy1Td2hrSFhIc0lVcUpZNDBKdW5PWFdwVnlTZnZlVFloVm93OUZ5dE5DaWtPT2RLX2M?oc=5",
    "source": "The Costa Rica News",
@@ -763,6 +827,21 @@
    "query": "Costa Rica AI",
    "id": "d4f31e02d27ec78c",
    "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Frozen Catfish Suppliers & Prices in Costa Rica — Market Overview 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90eG54MnZJc0xjVXRmUGc1LWo5azJldjQ2THc0UHlHU3RoSm9JTVA0NXJyalBNSGF2UDM2ckVFa0NkLXhremZXcEVaNG9zc2pYVVNYQzJPOHIxX1pxX05YWkZqRnUyYlU?oc=5",
+   "source": "Tridge",
+   "summary": "Frozen Catfish Suppliers & Prices in Costa Rica — Market Overview 2026 Tridge",
+   "date": "2026-12-19T08:00:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "34b02b6123c1e82e",
+   "first_seen": "2026-12-30T23:36:12+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
@@ -1161,6 +1240,21 @@
    "query": "inteligencia artificial Costa Rica",
    "id": "3d5a11d12ef2aeaa",
    "first_seen": "2026-12-24T05:58:55+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "9 Eco Yoga Retreats in Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN3NGaEstbnY5aDhFYTUwMVd1bVhsLURRUGMzbWVuRnpycC1PRnR4MThKLWE1X0RCZDRqSlN1cHIyRVVLaWlWRm1JcU9xam1CRWVRZmFrZ2JxZUUzYkk5d05LVmZDVFFUUTRkR0hqYTZVdURwMHZJeEdRb04xWm9tLS1lWDJFOER4cWpwdHpwRG5lY0M5TF9kY0pzbzNKNWREMld2X1ln?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "summary": "9 Eco Yoga Retreats in Costa Rica NewsBreak: Local News & Alerts",
+   "date": "2026-12-17T14:18:20+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "9202d5704d716df6",
+   "first_seen": "2026-12-30T23:36:12+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
