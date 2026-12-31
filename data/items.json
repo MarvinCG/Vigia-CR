@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-31T14:29:35+00:00",
- "count": 218,
+ "updated": "2026-12-31T23:32:36+00:00",
+ "count": 220,
  "by_category": {
-  "felices": 81,
-  "ia": 137
+  "felices": 82,
+  "ia": 138
  },
  "by_lang": {
-  "es": 123,
+  "es": 125,
   "en": 88,
   "de": 7
  },
  "items": [
+  {
+   "title": "Santiago Agudelo, Deportista Excelencia Alcaldía de Manizales, campeón internacional de ajedrez en Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNampWN1VYWnU5Ylc2SmJJRV9wQl9OeEhNMjlPME1qeUZqZUhVY1JnVTFnVUFidWtEQ2ZSajV4TzBJaS1EQWdnZVhTSTFLbUEzTDZnMmpzZkxOdl9wQ1JZNlBPOUpCNjM0MVJERkJZSkhIUUpnZUI5NEt3M0hKOWhmdlFPZm1vVEJSdzR4WFFkQ2JDdndKcWJWVmFBcHpfUG5VY2ZkRkhkNTFjaS1wWW13RzZRMkdnTkVVLWpwbGRmZG91LV9ZVC1YbHFxbw?oc=5",
+   "source": "Centro de Información – Alcaldía de Manizales",
+   "summary": "Santiago Agudelo, Deportista Excelencia Alcaldía de Manizales, campeón internacional de ajedrez en Costa Rica Centro de Información – Alcaldía de Manizales",
+   "date": "2026-12-31T15:06:29+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "843a2a420ee9061f",
+   "first_seen": "2026-12-31T23:32:36+00:00",
+   "topics": [
+    "Deporte"
+   ],
+   "score": 3,
+   "highlight": true
+  },
   {
    "title": "Faultiere in Costa Rica: Neue Wege durch die Baumkronen",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW9VTlJZMFVFVWFDaFBzYjZCNE84SmxJVVphUXVlN0tyWG5Sai1UcmdwRE5YMlgzTldsd0NIdkxWMkpDRlQ1OWVxNmVwRGhnM3NjNlpCeTdwX25vd0hWZmpzYUVUNkgxRHljWmNhZTkzdmpkWXdFckN4Nndjamx0NHFRQTZ2UWphLThMWlBCV0M?oc=5",
@@ -859,6 +876,23 @@
    "first_seen": "2026-12-30T23:36:12+00:00",
    "topics": [],
    "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Estados Unidos evalúa delegar parte del control del tráfico aéreo a la inteligencia artificial, según ‘The New York Times’",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLXl6dVdaUW83OEVENnJ5MW0yeUNrZjNOVnNiVUFTUzBuTmI0OXFoTkZCdUllb1BLbE9LM2ZDTlJmU25pbGRXRlhJN3U1Y2NTRnNTVDMxY3BYSXVKcktSb2VtWHdlckd0YlBRQkFvXzJxcjFlemJxb1BsSkZBT2dFbWdQZzY1MXNickswN3M4bDQwWjhndnQ0VW5TdGpHb0M3WGRXTHNvY3FxeXAwdWtHSm1sWQ?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "Estados Unidos evalúa delegar parte del control del tráfico aéreo a la inteligencia artificial, según ‘The New York Times’ La Nación Costa Rica",
+   "date": "2026-12-19T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "56486ece066cbf1a",
+   "first_seen": "2026-12-31T23:32:36+00:00",
+   "topics": [
+    "IA"
+   ],
+   "score": 1,
    "highlight": false
   },
   {
