@@ -1,16 +1,31 @@
 {
- "updated": "2026-12-30T23:36:12+00:00",
- "count": 216,
+ "updated": "2026-12-31T06:13:10+00:00",
+ "count": 218,
  "by_category": {
   "felices": 81,
-  "ia": 135
+  "ia": 137
  },
  "by_lang": {
-  "es": 122,
+  "es": 123,
   "en": 88,
-  "de": 6
+  "de": 7
  },
  "items": [
+  {
+   "title": "Faultiere in Costa Rica: Neue Wege durch die Baumkronen",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW9VTlJZMFVFVWFDaFBzYjZCNE84SmxJVVphUXVlN0tyWG5Sai1UcmdwRE5YMlgzTldsd0NIdkxWMkpDRlQ1OWVxNmVwRGhnM3NjNlpCeTdwX25vd0hWZmpzYUVUNkgxRHljWmNhZTkzdmpkWXdFckN4Nndjamx0NHFRQTZ2UWphLThMWlBCV0M?oc=5",
+   "source": "DW.com",
+   "summary": "Faultiere in Costa Rica: Neue Wege durch die Baumkronen DW.com",
+   "date": "2026-12-30T13:53:03+00:00",
+   "category": "ia",
+   "lang": "de",
+   "query": "Costa Rica künstliche Intelligenz",
+   "id": "b9bf92c9c1b5ae73",
+   "first_seen": "2026-12-31T06:13:10+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Best Time to Visit Costa Rica in 2027: February 22 to March 12",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DREUzNWpGencwQXBpOEd1WDctZDFESTJGUVVkZm81c2R0V2FvTUU3dE9IaVRxZlpBd1VoR1hidWQzdEFkZUNkakVnRVRWVlh4TFZQVUZvQnRhQmpMV0tIRnpWb1JoZE5ZajZoNkhpNA?oc=5",
@@ -1318,6 +1333,24 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "U Fidélitas impulsa la formación en inteligencia artificial con un curso gratuito a todos los estudiantes activos",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3dxeGY0M3NWWGZlR0ota0dTd0JsQjE4Z3luOXN0dWdMeGhrVVNqWV9OQVZGckNyMGhVUnZLYWFkZ2hEQWQ1cDQ5SXZyaGFfN29WakZLSkUtOVdtYmtEQV9INlNBdWhFREZVN3N0ME5Ya09BQnFwYkpPRzhlSWJiZXc0cmdTbGdwQURHdEpRSGw4LXpsVHJsQ0dVZVcxNlZlMmhuSWJNN0hKZTdqeDhBOQ?oc=5",
+   "source": "La Nación Costa Rica",
+   "summary": "U Fidélitas impulsa la formación en inteligencia artificial con un curso gratuito a todos los estudiantes activos La Nación Costa Rica",
+   "date": "2026-12-17T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "ae6ffe04f6f3e1cd",
+   "first_seen": "2026-12-31T06:13:09+00:00",
+   "topics": [
+    "Educación",
+    "IA"
+   ],
+   "score": 4,
+   "highlight": true
   },
   {
    "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
