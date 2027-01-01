@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-31T23:32:36+00:00",
- "count": 220,
+ "updated": "2027-01-01T06:47:30+00:00",
+ "count": 223,
  "by_category": {
-  "felices": 82,
-  "ia": 138
+  "felices": 83,
+  "ia": 140
  },
  "by_lang": {
-  "es": 125,
-  "en": 88,
+  "es": 126,
+  "en": 90,
   "de": 7
  },
  "items": [
+  {
+   "title": "Daniel Janzen and Winnie Hallwachs Helped Turn Costa Rica’s Guanacaste Into a Global Restoration Success",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVpyYTFObFVhVGkyNm9GQXZaYVRYZURkMi1nNDBqeE5lWDl0Tm9zT3R3eFo1U3EzUHlsbkJtR1hlOTB0ZkZqcEJXcXdONGJRRHFha21pV2hhck9QcHpZZmpxc3pEZ0laRjg3bmRRbjBUWm1CVHNaNVNjV3FoRG1RUy15SXRJZVVpUk14bmE3RHdsR0FLSFhxMHpQeWhhc19zQS1aNWxQcHNQZ0VtMG1VZFJ2VjVldEpuaVlURTJDd3NLWnV1X0hwdGh6VTQ2cWsyTklwOWZuSDBKMmNj?oc=5",
+   "source": "Shockya",
+   "summary": "Daniel Janzen and Winnie Hallwachs Helped Turn Costa Rica’s Guanacaste Into a Global Restoration Success Shockya",
+   "date": "2027-01-01T05:42:51+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica conservation success",
+   "id": "f864fa7ccaa8b52b",
+   "first_seen": "2027-01-01T06:47:30+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rican President calls for collective efforts to build stronger, safer nation in 2027",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcHB2MHllZnh0NVROZ3pvYVN6QkVJN01aSzloMzZXd0daZzNNYUh6X19LRlR0S2hUbG05MFBGeGw2UXhlTnVCT2FBbDRZOURPTTVDRnpvZ3hISlpkbFVsSF9BYk0tX0k2SjNqMkdmMnpjUTl0bURLSllZZEVJZHV1QW9qS3NJWnlaeDVJUU85T0YxZWNvV3RzOExFRGhuMzZDTTZ6VGlFd2ZIUXFxc3ZPM2NZSlA0X3RVQ0NLcUJIc0U2US1VY2o5QV8tNlZjeHNUWmoxaXcxVExyTktLU0E?oc=5",
+   "source": "ANI News",
+   "summary": "Costa Rican President calls for collective efforts to build stronger, safer nation in 2027 ANI News",
+   "date": "2027-01-01T03:10:00+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica AI",
+   "id": "207a5c04a8b64c8a",
+   "first_seen": "2027-01-01T06:47:30+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
   {
    "title": "Santiago Agudelo, Deportista Excelencia Alcaldía de Manizales, campeón internacional de ajedrez en Costa Rica",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNampWN1VYWnU5Ylc2SmJJRV9wQl9OeEhNMjlPME1qeUZqZUhVY1JnVTFnVUFidWtEQ2ZSajV4TzBJaS1EQWdnZVhTSTFLbUEzTDZnMmpzZkxOdl9wQ1JZNlBPOUpCNjM0MVJERkJZSkhIUUpnZUI5NEt3M0hKOWhmdlFPZm1vVEJSdzR4WFFkQ2JDdndKcWJWVmFBcHpfUG5VY2ZkRkhkNTFjaS1wWW13RzZRMkdnTkVVLWpwbGRmZG91LV9ZVC1YbHFxbw?oc=5",
@@ -650,6 +680,23 @@
    "first_seen": "2026-12-22T13:55:54+00:00",
    "topics": [
     "Turismo"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Congreso en Costa Rica abordará cómo poner la IA al servicio del trabajador sin reemplazarlo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1BnYTBsRzh0NzdXOUpUdVJwWlU2a2ZPTHBvMTJTT0FyUHdPYVV0UWVabWJsdEFIMUl4ZjBFVEtmWUpZSTREMkdOaC1CVmRjOXczaDhVdUJ0YzNXQl9BQm84ZDBvVWFFRS01SnZJRVVJMTZOQ0NrMFVUdk9pTVBPMG9CQ0lMMG43U25nNw?oc=5",
+   "source": "EWTN News",
+   "summary": "Congreso en Costa Rica abordará cómo poner la IA al servicio del trabajador sin reemplazarlo EWTN News",
+   "date": "2026-12-22T08:00:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "5efefdf65e28d170",
+   "first_seen": "2027-01-01T06:47:30+00:00",
+   "topics": [
+    "IA"
    ],
    "score": 1,
    "highlight": false
