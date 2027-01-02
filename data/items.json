@@ -1,16 +1,46 @@
 {
- "updated": "2027-01-01T19:48:05+00:00",
- "count": 223,
+ "updated": "2027-01-02T06:03:09+00:00",
+ "count": 228,
  "by_category": {
-  "felices": 83,
-  "ia": 140
+  "felices": 85,
+  "ia": 143
  },
  "by_lang": {
-  "es": 126,
-  "en": 90,
+  "es": 129,
+  "en": 92,
   "de": 7
  },
  "items": [
+  {
+   "title": "El auge de las botas vaqueras impulsa a Potro Salvaje: exporta a Estados Unidos y llega a Costa Rica",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZ3VLanNSejlNMGw0SVdJNlBEcE1tRFVlUXdWZzdSVlh5MU9QUnpmUzl4RkRDUmZIakJPQ1hMdTFRVkdZakN4RFNvdWhTMWZnM25KSjFyQzdUbFM1NWk3VXpqaU9MNEdHWTBuSG12bU0zMU5rWDZnbVQwSTNNdGZrc0lHM2ZzT2Q4Q0xOTk9PWUM4YWg3cEdubU15UXEybUg3MGl3dHYwa2V6RGFMM25tV3dkb2VSWTVMTERxVERreFdEdE44RFQ1ZmU1QU9tcEx6MHVuSFZB?oc=5",
+   "source": "El Sol de México",
+   "summary": "El auge de las botas vaqueras impulsa a Potro Salvaje: exporta a Estados Unidos y llega a Costa Rica El Sol de México",
+   "date": "2027-01-01T20:45:04+00:00",
+   "category": "felices",
+   "lang": "es",
+   "query": "Costa Rica reconocimiento internacional",
+   "id": "2dd476d79434dcae",
+   "first_seen": "2027-01-02T06:03:09+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
+  {
+   "title": "Costa Rica publishes award of central San Carlos highway section to CHEC",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZEljN2c3Y280M1pUeVBrYkRpRnJ5elkxNlVfLVlrY2pJaGpocm5vZEdtdDlUNF81TmxObWl5WjdrV0NmQk4zUzdfc0hyVEFSSDk3TFJYQ0R3Y1JENjRYeHJVbTZfUHdiYU5lei12bnA4TmhkODZORnB4eXlCWXFzaXFySEhJYnZTN1lZTE5HRV9hREV4bWpNVWxaZHFQU0V6N2JUX21GZTBEQjExRFJJ?oc=5",
+   "source": "Projects Today",
+   "summary": "Costa Rica publishes award of central San Carlos highway section to CHEC Projects Today",
+   "date": "2027-01-01T09:25:44+00:00",
+   "category": "felices",
+   "lang": "en",
+   "query": "Costa Rica award",
+   "id": "5ee25dfbe24e2e64",
+   "first_seen": "2027-01-02T06:03:09+00:00",
+   "topics": [],
+   "score": 2,
+   "highlight": true
+  },
   {
    "title": "Daniel Janzen and Winnie Hallwachs Helped Turn Costa Rica’s Guanacaste Into a Global Restoration Success",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWVpyYTFObFVhVGkyNm9GQXZaYVRYZURkMi1nNDBqeE5lWDl0Tm9zT3R3eFo1U3EzUHlsbkJtR1hlOTB0ZkZqcEJXcXdONGJRRHFha21pV2hhck9QcHpZZmpxc3pEZ0laRjg3bmRRbjBUWm1CVHNaNVNjV3FoRG1RUy15SXRJZVVpUk14bmE3RHdsR0FLSFhxMHpQeWhhc19zQS1aNWxQcHNQZ0VtMG1VZFJ2VjVldEpuaVlURTJDd3NLWnV1X0hwdGh6VTQ2cWsyTklwOWZuSDBKMmNj?oc=5",
@@ -40,6 +70,24 @@
    "topics": [],
    "score": 0,
    "highlight": false
+  },
+  {
+   "title": "Santa Cruz Cultural Week 2027 Bans AI-Generated Music to Protect Folk Heritage",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BaVNyenE3Vjk4VWxZWVZESnk1SXNlTi1MTEdvbmZWeFYwckZ0djJxUm9LbjBmeDVWbE13eFF0dWE2TGMxRGEtQjI3OE5TOTZMMzJsYXdiNTJ2RVZGaDVVVlpxaDhjcWJ1bUpRU2gwUXhrQmF5VUE?oc=5",
+   "source": "The Costa Rica News",
+   "summary": "Santa Cruz Cultural Week 2027 Bans AI-Generated Music to Protect Folk Heritage The Costa Rica News",
+   "date": "2027-01-01T02:48:42+00:00",
+   "category": "ia",
+   "lang": "en",
+   "query": "Costa Rica artificial intelligence",
+   "id": "80c6e2b73ce139e9",
+   "first_seen": "2027-01-02T06:03:09+00:00",
+   "topics": [
+    "Cultura",
+    "IA"
+   ],
+   "score": 4,
+   "highlight": true
   },
   {
    "title": "Santiago Agudelo, Deportista Excelencia Alcaldía de Manizales, campeón internacional de ajedrez en Costa Rica",
@@ -253,6 +301,21 @@
    "query": "inteligencia artificial Costa Rica",
    "id": "19ebb15087315034",
    "first_seen": "2026-12-29T19:54:57+00:00",
+   "topics": [],
+   "score": 0,
+   "highlight": false
+  },
+  {
+   "title": "Presidenta de Costa Rica pide evitar una escalada en Cuba y privilegiar el diálogo",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQlJUUElac2gzUXJHbzJmbjl6WEw5bUU0YXlIV3FxTTBEdEd1aUFnc2ozZkxYaXhBNTE5S1NqeUFrZW1tWEZuNl8yOXp4Y1haUDNXNk92RU0zUHJPVW9ieUxHSTJIdDF0R1hKR09OVWFVWlNzT2pBQnpra1llUFZFUC01b1djSDNzMFB5dmRSdDJmLWx5U29MRWgwbTA2dzUxSWVfbFVHVUpQSWk3eW5OWm1TMTBLcDZVdi1PUFd6Uk05WGJNNXVBRmZKQ05XNk5R0gHrAUFVX3lxTFB1Zk5oS2FGb2VZMWVwUllFZW9ROWt4VjJDMUVPWGprSDQyOFFPQm5NVHNCUE01cFdZczJrT2dHRDBfZndHUzNoa1BDcm1nM3FiSWNFcXpQMk5Rbm82cUJBRXFUYURPcTVIOHVQaGhaeUN4N1NIR0RGeEN4cktuRWhaTnZkVWY1d0JKVnI2TXFlUmxvMmNsWUFBRHhZUVN0VXBudDd4WHJmV1docWVFeFA5RXlNT0VjRlptLV8tbEJvZGZvRm9qZmlfdm1xLVNQeUZEckVrT0REOTRpRDluSEFKQXV6VXhtcWg3eGc?oc=5",
+   "source": "Infobae",
+   "summary": "Presidenta de Costa Rica pide evitar una escalada en Cuba y privilegiar el diálogo Infobae",
+   "date": "2026-12-28T18:17:00+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "Costa Rica semiconductores",
+   "id": "1723c5451a4d5746",
+   "first_seen": "2027-01-02T06:03:09+00:00",
    "topics": [],
    "score": 0,
    "highlight": false
@@ -503,6 +566,23 @@
    "first_seen": "2026-12-25T22:50:46+00:00",
    "topics": [
     "Cultura"
+   ],
+   "score": 1,
+   "highlight": false
+  },
+  {
+   "title": "Costa Rica lidera el uso de IA para compras navideñas, pero registra la menor proporción de compras en línea",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSk93NlNaMVBOTkxFcHdSeFlDWEVKaFVaQkxUZTVPTlhKbXZOR2NfMzN5X2c3Rm5Vc0RiWTg3U0VDZlYteXpLZ2JLRFctM2plOGs5RkgyWUtTaFBOVVM4LUFzMVlPdVZKV1A2dVlDaU1GMFhXQjlPMlFUUm9HVmZTV00xUmwwYVZzbmIzNGg0ek5vOFlaaWIwZm5Md0Q0ZlRHMWstMEhrRTRNOVVIM2pZMHFzNG00SS1nZUlDdld4S0twZWpwX0tIWHBOVDNnZw?oc=5",
+   "source": "Revista SUMMA",
+   "summary": "Costa Rica lidera el uso de IA para compras navideñas, pero registra la menor proporción de compras en línea Revista SUMMA",
+   "date": "2026-12-23T03:38:04+00:00",
+   "category": "ia",
+   "lang": "es",
+   "query": "inteligencia artificial Costa Rica",
+   "id": "76f6f5d948bcf084",
+   "first_seen": "2027-01-02T06:03:09+00:00",
+   "topics": [
+    "IA"
    ],
    "score": 1,
    "highlight": false
